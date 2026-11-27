@@ -1,0 +1,6 @@
+C:/Users/rvall/Desktop/Projects/friends pool game DLL/build/CMakeFiles/minhook.dir
+C:/Users/rvall/Desktop/Projects/friends pool game DLL/build/CMakeFiles/imgui.dir
+C:/Users/rvall/Desktop/Projects/friends pool game DLL/build/CMakeFiles/pool_trainer.dir
+C:/Users/rvall/Desktop/Projects/friends pool game DLL/build/CMakeFiles/injector.dir
+C:/Users/rvall/Desktop/Projects/friends pool game DLL/build/CMakeFiles/edit_cache.dir
+C:/Users/rvall/Desktop/Projects/friends pool game DLL/build/CMakeFiles/rebuild_cache.dir

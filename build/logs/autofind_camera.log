@@ -1,0 +1,1993 @@
+
+===== session 2026-10-20 20:50:25  pid 15200  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[20:50:25.544] === Find camera started ===
+[20:50:35.849] step 1/4 'search' running
+[20:50:35.849] Searching for the camera: screen 1920x1017, 8 balls
+[20:50:35.850]   ball (-0.3683, 8.4460, 5.5955)
+[20:50:35.850]   ball (0.5359, 8.4460, -7.1613)
+[20:50:35.851]   ball (-0.3619, 8.4460, -6.6073)
+[20:50:35.851]   ball (1.0360, 8.4460, -7.1496)
+[20:50:35.851]   ball (-0.2734, 8.4460, -5.6506)
+[20:50:35.851]   ball (-0.5832, 8.4460, -7.1205)
+[20:50:35.852]   ball (-0.5750, 8.4460, -6.1037)
+[20:50:35.857]   ball (-0.0057, 8.4460, -5.1930)
+[20:51:26.227] Memory pass: 211 perspective matrices, 10089 rigid (view/world) matrices, 49238 combined candidates
+[20:51:30.539] Search done in 54.7s: 91682 candidates (balls used: 8)
+[20:51:30.539]   #0  view-proj 29E8AF03B24 (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.540]   #1  view-proj 29E8AF06434 (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.540]   #2  view-proj 29E8AF02454 (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.540]   #3  view-proj 29E8B76CA54 (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.540]   #4  view-proj 29EFEE3DB7C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.541]   #5  view-proj 29EFEE3DB1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.541]   #6  view-proj 29EFEE5FF40 (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.541]   #7  view-proj 29EFEE3DA5C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.541]   #8  view-proj 29EFEE3DA3C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.542]   #9  view-proj 29E9E2201B4  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.542]   #10 view-proj 29EFEE6034C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.542]   #11 view-proj 29EEC36078C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.542]   #12 view-proj 29EEC3607AC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.543]   #13 view-proj 29EEC3607CC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.543]   #14 view-proj 29EEC36072C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.543]   #15 view-proj 29EEC3607EC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.543]   #16 view-proj 29ECDC7F70C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.543]   #17 view-proj 29ECDC7F54C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.544]   #18 view-proj 29EEC36080C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.544]   #19 view-proj 29EFE174A7C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.544]   #20 view-proj 29EFE174A5C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.544]   #21 view-proj 29EEC36082C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.544]   #22 view-proj 29EFE174A9C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.545]   #23 view-proj 29EEC36084C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.545]   #24 view-proj 29EFEE6012C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.545]   #25 view-proj 29ECDC7F4EC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.545]   #26 view-proj 29EFE174EDC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.545]   #27 view-proj 29EFECA4DFC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.546]   #28 view-proj 29EEC36086C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.546]   #29 view-proj 29EC57F57BC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.546]   #30 view-proj 29EFECA4D7C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.546]   #31 view-proj 29EFECA4D3C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.546]   #32 view-proj 29EC57F559C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.547]   #33 view-proj 29EEC36096C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.547]   #34 view-proj 29EFECA4D1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.547]   #35 view-proj 29EFECA4CFC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.547]   #36 view-proj 29EFECA4CDC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.547]   #37 view-proj 29EFE1749FC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.548]   #38 view-proj 29EFECA4B1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.548]   #39 view-proj 29ECDC7F56C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:51:30.580] step 2/4 'check' running
+[20:51:35.526] step 3/4 'capture frame' running
+[20:51:35.583] step 4/4 're-check' running
+[20:51:35.583] Re-check: frame 1920x1017 captured, ball radius estimate 0.2501
+[20:51:36.581] Re-check after the camera moved:
+[20:51:36.582]   #0  view-proj 29EC88E58D8  -> 1 on screen, contrast 124.6 (1), moved
+[20:51:36.582]   #1  view-proj 29EC88E4460  -> 1 on screen, contrast 124.6 (1), moved
+[20:51:36.582]   #2  proj 29EA3FCF00C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.582]   #3  proj 29EFE5D897C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.583]   #4  proj 29EFE5D89CC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.583]   #5  proj 29EFE5D8A1C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.583]   #6  proj 29EA3FCFA5C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.583]   #7  proj 29EFE5D8A6C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.584]   #8  proj 29EA3FCF9BC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.584]   #9  proj 29EA3FCF96C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.584]   #10 proj 29EA3FCF91C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.585]   #11 proj 29EFE5D8ABC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.585]   #12 proj 29EA3FCF05C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.585]   #13 proj 29EA3FCFD2C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.585]   #14 proj 29E9E1A704C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.585]   #15 proj 29EFE5D8B5C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.586]   #16 proj 29EA3FCF87C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.586]   #17 proj 29EA3FCF82C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.586]   #18 proj 29EFE5D8BAC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.586]   #19 proj 29EA3FCF7DC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.587]   #20 proj 29EFE5D8BFC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.587]   #21 proj 29EFE5D8C4C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.587]   #22 proj 29EA3FCF6EC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.587]   #23 proj 29EFE5D8D3C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.588]   #24 proj 29EA3FCF69C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.588]   #25 proj 29EFE5D8D8C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.588]   #26 proj 29EA3FCF64C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.588]   #27 proj 29EA3FCF5FC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.588]   #28 proj 29EFE5D8DDC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.589]   #29 proj 29EA3FCF0FC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.589]   #30 proj 29EA3FCF14C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.589]   #31 proj 29EA3FCF55C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.589]   #32 proj 29EFE5D8E7C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.590]   #33 proj 29EFE5D8ECC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.590]   #34 proj 29E9B08F21C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.590]   #35 proj 29EFE5D8F1C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.590]   #36 proj 29EA3FCF19C * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.591]   #37 proj 29EFE5D8FBC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.591]   #38 proj 29EA3FCF1EC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.591]   #39 proj 29E9E1A70EC * view 29EC4474CD8  -> 8 on screen, contrast 110.5 (8), moved
+[20:51:36.591] STATUS: Camera found (91682 candidates). Rings should sit on the balls - if not, try another candidate.
+[20:51:36.614] === Find camera finished ===
+[20:52:27.560] === Find camera started ===
+[20:52:56.312] step 1/4 'search' running
+[20:52:56.312] Searching for the camera: screen 1920x1017, 8 balls
+[20:52:56.312]   ball (-2.5224, 8.4460, 2.3723)
+[20:52:56.313]   ball (4.2724, 8.4460, -4.0770)
+[20:52:56.313]   ball (-0.0787, 8.4460, -5.4908)
+[20:52:56.313]   ball (5.2305, 8.4460, -5.3711)
+[20:52:56.314]   ball (-2.3096, 8.4460, 0.1442)
+[20:52:56.314]   ball (1.1046, 8.4460, -9.2401)
+[20:52:56.314]   ball (-3.5790, 8.4460, 0.1185)
+[20:52:56.315]   ball (2.6025, 8.4460, 3.5815)
+[20:53:50.454] Memory pass: 256 perspective matrices, 30020 rigid (view/world) matrices, 50000 combined candidates
+[20:53:58.752] Search done in 62.4s: 100000 candidates (balls used: 8)
+[20:53:58.752]   #0  view-proj 29EACB63B5C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.753]   #1  view-proj 29EACBE959C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.753]   #2  view-proj 29EACC0111C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.753]   #3  view-proj 29EACB6409C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.754]   #4  view-proj 29EACBE9D1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.754]   #5  view-proj 29EACBE845C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.754]   #6  view-proj 29EACC0129C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.754]   #7  view-proj 29EACBE869C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.755]   #8  view-proj 29EACC0105C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.755]   #9  view-proj 29EACC00E1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.755]   #10 view-proj 29EACB1015C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.755]   #11 view-proj 29EACBC8D1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.756]   #12 view-proj 29EACBE97DC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.756]   #13 view-proj 29EACBC8A1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.756]   #14 view-proj 29EACBE965C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.756]   #15 view-proj 29EACBC7D5C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.756]   #16 view-proj 29EACB63FDC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.757]   #17 view-proj 29EACB9901C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.757]   #18 view-proj 29EACBC811C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.757]   #19 view-proj 29EACBC7BDC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.757]   #20 view-proj 29EACBE85DC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.758]   #21 view-proj 29EACBC9B5C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.758]   #22 view-proj 29EACBC9E5C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.758]   #23 view-proj 29EACBE8D5C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.758]   #24 view-proj 29EACBC7C9C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.758]   #25 view-proj 29EACBE851C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.759]   #26 view-proj 29EACBF4B1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.759]   #27 view-proj 29EACB999DC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.759]   #28 view-proj 29EACBCABDC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.759]   #29 view-proj 29EACACFC64 (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.759]   #30 view-proj 29EACC056DC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.760]   #31 view-proj 29EACBC859C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.760]   #32 view-proj 29EACBE875C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.760]   #33 view-proj 29EACBC835C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.760]   #34 view-proj 29EACBCC01C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.760]   #35 view-proj 29EACB0FC1C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.761]   #36 view-proj 29EACBC81DC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.761]   #37 view-proj 29EACBC841C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.761]   #38 view-proj 29EACC0681C (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.762]   #39 view-proj 29EACBCC6DC (T)  -> 8 on screen, contrast 0.0 (0)
+[20:53:58.786] step 2/4 'check' running
+[20:54:05.879] step 3/4 'capture frame' running
+[20:54:05.920] step 4/4 're-check' running
+[20:54:05.921] Re-check: frame 1920x1017 captured, ball radius estimate 0.6348
+[20:54:06.713] Re-check after the camera moved:
+[20:54:06.713]   #0  view-proj 29EA353487C (T)  -> 2 on screen, contrast 47.1 (2), moved
+[20:54:06.713]   #1  view-proj 29E9281302C (T)  -> 2 on screen, contrast 47.1 (2), moved
+[20:54:06.713]   #2  view-proj 29E92812CBC (T)  -> 2 on screen, contrast 47.1 (2), moved
+[20:54:06.714]   #3  view-proj 29E9281226C (T)  -> 2 on screen, contrast 43.4 (2), moved
+[20:54:06.714]   #4  view-proj 29E9281528C (T)  -> 2 on screen, contrast 43.4 (2), moved
+[20:54:06.714]   #5  view-proj 29E9281181C (T)  -> 2 on screen, contrast 43.4 (2), moved
+[20:54:06.714]   #6  view-proj 29EA3A848CC (T)  -> 2 on screen, contrast 41.6 (2), moved
+[20:54:06.715]   #7  view-proj 29EA3534DCC (T)  -> 2 on screen, contrast 41.6 (2), moved
+[20:54:06.715]   #8  view-proj 29EA3A8851C (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.715]   #9  view-proj 29EA3A8790C (T)  -> 2 on screen, contrast 41.6 (2), moved
+[20:54:06.715]   #10 view-proj 29EA353630C (T)  -> 2 on screen, contrast 41.6 (2), moved
+[20:54:06.716]   #11 view-proj 29EA353432C (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.716]   #12 view-proj 29E9281370C (T)  -> 2 on screen, contrast 41.6 (2), moved
+[20:54:06.716]   #13 view-proj 29E9281415C (T)  -> 2 on screen, contrast 41.4 (2), moved
+[20:54:06.716]   #14 view-proj 29E928174EC (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.716]   #15 view-proj 29E928114AC (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.717]   #16 view-proj 29E92816E0C (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.717]   #17 view-proj 29EA3535DBC (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.717]   #18 view-proj 29EA353685C (T)  -> 2 on screen, contrast 41.4 (2), moved
+[20:54:06.718]   #19 view-proj 29EA3533DDC (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.718]   #20 view-proj 29EA3A86CFC (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.718]   #21 view-proj 29EA3A860EC (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.718]   #22 view-proj 29EA3A83CBC (T)  -> 2 on screen, contrast 41.6 (2), moved
+[20:54:06.718]   #23 view-proj 29EA3A8188C (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.719]   #24 view-proj 29E92814F1C (T)  -> 2 on screen, contrast 41.5 (2), moved
+[20:54:06.719]   #25 view-proj 29E9281037C (T)  -> 2 on screen, contrast 41.6 (2), moved
+[20:54:06.719]   #26 view-proj 29EA3D36E50 (T)  -> 8 on screen, contrast 30.7 (8), moved
+[20:54:06.719]   #27 view-proj 29EA3A8784C (T)  -> 2 on screen, contrast 29.5 (1), moved
+[20:54:06.720]   #28 view-proj 29EA3A817CC (T)  -> 2 on screen, contrast 29.2 (1), moved
+[20:54:06.720]   #29 view-proj 29EA3A8602C (T)  -> 2 on screen, contrast 29.2 (1), moved
+[20:54:06.720]   #30 view-proj 29EA3A83BFC (T)  -> 2 on screen, contrast 29.5 (1), moved
+[20:54:06.720]   #31 view-proj 29EA3535CFC (T)  -> 2 on screen, contrast 29.2 (1), moved
+[20:54:06.720]   #32 view-proj 29EA353679C (T)  -> 2 on screen, contrast 29.2 (1), moved
+[20:54:06.721]   #33 view-proj 29EA3533D1C (T)  -> 2 on screen, contrast 29.2 (1), moved
+[20:54:06.721]   #34 view-proj 29EA3A86C3C (T)  -> 2 on screen, contrast 29.2 (1), moved
+[20:54:06.721]   #35 view-proj 29EA3534D0C (T)  -> 2 on screen, contrast 29.5 (1), moved
+[20:54:06.721]   #36 view-proj 29EA3A8480C (T)  -> 2 on screen, contrast 29.5 (1), moved
+[20:54:06.721]   #37 view-proj 29E9281409C (T)  -> 2 on screen, contrast 29.2 (1), moved
+[20:54:06.721]   #38 view-proj 29E9281364C (T)  -> 2 on screen, contrast 29.5 (1), moved
+[20:54:06.722]   #39 view-proj 29E928121AC (T)  -> 2 on screen, contrast 29.4 (1), moved
+[20:54:06.722] STATUS: Camera found (100000 candidates). Rings should sit on the balls - if not, try another candidate.
+[20:54:06.744] === Find camera finished ===
+
+===== session 2026-10-20 22:11:20  pid 12724  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[22:11:20.319] === Find camera started ===
+[22:11:25.340] step 1/6 'capture before' running
+[22:11:25.383] step 2/6 'search' running
+[22:11:25.384] Searching for the camera: screen 1920x1017, 14 balls
+[22:11:25.384]   ball (-0.0051, 8.4460, 6.7803)
+[22:11:25.384]   ball (-0.5200, 8.4460, -6.1496)
+[22:11:25.384]   ball (0.5200, 8.4460, -7.0492)
+[22:11:25.385]   ball (-0.2600, 8.4460, -6.5994)
+[22:11:25.385]   ball (-0.5200, 8.4460, -7.0492)
+[22:11:25.385]   ball (-1.0400, 8.4460, -7.0492)
+[22:11:25.385]   ball (0.7800, 8.4460, -6.5994)
+[22:11:25.385]   ball (0.2600, 8.4460, -5.6998)
+[22:11:25.386]   ball (0.0000, 8.4460, -6.1496)
+[22:11:25.386]   ball (0.0000, 8.4460, -5.2500)
+[22:11:25.386]   ball (0.2600, 8.4460, -6.5994)
+[22:11:25.386]   ball (1.0400, 8.4460, -7.0492)
+[22:11:25.387]   ball (-0.2600, 8.4460, -5.6998)
+[22:11:25.387]   ball (0.0000, 8.4460, -7.0492)
+[22:12:18.026] Memory pass: 10 distinct perspective matrices, 4290 rigid matrices (812 after merging copies), 49592 combined candidates
+[22:12:18.054] Search done in 52.7s: 30000 candidates (balls used: 14)
+[22:12:18.055]   #0  view-proj 1A6D356EF54 (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.055]   #1  view-proj 1A6D8FBB71C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.055]   #2  view-proj 1A6D8FBB6FC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.055]   #3  view-proj 1A6D8FBB69C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.056]   #4  view-proj 1A6D3C7927C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.056]   #5  view-proj 1A6D8FDE04C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.056]   #6  view-proj 1A6D8FBB5FC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.056]   #7  view-proj 1A6DFD65CB4 (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.057]   #8  view-proj 1A6DFD67814 (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.057]   #9  view-proj 1A6DFD6AED4 (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.057]   #10 view-proj 1A6D8FDE12C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.058]   #11 view-proj 1A6D8FDE14C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.058]   #12 view-proj 1A6D3C792FC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.058]   #13 view-proj 1A6D8FDE16C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.058]   #14 view-proj 1A69D65F8DC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.059]   #15 view-proj 1A6D8FDE18C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.059]   #16 view-proj 1A6D8FDE20C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.059]   #17 view-proj 1A6D8FDE1AC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.059]   #18 view-proj 1A6D3C790BC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.060]   #19 view-proj 1A6D8FDE1EC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.060]   #20 view-proj 1A6D8FDE1CC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.060]   #21 view-proj 1A69D65F93C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.060]   #22 view-proj 1A69D66422C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.061]   #23 view-proj 1A6D3C790DC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.061]   #24 view-proj 1A6C0BB1E94  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.061]   #25 view-proj 1A69D65F6DC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.061]   #26 view-proj 1A6D3C790FC (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.062]   #27 view-proj 1A69D65F95C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.062]   #28 view-proj 1A6D3C7935C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.062]   #29 view-proj 1A6D3C7905C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.062]   #30 view-proj 1A6D8FDDE4C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.063]   #31 view-proj 1A6D8FBB43C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.063]   #32 view-proj 1A6D8FBB45C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.063]   #33 view-proj 1A6C0A8CB3C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.064]   #34 view-proj 1A6D8FBB47C (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.064]   #35 view-proj 1A6834D29D4 (T)  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.064]   #36 view-proj 1A6C0BC4B14  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.064]   #37 view-proj 1A6C0BC0294  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.065]   #38 view-proj 1A6C0BBEC94  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.065]   #39 view-proj 1A6C0BBD094  -> 14 on screen, contrast 0.0 (0)
+[22:12:18.096] step 3/6 'check' running
+[22:12:22.748] step 4/6 'capture after' running
+[22:12:22.792] step 5/6 're-check' running
+[22:12:22.792] Re-check: frames before ok / after ok, ball radius 0.2500
+[22:12:24.373] Re-check after the camera moved:
+[22:12:24.374]   #0  proj 1A69E24BDD0 * view 1A699B17F88  -> 14 on screen, contrast 89.0 (28), moved
+[22:12:24.374]   #1  proj 1A69E24BDD0 * inverse of 1A699B17F48  -> 14 on screen, contrast 89.0 (28), moved
+[22:12:24.374]   #2  proj 1A69E24BDD0 * inverse of 1A699B17FC8  -> 14 on screen, contrast 89.0 (28), moved
+[22:12:24.375]   #3  proj 1A69E24BDD0 * inverse of 1A6F6A6D618  -> 1 on screen, contrast 88.8 (14), moved
+[22:12:24.375]   #4  proj 1A6D9A7EA30 * inverse of 1A6985F2980  -> 14 on screen, contrast 52.6 (14), moved
+[22:12:24.375]   #5  proj 1A6977F4C7C * inverse of 1A6985F2980  -> 14 on screen, contrast 52.6 (14), moved
+[22:12:24.375]   #6  view-proj 1A6986B7788  -> 14 on screen, contrast 32.9 (14), moved
+[22:12:24.376]   #7  proj 1A6D9A7D3D8 * inverse of 1A699B17F48  -> 14 on screen, contrast 13.0 (28), moved
+[22:12:24.376]   #8  proj 1A6B548A140 * inverse of 1A699B17FC8  -> 14 on screen, contrast 13.0 (28), moved
+[22:12:24.376]   #9  proj 1A6B548A140 * inverse of 1A699B17F48  -> 14 on screen, contrast 13.0 (28), moved
+[22:12:24.376]   #10 proj 1A6D9A7D3D8 * inverse of 1A699B17FC8  -> 14 on screen, contrast 13.0 (28), moved
+[22:12:24.377]   #11 proj 1A6D9A7D3D8 * view 1A699B17F88  -> 14 on screen, contrast 13.0 (28), moved
+[22:12:24.377]   #12 proj 1A6B548A140 * view 1A699B17F88  -> 14 on screen, contrast 13.0 (28), moved
+[22:12:24.377]   #13 proj 1A6D9A7CF60 * inverse of 1A699B17FC8  -> 14 on screen, contrast 12.0 (28), moved
+[22:12:24.377]   #14 proj 1A6D9A7CF60 * view 1A699B17F88  -> 14 on screen, contrast 12.0 (28), moved
+[22:12:24.377]   #15 proj 1A6977F85A0 * inverse of 1A699B17FC8  -> 14 on screen, contrast 12.0 (28), moved
+[22:12:24.378]   #16 proj 1A6977F85A0 * inverse of 1A699B17F48  -> 14 on screen, contrast 12.0 (28), moved
+[22:12:24.378]   #17 proj 1A6D9A7CF60 * inverse of 1A699B17F48  -> 14 on screen, contrast 12.0 (28), moved
+[22:12:24.378]   #18 proj 1A6977F85A0 * view 1A699B17F88  -> 14 on screen, contrast 12.0 (28), moved
+[22:12:24.378]   #19 proj 1A6D9A7D3D8 * inverse of 1A69A5755A0  -> 14 on screen, contrast 7.4 (28), moved
+[22:12:24.379]   #20 proj 1A6B548A140 * inverse of 1A69A5755A0  -> 14 on screen, contrast 7.4 (28), moved
+[22:12:24.379]   #21 proj 1A6D9A7D3D8 * inverse of 1A6F6A6D618  -> 14 on screen, contrast 14.6 (14), moved
+[22:12:24.379]   #22 proj 1A6B548A140 * inverse of 1A6F6A6D618  -> 14 on screen, contrast 14.6 (14), moved
+[22:12:24.379]   #23 proj 1A6D9A7CF60 * inverse of 1A6F6A6D618  -> 14 on screen, contrast 14.5 (14), moved
+[22:12:24.380]   #24 proj 1A6977F85A0 * inverse of 1A6F6A6D618  -> 14 on screen, contrast 14.5 (14), moved
+[22:12:24.380]   #25 view-proj 1A6F6A5E9A4 (T)  -> 14 on screen, contrast 14.7 (13), moved
+[22:12:24.380]   #26 view-proj 1A698731D0C (T)  -> 1 on screen, contrast 14.7 (13), moved
+[22:12:24.381]   #27 view-proj 1A6F6A60634 (T)  -> 1 on screen, contrast 14.7 (13), moved
+[22:12:24.381]   #28 proj 1A69988A3B4 * view 1A6985C70B8  -> 14 on screen, contrast 11.6 (14), moved
+[22:12:24.381]   #29 view-proj 1A6DFE57D60 (T)  -> 14 on screen, contrast 16.2 (10), moved
+[22:12:24.381]   #30 view-proj 1A6DFE57C54  -> 14 on screen, contrast 2.5 (28), moved
+[22:12:24.382]   #31 view-proj 1A6ECCE91DC  -> 14 on screen, contrast 1.9 (20), moved
+[22:12:24.382]   #32 view-proj 1A6ECCE392C  -> 14 on screen, contrast 1.9 (20), moved
+[22:12:24.382]   #33 view-proj 1A6ECCE53FC  -> 14 on screen, contrast 1.7 (20), moved
+[22:12:24.382]   #34 view-proj 1A6ECCE605C  -> 14 on screen, contrast 1.5 (20), moved
+[22:12:24.383]   #35 view-proj 1A6DFAD5924 (T)  -> 14 on screen, contrast 0.4 (28), moved
+[22:12:24.383]   #36 view-proj 1A6985D6764  -> 14 on screen, contrast 0.0 (0), moved
+[22:12:24.383]   #37 view-proj 1A6F6A8D89C  -> 14 on screen, contrast 0.0 (0), moved
+[22:12:24.384]   #38 view-proj 1A6F6B61374  -> 14 on screen, contrast 0.0 (0), moved
+[22:12:24.384]   #39 view-proj 1A6985EEA98  -> 1 on screen, contrast 0.0 (0), moved
+[22:12:24.384] Liveness check on the top 3 tied candidates
+[22:12:36.627] step 6/6 'liveness' running
+[22:12:36.627] Liveness check done:
+[22:12:36.627]   #0  changed 555 frames  proj 1A69E24BDD0 * view 1A699B17F88  -> 14 on screen, contrast 89.0 (28), moved
+[22:12:36.628]   #1  changed 555 frames  proj 1A69E24BDD0 * inverse of 1A699B17F48  -> 14 on screen, contrast 89.0 (28), moved
+[22:12:36.628]   #2  changed 555 frames  proj 1A69E24BDD0 * inverse of 1A699B17FC8  -> 14 on screen, contrast 89.0 (28), moved
+[22:12:36.628] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[22:12:36.647] === Find camera finished ===
+
+===== session 2026-10-20 23:00:53  pid 23656  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[23:00:53.553] === Find camera started ===
+[23:00:56.487] step 1/6 'capture before' running
+[23:00:56.533] step 2/6 'search' running
+[23:00:56.533] Searching for the camera: screen 1920x1017, 14 balls
+[23:00:56.534]   ball (1.3520, 8.4460, 8.4664)
+[23:00:56.534]   ball (-0.5197, 8.4460, -6.1043)
+[23:00:56.534]   ball (0.5601, 8.4460, -7.1052)
+[23:00:56.534]   ball (-0.2843, 8.4460, -6.6080)
+[23:00:56.535]   ball (-0.5590, 8.4460, -7.0892)
+[23:00:56.535]   ball (-1.0572, 8.4460, -7.0422)
+[23:00:56.535]   ball (0.8098, 8.4460, -6.6052)
+[23:00:56.535]   ball (0.2780, 8.4460, -5.6185)
+[23:00:56.536]   ball (-0.0017, 8.4460, -6.1194)
+[23:00:56.536]   ball (0.5287, 8.4460, -4.3845)
+[23:00:56.536]   ball (0.2874, 8.4460, -6.6122)
+[23:00:56.536]   ball (1.0601, 8.4460, -7.0863)
+[23:00:56.536]   ball (-0.2562, 8.4460, -5.6434)
+[23:00:56.537]   ball (-0.0041, 8.4460, -7.1114)
+[23:01:48.879] Memory pass: 10 distinct perspective matrices, 17579 rigid matrices (6202 after merging copies), 53018 combined candidates
+[23:01:49.102] Search done in 52.6s: 30000 candidates (balls used: 14)
+[23:01:49.103]   #0  view-proj 213D15259A0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.103]   #1  view-proj 213CD1ADC3C  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.103]   #2  view-proj 2138CBEDC5C  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.103]   #3  view-proj 2138CBEDC3C  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.104]   #4  view-proj 213CD1ADC5C  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.104]   #5  view-proj 213DA17348C (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.104]   #6  view-proj 213B7B60B98  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.104]   #7  view-proj 213D29105E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.105]   #8  view-proj 213CF8D4400 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.105]   #9  view-proj 213FDB46080 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.105]   #10 view-proj nvwgf2umx.dll+51C3DEC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.105]   #11 view-proj nvwgf2umx.dll+517EF68 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.105]   #12 view-proj nvwgf2umx.dll+51A57D4 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.106]   #13 view-proj 2138FDD6354  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.106]   #14 view-proj 2138FDFB078  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.106]   #15 view-proj 2138FE0B078  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.107]   #16 view-proj 2138E2A2FF4 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.107]   #17 view-proj 213F0F4F078  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.107]   #18 view-proj 213F0E4F788  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.107]   #19 view-proj 213CB1168A4  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.107]   #20 view-proj 213C97604DC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.108]   #21 view-proj 213990C40F8  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.108]   #22 view-proj 213C975FEDC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.108]   #23 view-proj 213C975FDBC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.108]   #24 view-proj 2138FEFEA98  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.109]   #25 view-proj 213F0E8EA98  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.109]   #26 view-proj 213F0E6EA98  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.109]   #27 view-proj 2138E3210F4 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.110]   #28 view-proj 213DA17340C (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.110]   #29 view-proj 213AAF34CC4  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.110]   #30 view-proj 213FDD10FEC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.110]   #31 view-proj 213B7BC4854  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.111]   #32 view-proj 213B7BC8D94  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.111]   #33 view-proj nvwgf2umx.dll+51A57B0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.111]   #34 view-proj nvwgf2umx.dll+517EF44 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.111]   #35 view-proj 213B7BC8EB4  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.112]   #36 view-proj 213AAF35F84  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.112]   #37 view-proj 213991F3AAC  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.112]   #38 view-proj 213CA28303C  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.112]   #39 view-proj 213CD1F387C  -> 14 on screen, contrast 0.0 (0)
+[23:01:49.145] step 3/6 'check' running
+[23:02:03.461] step 4/6 'capture after' running
+[23:02:03.502] step 5/6 're-check' running
+[23:02:03.502] Re-check: frames before ok / after ok, ball radius 0.2944
+[23:02:05.029] Re-check after the camera moved:
+[23:02:05.029]   #0  view-proj 2138FDE6078  -> 1 on screen, contrast 53.2 (15), moved
+[23:02:05.030]   #1  view-proj 213986A3764 (T)  -> 14 on screen, contrast 10.4 (28), moved
+[23:02:05.030]   #2  view-proj 2139889D694 (T)  -> 14 on screen, contrast 10.0 (28), moved
+[23:02:05.030]   #3  view-proj 21398814EC4 (T)  -> 14 on screen, contrast 8.4 (28), moved
+[23:02:05.030]   #4  view-proj 2139890BC44 (T)  -> 14 on screen, contrast 8.1 (28), moved
+[23:02:05.031]   #5  view-proj 21399147860 (T)  -> 14 on screen, contrast 0.0 (0), moved
+[23:02:05.031]   #6  proj 2138E5D28B0 * view 2138FE0C6C8  -> 14 on screen, contrast 0.0 (0), moved
+[23:02:05.031]   #7  view-proj 213F0F53FD0  -> 14 on screen, contrast 0.0 (0), moved
+[23:02:05.031]   #8  view-proj 213F0E67A2C  -> 1 on screen, contrast 0.0 (0), moved
+[23:02:05.031]   #9  proj 2138E5D28B0 * view 2138FE194A0  -> 1 on screen, contrast 0.4 (1), moved
+[23:02:05.032]   #10 view-proj 2138FE0B07C  -> 1 on screen, contrast 0.2 (1), moved
+[23:02:05.032]   #11 view-proj 213F0E6EA9C  -> 1 on screen, contrast 0.0 (0), moved
+[23:02:05.032]   #12 view-proj 213FFA58C2C (T)  -> 14 on screen, contrast 74.3 (28)
+[23:02:05.032]   #13 view-proj 213FFE440D0 (T)  -> 14 on screen, contrast 70.0 (28)
+[23:02:05.032]   #14 view-proj 213D3503B28 (T)  -> 14 on screen, contrast 70.6 (26)
+[23:02:05.033]   #15 view-proj 213D3510D28 (T)  -> 14 on screen, contrast 70.6 (26)
+[23:02:05.033]   #16 view-proj 213FFA5FC48 (T)  -> 14 on screen, contrast 57.6 (28)
+[23:02:05.033]   #17 view-proj 2138E5B55D4 (T)  -> 14 on screen, contrast 61.4 (26)
+[23:02:05.033]   #18 view-proj 213FFA448E8 (T)  -> 14 on screen, contrast 57.0 (28)
+[23:02:05.034]   #19 view-proj 2138FDD8BFC  -> 14 on screen, contrast 56.6 (28)
+[23:02:05.034]   #20 view-proj 213F4E278FC  -> 14 on screen, contrast 60.3 (26)
+[23:02:05.034]   #21 view-proj 213FFE79F38 (T)  -> 14 on screen, contrast 56.0 (28)
+[23:02:05.034]   #22 view-proj 213FF9DE888 (T)  -> 14 on screen, contrast 55.3 (28)
+[23:02:05.035]   #23 view-proj 213CD1F2E74  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.035]   #24 view-proj 213CD1F30A4  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.035]   #25 view-proj 213CD1F2E58  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.035]   #26 view-proj 213CD1F3088  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.036]   #27 view-proj 213CD1F306C  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.036]   #28 view-proj 2138CC32FE0  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.036]   #29 view-proj 213CD1F3050  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.036]   #30 view-proj 2138CC32FC4  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.036]   #31 view-proj 213CD1F3018  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.037]   #32 view-proj 2138CC32FA8  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.037]   #33 view-proj 213CD1F2FFC  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.037]   #34 view-proj 213CD1F2FE0  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.037]   #35 view-proj 213CD1F2FC4  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.038]   #36 view-proj 2138CC32F8C  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.038]   #37 view-proj 2138CC32E58  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.038]   #38 view-proj 2138CC32E74  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.038]   #39 view-proj 2138CC32E90  -> 14 on screen, contrast 59.0 (26)
+[23:02:05.038] Liveness check on the top 1 tied candidates
+[23:02:22.475] step 6/6 'liveness' running
+[23:02:22.475] Liveness check done:
+[23:02:22.475]   #0  changed 0 frames  view-proj 2138FDE6078  -> 1 on screen, contrast 53.2 (15), moved
+[23:02:22.475] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[23:02:22.494] === Find camera finished ===
+[23:02:34.836] Profile: none of 0 equivalent camera copies sits in an object with a type pointer
+[23:02:34.956] === Find camera started ===
+[23:02:37.934] step 1/6 'capture before' running
+[23:02:37.980] step 2/6 'search' running
+[23:02:37.981] Searching for the camera: screen 1920x1017, 14 balls
+[23:02:37.981]   ball (1.3520, 8.4460, 8.4664)
+[23:02:37.981]   ball (-0.5197, 8.4460, -6.1043)
+[23:02:37.982]   ball (0.5601, 8.4460, -7.1052)
+[23:02:37.982]   ball (-0.2843, 8.4460, -6.6080)
+[23:02:37.982]   ball (-0.5590, 8.4460, -7.0892)
+[23:02:37.983]   ball (-1.0572, 8.4460, -7.0422)
+[23:02:37.983]   ball (0.8098, 8.4460, -6.6052)
+[23:02:37.983]   ball (0.2780, 8.4460, -5.6185)
+[23:02:37.983]   ball (-0.0017, 8.4460, -6.1194)
+[23:02:37.984]   ball (0.5287, 8.4460, -4.3845)
+[23:02:37.984]   ball (0.2874, 8.4460, -6.6122)
+[23:02:37.984]   ball (1.0601, 8.4460, -7.0863)
+[23:02:37.984]   ball (-0.2562, 8.4460, -5.6434)
+[23:02:37.985]   ball (-0.0041, 8.4460, -7.1114)
+[23:03:32.785] Memory pass: 13 distinct perspective matrices, 75828 rigid matrices (28092 after merging copies), 48948 combined candidates
+[23:03:34.410] Search done in 56.4s: 30000 candidates (balls used: 14)
+[23:03:34.410]   #0  view-proj 213BB23D120 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.411]   #1  view-proj 213D15259A0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.411]   #2  view-proj 213BB24DFE0  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.411]   #3  view-proj 213BB24E0A0  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.412]   #4  view-proj 213CD1ADC5C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.412]   #5  view-proj 213BB24E160  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.412]   #6  view-proj 213CD1ADC3C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.412]   #7  view-proj 2138CBEDC3C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.412]   #8  view-proj 2138CBEDC5C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.413]   #9  view-proj 213BB24E220  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.413]   #10 view-proj 213DA17348C (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.413]   #11 view-proj 213BB20C160 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.413]   #12 view-proj 213B7B60B98  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.414]   #13 view-proj 213BB1DA4E0  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.414]   #14 view-proj 213D29105E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.414]   #15 view-proj 213BB24E2E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.414]   #16 view-proj 213CF8D4400 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.414]   #17 view-proj 213BB1D9820 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.415]   #18 view-proj 213FDB46080 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.415]   #19 view-proj 213BB24C5A0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.415]   #20 view-proj nvwgf2umx.dll+51C3DEC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.415]   #21 view-proj 213BB1DB9E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.416]   #22 view-proj 213BB1DBAA0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.416]   #23 view-proj 213BB1DBB60 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.416]   #24 view-proj nvwgf2umx.dll+517EF68 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.416]   #25 view-proj nvwgf2umx.dll+51A57D4 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.416]   #26 view-proj 213BB29F15C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.417]   #27 view-proj 213BB29EFDC  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.417]   #28 view-proj 213BB29C5DC  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.417]   #29 view-proj 213BB741ADC  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.418]   #30 view-proj 213BB29EF1C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.418]   #31 view-proj 213BB29E55C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.418]   #32 view-proj 213B1E5BB9C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.418]   #33 view-proj 213BB29D89C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.419]   #34 view-proj 213BB29C2DC  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.419]   #35 view-proj 213BB29EE5C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.419]   #36 view-proj 213C975FDBC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.419]   #37 view-proj 213C975FEDC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.419]   #38 view-proj 213BB29ED9C  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.420]   #39 view-proj 213F0F4F484  -> 14 on screen, contrast 0.0 (0)
+[23:03:34.451] step 3/6 'check' running
+[23:03:37.859] step 4/6 'capture after' running
+[23:03:37.901] step 5/6 're-check' running
+[23:03:37.902] Re-check: frames before ok / after ok, ball radius 0.2944
+[23:03:38.613] Re-check after the camera moved:
+[23:03:38.613]   #0  view-proj 21398814EC4 (T)  -> 14 on screen, contrast 22.7 (28), moved
+[23:03:38.613]   #1  view-proj 2139889D694 (T)  -> 14 on screen, contrast 22.5 (28), moved
+[23:03:38.614]   #2  view-proj 213986A3764 (T)  -> 14 on screen, contrast 21.1 (28), moved
+[23:03:38.614]   #3  view-proj 2139890BC44 (T)  -> 14 on screen, contrast 19.4 (28), moved
+[23:03:38.614]   #4  view-proj 2138FE0BB9C  -> 14 on screen, contrast 36.3 (13), moved
+[23:03:38.614]   #5  view-proj 213A2B82340  -> 14 on screen, contrast 28.5 (13), moved
+[23:03:38.615]   #6  view-proj 21399147860 (T)  -> 14 on screen, contrast 0.0 (0), moved
+[23:03:38.615]   #7  view-proj 213B1E67A2C  -> 14 on screen, contrast 0.0 (0), moved
+[23:03:38.615]   #8  view-proj 2138FE243F4  -> 14 on screen, contrast 0.0 (0), moved
+[23:03:38.616]   #9  view-proj 2138FF6FFE8  -> 14 on screen, contrast 0.0 (0), moved
+[23:03:38.616]   #10 proj 2138E0E669C * inverse of 2138FE304C8  -> 14 on screen, contrast 0.0 (0), moved
+[23:03:38.616]   #11 proj 2138FDC6140 * inverse of 2138FE304C8  -> 14 on screen, contrast 0.0 (0), moved
+[23:03:38.616]   #12 proj 2138E5D1258 * inverse of 2138FE304C8  -> 14 on screen, contrast 0.0 (0), moved
+[23:03:38.616]   #13 view-proj 2138FE17A2C  -> 1 on screen, contrast 0.0 (0), moved
+[23:03:38.617]   #14 view-proj 2138FE1F07C  -> 1 on screen, contrast 0.0 (0), moved
+[23:03:38.617]   #15 view-proj 2138FE31984  -> 1 on screen, contrast 0.0 (0), moved
+[23:03:38.617]   #16 view-proj 2138FF1B8A0  -> 1 on screen, contrast 0.0 (0), moved
+[23:03:38.617]   #17 view-proj 213FFA58C2C (T)  -> 14 on screen, contrast 70.3 (28)
+[23:03:38.618]   #18 view-proj 213FFE440D0 (T)  -> 14 on screen, contrast 69.4 (28)
+[23:03:38.618]   #19 view-proj 213D3503B28 (T)  -> 14 on screen, contrast 71.0 (26)
+[23:03:38.618]   #20 view-proj 213D3510D28 (T)  -> 14 on screen, contrast 71.0 (26)
+[23:03:38.618]   #21 view-proj 2138FDD8BFC  -> 14 on screen, contrast 65.8 (28)
+[23:03:38.618]   #22 view-proj 213FFA448E8 (T)  -> 14 on screen, contrast 61.4 (28)
+[23:03:38.619]   #23 proj 2138E0E669C * view 213F0FBB138  -> 14 on screen, contrast 61.3 (28)
+[23:03:38.619]   #24 proj 2138E0E669C * inverse of 213F0FBB178  -> 14 on screen, contrast 61.3 (28)
+[23:03:38.619]   #25 proj 2138E0E669C * inverse of 213F0FBB0F8  -> 14 on screen, contrast 61.3 (28)
+[23:03:38.620]   #26 view-proj 2138E5B55D4 (T)  -> 14 on screen, contrast 65.4 (26)
+[23:03:38.620]   #27 view-proj 213FFA5FC48 (T)  -> 14 on screen, contrast 59.3 (28)
+[23:03:38.620]   #28 view-proj 213C975F044  -> 14 on screen, contrast 59.1 (28)
+[23:03:38.620]   #29 view-proj 213F4E278FC  -> 14 on screen, contrast 62.9 (26)
+[23:03:38.620]   #30 view-proj 213FFE79F38 (T)  -> 14 on screen, contrast 58.2 (28)
+[23:03:38.621]   #31 view-proj 213FFEA06FC (T)  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.621]   #32 view-proj 2138CC32E58  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.621]   #33 view-proj 2138CC32E74  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.621]   #34 view-proj 2138CC32E90  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.621]   #35 view-proj 213CD1F306C  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.622]   #36 view-proj 2138CC32EAC  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.622]   #37 view-proj 2138CC32EC8  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.622]   #38 view-proj 213CD1F3088  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.623]   #39 view-proj 2138CC32EE4  -> 14 on screen, contrast 61.4 (26)
+[23:03:38.623] Liveness check on the top 4 tied candidates
+[23:03:40.209] step 6/6 'liveness' running
+[23:03:40.210] Liveness check done:
+[23:03:40.210]   #0  changed 93 frames  view-proj 21398814EC4 (T)  -> 14 on screen, contrast 22.7 (28), moved
+[23:03:40.210]   #1  changed 93 frames  view-proj 2139889D694 (T)  -> 14 on screen, contrast 22.5 (28), moved
+[23:03:40.210]   #2  changed 93 frames  view-proj 213986A3764 (T)  -> 14 on screen, contrast 21.1 (28), moved
+[23:03:40.211]   #3  changed 93 frames  view-proj 2139890BC44 (T)  -> 14 on screen, contrast 19.4 (28), moved
+[23:03:40.211] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[23:03:40.229] === Find camera finished ===
+[23:03:52.582] Using #0
+[23:03:52.582] Profile: camera anchored via view-proj 21398814EC4 (T)  -> 14 on screen, contrast 22.7 (28), moved (type exe+0x349AA18)
+[23:04:42.941] Using #0
+[23:04:42.941] Profile: camera anchored via view-proj 21398814EC4 (T)  -> 14 on screen, contrast 22.7 (28), moved (type exe+0x349AA18)
+[23:04:43.453] === Find camera started ===
+[23:04:45.350] step 1/6 'capture before' running
+[23:04:45.417] step 2/6 'search' running
+[23:04:45.417] Searching for the camera: screen 1920x1017, 14 balls
+[23:04:45.417]   ball (1.3520, 8.4460, 8.4664)
+[23:04:45.417]   ball (-0.5197, 8.4460, -6.1043)
+[23:04:45.418]   ball (0.5601, 8.4460, -7.1052)
+[23:04:45.418]   ball (-0.2843, 8.4460, -6.6080)
+[23:04:45.418]   ball (-0.5590, 8.4460, -7.0892)
+[23:04:45.418]   ball (-1.0572, 8.4460, -7.0422)
+[23:04:45.419]   ball (0.8098, 8.4460, -6.6052)
+[23:04:45.419]   ball (0.2780, 8.4460, -5.6185)
+[23:04:45.419]   ball (-0.0017, 8.4460, -6.1194)
+[23:04:45.419]   ball (0.5287, 8.4460, -4.3845)
+[23:04:45.419]   ball (0.2874, 8.4460, -6.6122)
+[23:04:45.420]   ball (1.0601, 8.4460, -7.0863)
+[23:04:45.420]   ball (-0.2562, 8.4460, -5.6434)
+[23:04:45.420]   ball (-0.0041, 8.4460, -7.1114)
+[23:05:39.779] Memory pass: 13 distinct perspective matrices, 39593 rigid matrices (22519 after merging copies), 53127 combined candidates
+[23:05:41.185] Search done in 55.8s: 30000 candidates (balls used: 14)
+[23:05:41.185]   #0  view-proj 213BCC21060 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.186]   #1  view-proj 213D15259A0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.186]   #2  view-proj 213BCCE32E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.186]   #3  view-proj 213BCC4EC60  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.187]   #4  view-proj 213BCCE3460  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.187]   #5  view-proj 213BCCE3520  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.187]   #6  view-proj 213B7B44318  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.187]   #7  view-proj 213B7B8D518  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.188]   #8  view-proj 213CD1ADC5C  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.188]   #9  view-proj 213BCC4EA20  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.188]   #10 view-proj 213BCCE35E0  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.188]   #11 view-proj 2138CBEDC3C  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.189]   #12 view-proj 2138CBEDC5C  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.189]   #13 view-proj 213BCCE33A0  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.189]   #14 view-proj 213B7B78C38  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.189]   #15 view-proj 213BCC4EAE0  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.190]   #16 view-proj 213B7B78C58  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.190]   #17 view-proj 213BCC4EBA0  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.190]   #18 view-proj 213CD1ADC3C  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.191]   #19 view-proj 213DA17348C (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.191]   #20 view-proj 213BCCE36A0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.191]   #21 view-proj 213BCC1CE60 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.192]   #22 view-proj 213BCCE3760  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.192]   #23 view-proj 213BCBDDFE0  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.192]   #24 view-proj 213BCC4ED20 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.192]   #25 view-proj 213BCCE3820 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.192]   #26 view-proj 213D29105E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.193]   #27 view-proj 213CF8D4400 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.193]   #28 view-proj 213BCCE38E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.193]   #29 view-proj 213BCBCC2E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.193]   #30 view-proj 213BCC4D8E0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.194]   #31 view-proj 213BCCE39A0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.194]   #32 view-proj 213FDB46080 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.194]   #33 view-proj 213BCCE3A60 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.194]   #34 view-proj 213BCBCFA60 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.195]   #35 view-proj nvwgf2umx.dll+51C3DEC (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.195]   #36 view-proj 213BCCE3B20 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.195]   #37 view-proj nvwgf2umx.dll+51A57D4 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.195]   #38 view-proj nvwgf2umx.dll+517EF68 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.196]   #39 view-proj 213BCBCFBE0 (T)  -> 14 on screen, contrast 0.0 (0)
+[23:05:41.226] step 3/6 'check' running
+[23:05:44.952] step 4/6 'capture after' running
+[23:05:44.998] step 5/6 're-check' running
+[23:05:44.998] Re-check: frames before ok / after ok, ball radius 0.2944
+[23:05:45.702] Re-check after the camera moved:
+[23:05:45.702]   #0  proj 2138E0E669C * inverse of 213CFA63598  -> 14 on screen, contrast 91.8 (28), moved
+[23:05:45.702]   #1  proj 2138E0E669C * view 213CFA635D8  -> 14 on screen, contrast 91.8 (28), moved
+[23:05:45.702]   #2  proj 2138E0E669C * inverse of 213CFA63618  -> 14 on screen, contrast 91.8 (28), moved
+[23:05:45.703]   #3  view-proj 2139889D694 (T)  -> 14 on screen, contrast 15.7 (28), moved
+[23:05:45.703]   #4  view-proj 213986A3764 (T)  -> 14 on screen, contrast 13.6 (28), moved
+[23:05:45.703]   #5  view-proj 2139890BC44 (T)  -> 14 on screen, contrast 13.4 (28), moved
+[23:05:45.703]   #6  view-proj 21398814EC4 (T)  -> 14 on screen, contrast 10.3 (28), moved
+[23:05:45.704]   #7  proj 2138FDC6140 * view 213CFA635D8  -> 14 on screen, contrast 2.2 (28), moved
+[23:05:45.704]   #8  proj 2138E5D1258 * inverse of 213CFA63598  -> 14 on screen, contrast 2.2 (28), moved
+[23:05:45.704]   #9  proj 2138E5D1258 * inverse of 213CFA63618  -> 14 on screen, contrast 2.2 (28), moved
+[23:05:45.704]   #10 proj 2138FDC6140 * inverse of 213CFA63598  -> 14 on screen, contrast 2.2 (28), moved
+[23:05:45.705]   #11 proj 2138E5D1258 * view 213CFA635D8  -> 14 on screen, contrast 2.2 (28), moved
+[23:05:45.705]   #12 proj 2138FDC6140 * inverse of 213CFA63618  -> 14 on screen, contrast 2.2 (28), moved
+[23:05:45.705]   #13 view-proj 21399147860 (T)  -> 14 on screen, contrast 0.0 (0), moved
+[23:05:45.705]   #14 view-proj 213B1E89504  -> 14 on screen, contrast 0.0 (0), moved
+[23:05:45.706]   #15 view-proj 213F0F618E4  -> 14 on screen, contrast 0.0 (0), moved
+[23:05:45.706]   #16 view-proj 213A69E3600 (T)  -> 14 on screen, contrast 0.0 (0), moved
+[23:05:45.706]   #17 proj 2138FDD8A84 * view 213CFA743E0  -> 14 on screen, contrast 0.0 (28), moved
+[23:05:45.706]   #18 proj 2138E0E66EC * view 213CFA743E0  -> 14 on screen, contrast 0.0 (28), moved
+[23:05:45.707]   #19 view-proj 213F0E8C208  -> 1 on screen, contrast 0.0 (0), moved
+[23:05:45.707]   #20 view-proj 213F0F4F07C  -> 1 on screen, contrast 0.0 (0), moved
+[23:05:45.707]   #21 view-proj 213B1F4F07C  -> 1 on screen, contrast 0.0 (0), moved
+[23:05:45.707]   #22 view-proj 213FFA58C2C (T)  -> 14 on screen, contrast 74.5 (28)
+[23:05:45.707]   #23 view-proj 213FFA448E8 (T)  -> 14 on screen, contrast 72.4 (28)
+[23:05:45.708]   #24 view-proj 213FFE440D0 (T)  -> 14 on screen, contrast 70.8 (28)
+[23:05:45.708]   #25 view-proj 2138FDD8BFC  -> 14 on screen, contrast 69.8 (28)
+[23:05:45.708]   #26 view-proj 2138E5B55D4 (T)  -> 14 on screen, contrast 72.3 (26)
+[23:05:45.708]   #27 view-proj 213D3510D28 (T)  -> 14 on screen, contrast 69.5 (26)
+[23:05:45.709]   #28 view-proj 213D3503B28 (T)  -> 14 on screen, contrast 69.5 (26)
+[23:05:45.709]   #29 view-proj 213FFEA06FC (T)  -> 14 on screen, contrast 67.7 (26)
+[23:05:45.709]   #30 view-proj 213FF78A8D0  -> 14 on screen, contrast 62.8 (28)
+[23:05:45.709]   #31 view-proj 213F4E278FC  -> 14 on screen, contrast 66.8 (26)
+[23:05:45.709]   #32 view-proj 213FFA5FC48 (T)  -> 14 on screen, contrast 61.1 (28)
+[23:05:45.710]   #33 view-proj 2138CC32E58  -> 14 on screen, contrast 65.4 (26)
+[23:05:45.710]   #34 view-proj 213CD1F2F38  -> 14 on screen, contrast 65.4 (26)
+[23:05:45.710]   #35 view-proj 2138CC32E74  -> 14 on screen, contrast 65.4 (26)
+[23:05:45.710]   #36 view-proj 2138CC32E90  -> 14 on screen, contrast 65.4 (26)
+[23:05:45.710]   #37 view-proj 2138CC32EAC  -> 14 on screen, contrast 65.4 (26)
+[23:05:45.711]   #38 view-proj 2138CC32EC8  -> 14 on screen, contrast 65.4 (26)
+[23:05:45.711]   #39 view-proj 213CD1F2F1C  -> 14 on screen, contrast 65.4 (26)
+[23:05:45.711] Liveness check on the top 3 tied candidates
+[23:05:47.221] step 6/6 'liveness' running
+[23:05:47.221] Liveness check done:
+[23:05:47.222]   #0  changed 41 frames  proj 2138E0E669C * inverse of 213CFA63598  -> 14 on screen, contrast 91.8 (28), moved
+[23:05:47.222]   #1  changed 41 frames  proj 2138E0E669C * view 213CFA635D8  -> 14 on screen, contrast 91.8 (28), moved
+[23:05:47.222]   #2  changed 41 frames  proj 2138E0E669C * inverse of 213CFA63618  -> 14 on screen, contrast 91.8 (28), moved
+[23:05:47.222] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[23:05:47.242] === Find camera finished ===
+[23:05:59.809] Profile: none of 0 equivalent camera copies sits in an object with a type pointer
+[23:06:12.167] Installed 27 camera candidates from the profile: view-proj 21398814EC4 (T)  -> 13 on screen, contrast 0.0 (0)
+
+===== session 2026-10-20 23:22:25  pid 17544  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[23:22:25.837] Installed 27 camera candidates from the profile: view-proj 22B897D75B4 (T)  -> 0 on screen, contrast 0.0 (0) (cue ball not on screen right now)
+[23:23:42.496] Using #0
+[23:23:42.496] Profile: camera anchored via view-proj 22B897D75B4 (T)  -> 0 on screen, contrast 0.0 (0) (type exe+0x349AA18)
+[23:24:07.139] Using #0
+[23:24:07.139] Profile: camera anchored via view-proj 22B897D75B4 (T)  -> 0 on screen, contrast 0.0 (0) (type exe+0x349AA18)
+[23:24:12.129] === Find camera started ===
+[23:24:15.886] step 1/6 'capture before' running
+[23:24:15.928] step 2/6 'search' running
+[23:24:15.928] Searching for the camera: screen 1920x1017, 16 balls
+[23:24:15.928]   ball (-2.7768, 8.4460, 9.0206)
+[23:24:15.929]   ball (0.5200, 8.4460, -7.0492)
+[23:24:15.929]   ball (-0.5200, 8.4460, -6.1496)
+[23:24:15.929]   ball (0.2600, 8.4460, -6.5994)
+[23:24:15.929]   ball (1.0400, 8.4460, -7.0492)
+[23:24:15.930]   ball (0.7800, 8.4460, -6.5994)
+[23:24:15.930]   ball (0.0000, 8.4460, -5.2500)
+[23:24:15.930]   ball (-0.2600, 8.4460, -5.6998)
+[23:24:15.930]   ball (0.0000, 8.4460, -7.0492)
+[23:24:15.931]   ball (-0.7800, 8.4460, -6.5994)
+[23:24:15.931]   ball (-0.5200, 8.4460, -7.0492)
+[23:24:15.931]   ball (0.5200, 8.4460, -6.1496)
+[23:24:15.931]   ball (-0.2600, 8.4460, -6.5994)
+[23:24:15.932]   ball (0.2600, 8.4460, -5.6998)
+[23:24:15.932]   ball (-1.0400, 8.4460, -7.0492)
+[23:24:15.932]   ball (0.0000, 8.4460, -6.1496)
+[23:25:06.994] Memory pass: 10 distinct perspective matrices, 47132 rigid matrices (21190 after merging copies), 31950 combined candidates
+[23:25:07.783] Search done in 51.9s: 30000 candidates (balls used: 16)
+[23:25:07.784]   #0  view-proj 22BF00E9518 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.784]   #1  view-proj 22BF00E99A8 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.784]   #2  view-proj 22BF00EAAE8 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.784]   #3  view-proj 22B957DE4AC  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.785]   #4  view-proj 22B957DF5BC  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.785]   #5  view-proj 22BFCE8368C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.785]   #6  view-proj 22BA097725C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.786]   #7  view-proj 22BE9872A64 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.786]   #8  view-proj 22B90532A9C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.786]   #9  view-proj 22BBE02DC1C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.786]   #10 view-proj 22B90AC413C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.787]   #11 view-proj 22B9043F74C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.787]   #12 view-proj 22B907983FC  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.787]   #13 view-proj 22B9079BD5C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.787]   #14 view-proj 22BC05F3D4C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.788]   #15 view-proj 22B82C3DC1C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.788]   #16 view-proj 22B90BA3E2C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.788]   #17 view-proj 22B90B9DE8C  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.788]   #18 view-proj 22BFCEAD534  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.789]   #19 view-proj 22BFCEAB8B4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.789]   #20 view-proj 22BA104E844  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.789]   #21 view-proj 22BA104D834  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.789]   #22 view-proj 22B96253894  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.790]   #23 view-proj 22BA10467C4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.790]   #24 view-proj 22BA104C824  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.790]   #25 view-proj 22BA104B814  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.790]   #26 view-proj 22B96253B94  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.791]   #27 view-proj 22B96253B34  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.791]   #28 view-proj 22B96253A74  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.791]   #29 view-proj 22B962539B4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.791]   #30 view-proj 22BA1050864  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.792]   #31 view-proj 22B96253954  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.792]   #32 view-proj 22BA10413B4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.792]   #33 view-proj 22B962537D4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.793]   #34 view-proj 22B96253774  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.793]   #35 view-proj 22B962536B4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.793]   #36 view-proj 22BA10497F4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.794]   #37 view-proj 22BBE02D6D4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.794]   #38 view-proj 22B82C3D6D4  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.794]   #39 view-proj 22BC09B93CC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:25:07.812] step 3/6 'check' running
+[23:25:10.992] step 4/6 'capture after' running
+[23:25:11.038] step 5/6 're-check' running
+[23:25:11.038] Re-check: frames before ok / after ok, ball radius 0.2944
+[23:25:12.055] Re-check after the camera moved:
+[23:25:12.055]   #0  view-proj 22B88E60974 (T)  -> 16 on screen, contrast 23.8 (32), moved
+[23:25:12.056]   #1  proj 22B80F1455C * view 22BE4688090  -> 16 on screen, contrast 42.7 (16), moved
+[23:25:12.056]   #2  view-proj 22B88D30764 (T)  -> 16 on screen, contrast 20.6 (32), moved
+[23:25:12.056]   #3  view-proj 22B88EC2054 (T)  -> 16 on screen, contrast 11.7 (32), moved
+[23:25:12.056]   #4  view-proj 22B88F51DF4 (T)  -> 16 on screen, contrast 11.1 (32), moved
+[23:25:12.057]   #5  view-proj 22BE47460D4  -> 16 on screen, contrast 20.9 (16), moved
+[23:25:12.057]   #6  proj 22B88C8BD18 * inverse of 22BC12F1308  -> 16 on screen, contrast 8.5 (32), moved
+[23:25:12.057]   #7  proj 22B95F8E840 * inverse of 22BC12F1308  -> 16 on screen, contrast 8.5 (32), moved
+[23:25:12.057]   #8  proj 22B95F8E840 * inverse of 22BC12F1288  -> 16 on screen, contrast 8.5 (32), moved
+[23:25:12.058]   #9  proj 22B88C8BD18 * inverse of 22BC12F1288  -> 16 on screen, contrast 8.5 (32), moved
+[23:25:12.058]   #10 proj 22B88C8BD18 * view 22BC12F12C8  -> 16 on screen, contrast 8.5 (32), moved
+[23:25:12.058]   #11 proj 22B95F8E840 * view 22BC12F12C8  -> 16 on screen, contrast 8.5 (32), moved
+[23:25:12.058]   #12 proj 22B88C8D370 * view 22BC12F12C8  -> 16 on screen, contrast 3.5 (32), moved
+[23:25:12.059]   #13 proj 22B88C8D370 * inverse of 22BC12F1288  -> 16 on screen, contrast 3.5 (32), moved
+[23:25:12.059]   #14 proj 22B88C8D370 * inverse of 22BC12F1308  -> 16 on screen, contrast 3.5 (32), moved
+[23:25:12.059]   #15 view-proj 22BA148F22C (T)  -> 1 on screen, contrast 41.9 (2), moved
+[23:25:12.059]   #16 proj 22B88C8D370 * view 22BC0888F40  -> 16 on screen, contrast 0.9 (31), moved
+[23:25:12.059]   #17 view-proj 22B88F528FC (T)  -> 16 on screen, contrast 0.7 (32), moved
+[23:25:12.059]   #18 view-proj 22B88EC2B5C (T)  -> 16 on screen, contrast 0.7 (32), moved
+[23:25:12.060]   #19 view-proj 22BE98555AC (T)  -> 16 on screen, contrast 2.6 (8), moved
+[23:25:12.060]   #20 view-proj 22B88D3126C (T)  -> 16 on screen, contrast 0.6 (32), moved
+[23:25:12.060]   #21 view-proj 22B88E6147C (T)  -> 16 on screen, contrast 0.7 (32), moved
+[23:25:12.060]   #22 view-proj 22BA0C4CC0C  -> 12 on screen, contrast 2.0 (4), moved
+[23:25:12.061]   #23 view-proj 22BA0DB794C  -> 12 on screen, contrast 1.9 (4), moved
+[23:25:12.061]   #24 proj 22B88C8D370 * inverse of 22BC0888F40  -> 16 on screen, contrast 0.2 (16), moved
+[23:25:12.061]   #25 view-proj 22BA0C46A6C  -> 12 on screen, contrast 2.2 (2), moved
+[23:25:12.061]   #26 view-proj 22B88EC2804  -> 1 on screen, contrast 2.7 (1), moved
+[23:25:12.061]   #27 view-proj 22B80F82B6C  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.062]   #28 view-proj 22BE468C0D0  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.062]   #29 view-proj 22B899E80AC (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.062]   #30 view-proj 22BA148F748 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.062]   #31 view-proj 22B897ADB5C (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.063]   #32 view-proj 22BA14919C0 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.063]   #33 view-proj 22B895BA284 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.063]   #34 view-proj 22BA14923D8 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.063]   #35 view-proj 22BA1492460 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.064]   #36 view-proj 22B895BC1FC (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.064]   #37 view-proj 22B895BC3A4 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.064]   #38 view-proj 22BA1492240 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.064]   #39 view-proj 22B895BBD04 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:25:12.064] Liveness check on the top 3 tied candidates
+[23:25:15.447] step 6/6 'liveness' running
+[23:25:15.447] Liveness check done:
+[23:25:15.447]   #0  changed 187 frames  view-proj 22B88E60974 (T)  -> 16 on screen, contrast 23.8 (32), moved
+[23:25:15.447]   #1  changed 187 frames  view-proj 22B88D30764 (T)  -> 16 on screen, contrast 20.6 (32), moved
+[23:25:15.448]   #2  changed 40 frames  proj 22B80F1455C * view 22BE4688090  -> 16 on screen, contrast 42.7 (16), moved
+[23:25:15.448] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[23:25:15.466] === Find camera finished ===
+[23:25:27.718] Using #0
+[23:25:27.719] Profile: camera anchored via view-proj 22B88E60974 (T)  -> 16 on screen, contrast 23.8 (32), moved (type exe+0x4574790)
+[23:25:44.313] Using #1
+[23:25:45.049] Installed 3076 camera candidates from the profile: view-proj 22BE9A7E8DC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:25:47.885] Using #1
+[23:25:49.190] Using #2
+[23:25:51.189] Using #3
+[23:25:53.257] Using #4
+[23:25:53.807] Using #5
+[23:25:54.665] Using #6
+[23:25:55.113] Using #7
+[23:25:55.545] Using #8
+[23:25:56.006] Using #9
+[23:25:56.443] Using #10
+[23:25:56.880] Using #11
+[23:25:57.539] Using #12
+[23:25:57.994] Using #13
+[23:25:58.376] Using #14
+[23:25:59.661] Using #0
+[23:26:25.165] === Find camera started ===
+[23:26:29.491] step 1/6 'capture before' running
+[23:26:29.532] step 2/6 'search' running
+[23:26:29.532] Searching for the camera: screen 1920x1017, 16 balls
+[23:26:29.532]   ball (5.2286, 8.4460, -3.5035)
+[23:26:29.533]   ball (3.9542, 8.4460, -8.3098)
+[23:26:29.533]   ball (-2.7388, 8.4460, -5.3391)
+[23:26:29.533]   ball (1.7065, 8.4460, -8.1066)
+[23:26:29.533]   ball (4.6224, 8.4460, -7.6700)
+[23:26:29.534]   ball (4.4610, 8.4460, -6.6347)
+[23:26:29.534]   ball (-4.4335, 8.4460, 2.7346)
+[23:26:29.534]   ball (-2.4936, 8.4460, -3.5794)
+[23:26:29.534]   ball (0.7298, 8.4460, -9.3746)
+[23:26:29.534]   ball (-3.9772, 8.4460, -7.5159)
+[23:26:29.535]   ball (-0.0481, 8.4460, -8.6248)
+[23:26:29.535]   ball (3.5827, 8.4460, -4.8108)
+[23:26:29.535]   ball (-3.2873, 8.4460, -7.7778)
+[23:26:29.535]   ball (-0.8481, 8.4460, -4.0198)
+[23:26:29.536]   ball (-4.8862, 8.4460, -7.4355)
+[23:26:29.536]   ball (-1.2270, 8.4460, -8.4515)
+[23:27:20.618] Memory pass: 10 distinct perspective matrices, 7656 rigid matrices (2645 after merging copies), 32600 combined candidates
+[23:27:20.709] Search done in 51.2s: 30000 candidates (balls used: 16)
+[23:27:20.709]   #0  view-proj 22BFF11897C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.710]   #1  view-proj 22BEA20F54C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.710]   #2  view-proj 22BFF11891C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.710]   #3  view-proj 22BC383F50C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.710]   #4  view-proj 22BE98555AC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.711]   #5  view-proj 22BFC93E64C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.711]   #6  view-proj 22BFCC577FC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.711]   #7  view-proj 22BFCCBDB5C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.712]   #8  view-proj 22BFF11879C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.712]   #9  view-proj 22BFCCBDB3C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.712]   #10 view-proj 22BFF11877C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.712]   #11 view-proj 22BFF11861C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.713]   #12 view-proj 22BF02AED0C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.713]   #13 view-proj 22BFCDB6AA4  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.713]   #14 view-proj 22BFCCBD99C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.713]   #15 view-proj 22BFCD7E6A0 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.714]   #16 view-proj 22BFC93E50C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.714]   #17 view-proj 22BFF19254C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.714]   #18 view-proj 22BEA20F5AC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.714]   #19 proj 22B956DF97C * view 22B80F1212C  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.715]   #20 proj 22B956DF97C * view 22B80F18718  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.715]   #21 view-proj 22BFCC579EC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.715]   #22 view-proj 22BFCE82C8C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.715]   #23 view-proj 22BEA20F4EC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.716]   #24 view-proj 22BFF2E65DC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.716]   #25 view-proj 22BFCE82D4C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.716]   #26 view-proj 22BFCB17A08 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.716]   #27 view-proj 22BFF2D759C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.717]   #28 view-proj 22BFCC5792C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.717]   #29 view-proj 22BFCDA0960 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.717]   #30 view-proj 22B88C75784  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.717]   #31 view-proj 22BFF11688C (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.718]   #32 view-proj 22BFF2B1CEC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.718]   #33 view-proj 22BFF1185BC (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.718]   #34 view-proj 22BFCDBB9F0 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.718]   #35 view-proj 22BFCB30728 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.719]   #36 view-proj 22BFCD77500 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.719]   #37 view-proj 22BFCAB19A8 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.719]   #38 view-proj 22BFCB3E3F0 (T)  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.720]   #39 view-proj 22BFCDDBD64  -> 16 on screen, contrast 0.0 (0)
+[23:27:20.741] step 3/6 'check' running
+[23:27:23.404] step 4/6 'capture after' running
+[23:27:23.445] step 5/6 're-check' running
+[23:27:23.445] Re-check: frames before ok / after ok, ball radius 0.2944
+[23:27:25.132] Re-check after the camera moved:
+[23:27:25.132]   #0  view-proj 22B88E60974 (T)  -> 16 on screen, contrast 23.4 (32), moved
+[23:27:25.132]   #1  view-proj 22BA149815C (T)  -> 15 on screen, contrast 20.5 (30), moved
+[23:27:25.133]   #2  view-proj 22B88F51DF4 (T)  -> 16 on screen, contrast 18.8 (32), moved
+[23:27:25.133]   #3  view-proj 22B88EC2054 (T)  -> 16 on screen, contrast 17.9 (32), moved
+[23:27:25.133]   #4  view-proj 22B88D30764 (T)  -> 16 on screen, contrast 15.0 (32), moved
+[23:27:25.133]   #5  view-proj 22BE46C0AF8 (T)  -> 15 on screen, contrast 25.1 (15), moved
+[23:27:25.133]   #6  view-proj 22B88E6147C (T)  -> 16 on screen, contrast 10.9 (32), moved
+[23:27:25.134]   #7  view-proj 22B88F528FC (T)  -> 16 on screen, contrast 9.7 (32), moved
+[23:27:25.134]   #8  view-proj 22B88EC2B5C (T)  -> 16 on screen, contrast 9.5 (32), moved
+[23:27:25.134]   #9  view-proj 22B88D3126C (T)  -> 16 on screen, contrast 9.2 (32), moved
+[23:27:25.134]   #10 view-proj 22B891A1304 (T)  -> 10 on screen, contrast 5.2 (10), moved
+[23:27:25.135]   #11 view-proj 22B895B5D54 (T)  -> 10 on screen, contrast 5.2 (10), moved
+[23:27:25.135]   #12 view-proj 22B891A60E4 (T)  -> 10 on screen, contrast 5.2 (10), moved
+[23:27:25.135]   #13 view-proj 22B891A1894 (T)  -> 10 on screen, contrast 5.2 (10), moved
+[23:27:25.135]   #14 view-proj 22B895B3BF4 (T)  -> 10 on screen, contrast 5.2 (10), moved
+[23:27:25.135]   #15 view-proj 22BE466B1B0  -> 8 on screen, contrast 0.4 (7), moved
+[23:27:25.136]   #16 view-proj 22B80F6FF5C  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.136]   #17 proj 22B88C8BD18 * view 22B80F188E0  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.136]   #18 proj 22B88C8B8A0 * view 22B80F188E0  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.137]   #19 proj 22B88C8D370 * view 22B80F188E0  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.137]   #20 view-proj 22B89857A4C (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.137]   #21 view-proj 22BA1498788 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.137]   #22 view-proj 22B897ADB5C (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.138]   #23 view-proj 22BA1493F68 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.138]   #24 view-proj 22B899268AC (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.138]   #25 view-proj 22B899E80AC (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.138]   #26 view-proj 22BA149CE10 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.139]   #27 view-proj 22B895BA284 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.139]   #28 view-proj 22BA14962F0 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.139]   #29 view-proj 22BA1496400 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.139]   #30 view-proj 22BA149D828 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.140]   #31 view-proj 22BA149D8B0 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.140]   #32 view-proj 22B895BC1FC (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.140]   #33 view-proj 22B895BC3A4 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.140]   #34 view-proj 22BA149D690 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.141]   #35 view-proj 22B895BBD04 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.141]   #36 view-proj 22BA149D608 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.141]   #37 view-proj 22B895BBB5C (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.141]   #38 view-proj 22BA149D4F8 (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.141]   #39 view-proj 22B895BB80C (T)  -> 16 on screen, contrast 0.0 (0), moved
+[23:27:25.142] Liveness check on the top 1 tied candidates
+[23:27:26.290] step 6/6 'liveness' running
+[23:27:26.290] Liveness check done:
+[23:27:26.290]   #0  changed 69 frames  view-proj 22B88E60974 (T)  -> 16 on screen, contrast 23.4 (32), moved
+[23:27:26.291] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[23:27:26.309] === Find camera finished ===
+[23:27:38.860] Using #0
+[23:27:38.860] Profile: camera anchored via view-proj 22B88E60974 (T)  -> 16 on screen, contrast 23.4 (32), moved (type exe+0x4574790)
+
+===== session 2026-10-20 23:53:05  pid 760  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[23:53:05.777] Installed 3101 camera candidates from the profile: view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 2 on screen, contrast 0.0 (0)
+[23:54:50.511] Using #0
+[23:54:50.511] Profile: camera anchored via view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 2 on screen, contrast 0.0 (0) (type exe+0x38CB0D0)
+[23:55:24.532] === Find camera started ===
+[23:55:25.032] Using #0
+[23:55:25.032] Profile: camera anchored via view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 2 on screen, contrast 0.0 (0) (type exe+0x38CB0D0)
+[23:55:29.010] step 1/6 'capture before' running
+[23:55:29.062] step 2/6 'search' running
+[23:55:29.062] Searching for the camera: screen 1920x1017, 15 balls, radius 0.2944, frame captured
+[23:55:29.062]   ball (0.2600, 8.4460, -5.6998)
+[23:55:29.063]   ball (-0.2600, 8.4460, -6.5994)
+[23:55:29.063]   ball (-0.5200, 8.4460, -6.1496)
+[23:55:29.063]   ball (0.0000, 8.4460, -7.0492)
+[23:55:29.064]   ball (0.5200, 8.4460, -7.0492)
+[23:55:29.064]   ball (-1.0400, 8.4460, -7.0492)
+[23:55:29.064]   ball (0.0000, 8.4460, -5.2500)
+[23:55:29.065]   ball (0.0000, 8.4460, -6.1496)
+[23:55:29.065]   ball (0.7800, 8.4460, -6.5994)
+[23:55:29.065]   ball (0.2600, 8.4460, -6.5994)
+[23:55:29.065]   ball (-0.5200, 8.4460, -7.0492)
+[23:55:29.066]   ball (1.0400, 8.4460, -7.0492)
+[23:55:29.066]   ball (-0.2600, 8.4460, -5.6998)
+[23:55:29.066]   ball (-0.7800, 8.4460, -6.5994)
+[23:55:29.067]   ball (0.5200, 8.4460, -6.1496)
+[23:56:20.870] Memory pass: 10 distinct perspective matrices, 27273 rigid matrices (7604 after merging copies), 48405 combined candidates
+[23:56:23.345] Search done in 54.3s: 30000 candidates (balls used: 15)
+[23:56:23.345]   #0  proj 25F8BF90390 * view 25F89E76568  -> 15 on screen, contrast 91.9 (15)
+[23:56:23.346]   #1  proj 25F8BF90390 * inverse of 25F89E765A8  -> 15 on screen, contrast 91.9 (15)
+[23:56:23.346]   #2  proj 25F8BF90390 * inverse of 25F89E76528  -> 15 on screen, contrast 91.9 (15)
+[23:56:23.346]   #3  proj 25F85549560 * inverse of 25FEAD46A54  -> 15 on screen, contrast 87.5 (15)
+[23:56:23.347]   #4  view-proj 25FC4145270 (T)  -> 15 on screen, contrast 80.7 (15)
+[23:56:23.347]   #5  view-proj 25FAC334010  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.347]   #6  view-proj 25F863A0E34  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.348]   #7  view-proj 25F863A12D4  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.348]   #8  view-proj 25FEAE9196C  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.348]   #9  view-proj 25FEAD44B3C  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.348]   #10 view-proj 25FEAD459BC  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.349]   #11 view-proj 25FEAD48DF8  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.349]   #12 view-proj 25FEAD45F14  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.349]   #13 view-proj 25F863BFA58  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.350]   #14 view-proj 25FAC267C14  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.350]   #15 view-proj 25FAC27D51C  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.350]   #16 view-proj 25FAC332ADC  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.350]   #17 view-proj 25FEAD49CE8  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.351]   #18 view-proj 25FEAE0F304  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.351]   #19 view-proj 25F8F9B5F80  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.351]   #20 view-proj 25F863AB9DC  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.351]   #21 view-proj 25F863AC290  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.352]   #22 view-proj 25FEAE90FF0  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.352]   #23 view-proj 25F863AE038  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.352]   #24 view-proj 25FEAD4D3F4  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.352]   #25 view-proj 25F863AE788  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.353]   #26 view-proj 25F8F9B63B8  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.353]   #27 view-proj 25F8F8FEABC  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.353]   #28 view-proj 25F8F900264  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.353]   #29 view-proj 25F8F90063C  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.353]   #30 view-proj 25FEAD4E038  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.354]   #31 view-proj 25FAC27D9F8  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.354]   #32 view-proj 25F863B3798  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.354]   #33 view-proj 25F863B3EE0  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.355]   #34 view-proj 25FEAD51308  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.355]   #35 view-proj 25F863B4250  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.355]   #36 view-proj 25FAC285F90  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.355]   #37 view-proj 25FEAD517E4  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.356]   #38 view-proj 25FAC28646C  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.356]   #39 view-proj 25FEAD5B07C  -> 13 on screen, contrast 91.7 (13)
+[23:56:23.379] step 3/6 'check' running
+[23:56:26.703] step 4/6 'capture after' running
+[23:56:26.746] step 5/6 're-check' running
+[23:56:26.746] Re-check: frames before ok / after ok, ball radius 0.2944
+[23:56:29.579] Re-check after the camera moved:
+[23:56:29.579]   #0  proj 25F8BF90390 * view 25F89E76568  -> 15 on screen, contrast 86.6 (30), moved
+[23:56:29.580]   #1  proj 25F8BF90390 * inverse of 25F89E765A8  -> 15 on screen, contrast 86.6 (30), moved
+[23:56:29.580]   #2  proj 25F8BF90390 * inverse of 25F89E76528  -> 15 on screen, contrast 86.6 (30), moved
+[23:56:29.581]   #3  view-proj 25FD06FED98 (T)  -> 11 on screen, contrast 72.1 (20), moved
+[23:56:29.581]   #4  view-proj 25FD0ACE848 (T)  -> 11 on screen, contrast 71.2 (18), moved
+[23:56:29.581]   #5  view-proj 25FEE11E044 (T)  -> 13 on screen, contrast 62.6 (19), moved
+[23:56:29.581]   #6  view-proj 25FD0B65B48 (T)  -> 13 on screen, contrast 62.4 (19), moved
+[23:56:29.581]   #7  view-proj 25FD00C5978  -> 8 on screen, contrast 74.2 (16), moved
+[23:56:29.582]   #8  view-proj 25FCFFE0DA8  -> 8 on screen, contrast 73.9 (16), moved
+[23:56:29.582]   #9  view-proj 25FD0252028  -> 8 on screen, contrast 73.5 (16), moved
+[23:56:29.582]   #10 view-proj 25FD018AC88  -> 8 on screen, contrast 73.6 (16), moved
+[23:56:29.582]   #11 view-proj 25FD07BE444 (T)  -> 10 on screen, contrast 65.3 (18), moved
+[23:56:29.582]   #12 view-proj 25FD00C5B20  -> 8 on screen, contrast 72.0 (16), moved
+[23:56:29.583]   #13 view-proj 25FCFFE0F50  -> 8 on screen, contrast 71.8 (16), moved
+[23:56:29.583]   #14 view-proj 25FD018AE30  -> 8 on screen, contrast 71.9 (16), moved
+[23:56:29.583]   #15 view-proj 25FD02521D0  -> 8 on screen, contrast 71.8 (16), moved
+[23:56:29.583]   #16 view-proj 25FD0C650E8 (T)  -> 13 on screen, contrast 56.4 (20), moved
+[23:56:29.584]   #17 view-proj 25FD09EAFF8 (T)  -> 11 on screen, contrast 67.5 (16), moved
+[23:56:29.584]   #18 view-proj 25FD018A5E8  -> 8 on screen, contrast 64.1 (12), moved
+[23:56:29.584]   #19 view-proj 25FD07855A8  -> 8 on screen, contrast 54.3 (14), moved
+[23:56:29.584]   #20 view-proj 25FEE11B22C  -> 11 on screen, contrast 63.4 (11), moved
+[23:56:29.585]   #21 view-proj 25FD06FD668  -> 8 on screen, contrast 42.7 (16), moved
+[23:56:29.585]   #22 view-proj 25FEE11BC34 (T)  -> 11 on screen, contrast 74.7 (9), moved
+[23:56:29.585]   #23 view-proj 25FEAD300D4  -> 15 on screen, contrast 12.6 (30), moved
+[23:56:29.585]   #24 view-proj 25FEE11B1A4  -> 8 on screen, contrast 28.7 (8), moved
+[23:56:29.585]   #25 view-proj 25FEAD4D3F4  -> 15 on screen, contrast 0.0 (0), moved
+[23:56:29.586]   #26 view-proj 25F8F90063C  -> 15 on screen, contrast 0.0 (0), moved
+[23:56:29.586]   #27 view-proj 25F8F90EF04  -> 15 on screen, contrast 0.0 (0), moved
+[23:56:29.586]   #28 view-proj 25F8F915E4C  -> 15 on screen, contrast 0.0 (0), moved
+[23:56:29.586]   #29 view-proj 25FEAEA30C0  -> 6 on screen, contrast 0.0 (0), moved
+[23:56:29.586]   #30 view-proj 25FEE11AF84  -> 5 on screen, contrast 0.0 (0), moved
+[23:56:29.587]   #31 view-proj 25FAC334010  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.587]   #32 view-proj 25F863A0E34  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.587]   #33 view-proj 25F863A12D4  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.587]   #34 view-proj 25F863BFA58  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.588]   #35 view-proj 25FAC267C14  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.588]   #36 view-proj 25FAC27D51C  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.588]   #37 view-proj 25FAC332ADC  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.588]   #38 view-proj 25FEAE0F304  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.588]   #39 view-proj 25F863AB9DC  -> 13 on screen, contrast 91.3 (26)
+[23:56:29.588] Liveness check on the top 3 tied candidates
+[23:56:32.009] step 6/6 'liveness' running
+[23:56:32.009] Liveness check done:
+[23:56:32.009]   #0  changed 138 frames  proj 25F8BF90390 * inverse of 25F89E765A8  -> 15 on screen, contrast 86.6 (30), moved
+[23:56:32.010]   #1  changed 138 frames  proj 25F8BF90390 * inverse of 25F89E76528  -> 15 on screen, contrast 86.6 (30), moved
+[23:56:32.010]   #2  changed 132 frames  proj 25F8BF90390 * view 25F89E76568  -> 15 on screen, contrast 86.6 (30), moved
+[23:56:32.010] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[23:56:32.030] === Find camera finished ===
+[23:56:44.128] Profile: none of 0 equivalent camera copies sits in an object with a type pointer
+[23:58:25.507] Profile: none of 0 equivalent camera copies sits in an object with a type pointer
+[23:58:37.638] Installed 1 camera candidates from the profile: view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 1 on screen, contrast 0.0 (0)
+[23:58:56.034] === Find camera started ===
+[23:58:58.924] step 1/6 'capture before' running
+[23:58:58.983] step 2/6 'search' running
+[23:58:58.983] Need at least 3 balls on the table (have 2) - find the cue ball and balls first
+[23:58:58.983] STATUS: Camera search couldn't start - find the cue ball and all balls first
+[23:59:00.770] Using #0
+[23:59:00.770] Profile: camera anchored via view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 1 on screen, contrast 0.0 (0) (type exe+0x38CB0D0)
+[00:00:53.904] Using #0
+[00:00:53.904] Profile: camera anchored via view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 1 on screen, contrast 0.0 (0) (type exe+0x38CB0D0)
+[00:01:51.162] Using #0
+[00:01:51.162] Profile: camera anchored via view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 1 on screen, contrast 0.0 (0) (type exe+0x38CB0D0)
+[00:02:07.122] === Find camera started ===
+[00:02:09.168] step 1/6 'capture before' running
+[00:02:09.219] step 2/6 'search' running
+[00:02:09.219] Searching for the camera: screen 1920x1017, 35 balls, radius 0.2944, frame captured
+[00:02:09.219]   ball (-1.2094, 8.4460, 8.8441)
+[00:02:09.219]   ball (-1.9210, 11.9504, 15.7111)
+[00:02:09.220]   ball (-4.1428, 13.1087, 1.1093)
+[00:02:09.220]   ball (-0.5200, 8.4460, -6.1496)
+[00:02:09.220]   ball (0.5200, 8.4460, -7.0492)
+[00:02:09.221]   ball (-0.2600, 8.4460, -6.5994)
+[00:02:09.221]   ball (-0.5200, 8.4460, -7.0492)
+[00:02:09.221]   ball (-1.0400, 8.4460, -7.0492)
+[00:02:09.221]   ball (0.7800, 8.4460, -6.5994)
+[00:02:09.222]   ball (0.2600, 8.4460, -5.6998)
+[00:02:09.222]   ball (0.0000, 8.4460, -6.1496)
+[00:02:09.222]   ball (0.0000, 8.4460, -5.2500)
+[00:02:09.222]   ball (0.2600, 8.4460, -6.5994)
+[00:02:09.223]   ball (1.0400, 8.4460, -7.0492)
+[00:02:09.223]   ball (-0.2600, 8.4460, -5.6998)
+[00:02:09.223]   ball (0.0000, 8.4460, -7.0492)
+[00:02:09.223]   ball (-0.7800, 8.4460, -6.5994)
+[00:02:09.224]   ball (0.5200, 8.4460, -6.1496)
+[00:02:09.224]   ball (-1.2108, 8.6651, 8.8576)
+[00:02:09.224]   ball (-1.7232, 13.4890, 13.8023)
+[00:02:09.224]   ball (-1.2254, 8.6191, 8.9991)
+[00:02:09.225]   ball (-6.1082, 13.4890, 15.3461)
+[00:02:09.225]   ball (-1.2319, 8.4653, 9.0619)
+[00:02:09.225]   ball (-1.2344, 8.4602, 9.0853)
+[00:02:09.225]   ball (-1.2332, 8.4705, 9.0742)
+[00:02:09.226]   ball (-2.7848, 13.4893, 17.8641)
+[00:02:09.226]   ball (-1.9615, 13.4893, 12.6302)
+[00:02:09.226]   ball (10.0237, 17.6220, 6.8621)
+[00:02:09.226]   ball (8.6387, 15.4291, 5.1089)
+[00:02:09.227]   ball (10.0236, 17.6220, -7.3687)
+[00:02:09.229]   ball (7.7569, 15.3940, -7.0860)
+[00:02:09.231]   ball (-9.9771, 17.6220, -7.7582)
+[00:02:09.232]   ball (-8.5312, 15.3843, -5.9080)
+[00:02:09.233]   ball (-9.9771, 17.6220, 7.3131)
+[00:02:09.233]   ball (-7.5686, 15.3478, 6.9876)
+[00:03:05.026] Memory pass: 10 distinct perspective matrices, 23191 rigid matrices (6228 after merging copies), 56362 combined candidates
+[00:03:05.728] Search done in 56.5s: 30000 candidates (balls used: 35)
+[00:03:05.728]   #0  view-proj 25FF5068DF8  -> 25 on screen, contrast 115.1 (25)
+[00:03:05.728]   #1  view-proj 25FF5035478  -> 31 on screen, contrast 90.8 (29)
+[00:03:05.728]   #2  view-proj 25FF5096A78  -> 25 on screen, contrast 96.0 (25)
+[00:03:05.729]   #3  view-proj 25FF508ED98  -> 29 on screen, contrast 81.8 (29)
+[00:03:05.729]   #4  view-proj 25FF50CDA18  -> 25 on screen, contrast 93.2 (25)
+[00:03:05.729]   #5  view-proj 25FF509A938  -> 25 on screen, contrast 89.1 (25)
+[00:03:05.729]   #6  view-proj 25FF52341D8  -> 27 on screen, contrast 85.5 (26)
+[00:03:05.730]   #7  view-proj 25FF5246978  -> 25 on screen, contrast 87.0 (25)
+[00:03:05.730]   #8  view-proj 25FF5117438  -> 21 on screen, contrast 102.3 (21)
+[00:03:05.730]   #9  view-proj 25FF50B7E98  -> 25 on screen, contrast 85.2 (25)
+[00:03:05.731]   #10 view-proj 25FF509B938  -> 20 on screen, contrast 97.8 (20)
+[00:03:05.731]   #11 view-proj 25FF5181298  -> 21 on screen, contrast 91.5 (21)
+[00:03:05.731]   #12 view-proj 25FF506A538  -> 24 on screen, contrast 80.0 (24)
+[00:03:05.731]   #13 view-proj 25FF5242AD8  -> 25 on screen, contrast 75.9 (25)
+[00:03:05.731]   #14 view-proj 25FF524D258  -> 21 on screen, contrast 89.9 (21)
+[00:03:05.732]   #15 view-proj 25FF50911D8  -> 35 on screen, contrast 53.5 (35)
+[00:03:05.732]   #16 view-proj 25FF5202238  -> 25 on screen, contrast 71.3 (25)
+[00:03:05.732]   #17 view-proj 25FF510EAB8  -> 35 on screen, contrast 50.9 (35)
+[00:03:05.733]   #18 view-proj 25FF508DA98  -> 25 on screen, contrast 71.2 (25)
+[00:03:05.733]   #19 view-proj 25FF51101D8  -> 21 on screen, contrast 83.3 (21)
+[00:03:05.733]   #20 view-proj 25FF50B8458  -> 25 on screen, contrast 69.8 (25)
+[00:03:05.733]   #21 view-proj 25FF50A86B8  -> 29 on screen, contrast 61.1 (28)
+[00:03:05.733]   #22 view-proj 25FF52343B8  -> 24 on screen, contrast 70.9 (24)
+[00:03:05.734]   #23 view-proj 25FF522FF78  -> 24 on screen, contrast 70.9 (24)
+[00:03:05.734]   #24 view-proj 25FF5230B98  -> 24 on screen, contrast 70.9 (24)
+[00:03:05.734]   #25 view-proj 25FF5232738  -> 24 on screen, contrast 70.9 (24)
+[00:03:05.734]   #26 view-proj 25FF52328D8  -> 24 on screen, contrast 70.9 (24)
+[00:03:05.735]   #27 view-proj 25FF5229ED8  -> 24 on screen, contrast 70.9 (24)
+[00:03:05.735]   #28 view-proj 25FF522F578  -> 24 on screen, contrast 70.9 (24)
+[00:03:05.735]   #29 view-proj 25FF50D2178  -> 27 on screen, contrast 62.3 (27)
+[00:03:05.735]   #30 view-proj 25FF50746B8  -> 29 on screen, contrast 57.2 (29)
+[00:03:05.736]   #31 view-proj 25FF508D038  -> 33 on screen, contrast 50.2 (33)
+[00:03:05.736]   #32 view-proj 25FF5124D98  -> 18 on screen, contrast 91.7 (18)
+[00:03:05.736]   #33 proj 25F8B4CD0D4 * inverse of 25FF4914228 (T)  -> 10 on screen, contrast 46.9 (35)
+[00:03:05.736]   #34 proj 25F8B4CD0D4 * view 25FF491BA00  -> 10 on screen, contrast 46.9 (35)
+[00:03:05.737]   #35 proj 25F8B4CD0D4 * inverse of 25FF490A050  -> 10 on screen, contrast 46.9 (35)
+[00:03:05.737]   #36 proj 25F8B4CD0D4 * inverse of 25FF4913D28 (T)  -> 10 on screen, contrast 46.9 (35)
+[00:03:05.737]   #37 proj 25F8B4CD0D4 * inverse of 25FF491CE78 (T)  -> 10 on screen, contrast 46.9 (35)
+[00:03:05.738]   #38 proj 25F8B4CD0D4 * inverse of 25FF491D968 (T)  -> 10 on screen, contrast 46.9 (35)
+[00:03:05.738]   #39 proj 25F8B4CD0D4 * inverse of 25FF491F448 (T)  -> 10 on screen, contrast 46.9 (35)
+[00:03:05.762] step 3/6 'check' running
+[00:03:12.123] step 4/6 'capture after' running
+[00:03:12.168] step 5/6 're-check' running
+[00:03:12.169] Re-check: frames before ok / after ok, ball radius 0.2944
+[00:03:13.432] Re-check after the camera moved:
+[00:03:13.432]   #0  proj 25F8BF90390 * view 25F89E76568  -> 16 on screen, contrast 83.1 (32), moved
+[00:03:13.433]   #1  proj 25F8BF90390 * inverse of 25F89E765A8  -> 16 on screen, contrast 83.1 (32), moved
+[00:03:13.433]   #2  proj 25F8BF90390 * inverse of 25F89E76528  -> 16 on screen, contrast 83.1 (32), moved
+[00:03:13.433]   #3  proj 25FC916FC70 * inverse of 25F89E76628  -> 16 on screen, contrast 37.0 (15), moved
+[00:03:13.434]   #4  proj 25F85545BF4 * inverse of 25F89E76628  -> 16 on screen, contrast 37.0 (15), moved
+[00:03:13.434]   #5  view-proj 25FEAEF47EC  -> 16 on screen, contrast 31.6 (16), moved
+[00:03:13.434]   #6  view-proj 25FEAE81968  -> 16 on screen, contrast 24.1 (16), moved
+[00:03:13.434]   #7  proj 25FC916E1A0 * view 25F89E76568  -> 16 on screen, contrast 9.6 (32), moved
+[00:03:13.435]   #8  proj 25F85549560 * view 25F89E76568  -> 16 on screen, contrast 9.6 (32), moved
+[00:03:13.435]   #9  proj 25FC916E1A0 * inverse of 25F89E765A8  -> 16 on screen, contrast 9.6 (32), moved
+[00:03:13.435]   #10 proj 25F85549560 * inverse of 25F89E765A8  -> 16 on screen, contrast 9.6 (32), moved
+[00:03:13.435]   #11 proj 25FC916E1A0 * inverse of 25F89E76528  -> 16 on screen, contrast 9.6 (32), moved
+[00:03:13.435]   #12 proj 25F85549560 * inverse of 25F89E76528  -> 16 on screen, contrast 9.6 (32), moved
+[00:03:13.436]   #13 proj 25FE13DB400 * inverse of 25F89E765A8  -> 16 on screen, contrast 7.2 (32), moved
+[00:03:13.436]   #14 proj 25FE13DB400 * inverse of 25F89E76528  -> 16 on screen, contrast 7.2 (32), moved
+[00:03:13.436]   #15 proj 25FC916E618 * inverse of 25F89E765A8  -> 16 on screen, contrast 7.2 (32), moved
+[00:03:13.436]   #16 proj 25FC916E618 * inverse of 25F89E76528  -> 16 on screen, contrast 7.2 (32), moved
+[00:03:13.437]   #17 proj 25FC916E618 * view 25F89E76568  -> 16 on screen, contrast 7.2 (32), moved
+[00:03:13.437]   #18 proj 25FE13DB400 * view 25F89E76568  -> 16 on screen, contrast 7.2 (32), moved
+[00:03:13.437]   #19 proj 25F85545BF4 * view 25F8A446030  -> 16 on screen, contrast 14.4 (16), moved
+[00:03:13.437]   #20 proj 25FC916FC70 * view 25F8A446030  -> 16 on screen, contrast 14.4 (16), moved
+[00:03:13.437]   #21 proj 25F85545BF4 * view 25F89E76568  -> 16 on screen, contrast 5.7 (32), moved
+[00:03:13.438]   #22 proj 25FC916FC70 * inverse of 25F89E765A8  -> 16 on screen, contrast 5.7 (32), moved
+[00:03:13.438]   #23 proj 25F85545BF4 * inverse of 25F89E765A8  -> 16 on screen, contrast 5.7 (32), moved
+[00:03:13.438]   #24 proj 25FC916FC70 * inverse of 25F89E76528  -> 16 on screen, contrast 5.7 (32), moved
+[00:03:13.438]   #25 proj 25FC916FC70 * view 25F89E76568  -> 16 on screen, contrast 5.7 (32), moved
+[00:03:13.438]   #26 proj 25F85545BF4 * inverse of 25F89E76528  -> 16 on screen, contrast 5.7 (32), moved
+[00:03:13.439]   #27 view-proj 25FD024D144 (T)  -> 16 on screen, contrast 3.6 (32), moved
+[00:03:13.439]   #28 view-proj 25FEE1176C0  -> 1 on screen, contrast 101.5 (1), moved
+[00:03:13.439]   #29 view-proj 25FCFFDBEC4 (T)  -> 16 on screen, contrast 3.1 (32), moved
+[00:03:13.439]   #30 view-proj 25FD00C0A94 (T)  -> 16 on screen, contrast 3.0 (32), moved
+[00:03:13.439]   #31 view-proj 25F8D86DCF8 (T)  -> 1 on screen, contrast 48.9 (2), moved
+[00:03:13.440]   #32 proj 25F85549560 * inverse of 25F8A446030  -> 16 on screen, contrast 3.0 (32), moved
+[00:03:13.440]   #33 proj 25FC916E1A0 * inverse of 25F8A446030  -> 16 on screen, contrast 3.0 (32), moved
+[00:03:13.440]   #34 view-proj 25F8D86EF08 (T)  -> 1 on screen, contrast 46.2 (2), moved
+[00:03:13.440]   #35 view-proj 25F8D873748 (T)  -> 1 on screen, contrast 46.2 (2), moved
+[00:03:13.441]   #36 view-proj 25FE0A6A288 (T)  -> 1 on screen, contrast 46.2 (2), moved
+[00:03:13.441]   #37 view-proj 25F8D86B8D8 (T)  -> 1 on screen, contrast 46.2 (2), moved
+[00:03:13.441]   #38 view-proj 25F8D875B68 (T)  -> 1 on screen, contrast 46.0 (2), moved
+[00:03:13.441]   #39 view-proj 25FD0185DA4 (T)  -> 16 on screen, contrast 2.8 (32), moved
+[00:03:13.441] Liveness check on the top 3 tied candidates
+[00:03:14.728] step 6/6 'liveness' running
+[00:03:14.729] Liveness check done:
+[00:03:14.729]   #0  changed 28 frames  proj 25F8BF90390 * view 25F89E76568  -> 16 on screen, contrast 83.1 (32), moved
+[00:03:14.729]   #1  changed 28 frames  proj 25F8BF90390 * inverse of 25F89E765A8  -> 16 on screen, contrast 83.1 (32), moved
+[00:03:14.729]   #2  changed 28 frames  proj 25F8BF90390 * inverse of 25F89E76528  -> 16 on screen, contrast 83.1 (32), moved
+[00:03:14.730] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[00:03:14.749] === Find camera finished ===
+[00:03:27.155] Profile: none of 0 equivalent camera copies sits in an object with a type pointer
+[00:03:40.006] Installed 1 camera candidates from the profile: view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 2 on screen, contrast 0.0 (0)
+
+===== session 2026-10-21 00:26:13  pid 22340  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[00:26:13.881] Profile camera check: best of 1 = view-proj Nine_Ball_Roulette.exe+4574B6C (T)  -> 1 on screen, contrast 0.3 (1) -> REJECTED (kept the current camera)
+[00:29:50.974] === Find camera started ===
+[00:29:54.528] step 1/6 'capture before' running
+[00:29:54.575] step 2/6 'search' running
+[00:29:54.575] Searching for the camera: screen 1920x1017, 4 balls, radius 0.2944, frame captured
+[00:29:54.576]   ball (1.2565, 8.4460, 6.4217)
+[00:29:54.576]   ball (-0.0000, 8.4460, 5.0000)
+[00:29:54.576]   ball (-0.5306, 8.4460, -1.0440)
+[00:29:54.577]   ball (-4.3442, 8.9166, 10.3200)
+[00:30:46.163] Memory pass: 10 distinct perspective matrices, 13185 rigid matrices (5356 after merging copies), 47568 combined candidates
+[00:30:46.354] Search done in 51.8s: 30000 candidates (balls used: 4)
+[00:30:46.354]   #0  view-proj 2039DF7C568  -> 3 on screen, contrast 112.5 (3)
+[00:30:46.355]   #1  view-proj 2039E06CA38 (T)  -> 3 on screen, contrast 94.4 (3)
+[00:30:46.355]   #2  view-proj 203E1ACABB4  -> 3 on screen, contrast 140.5 (2)
+[00:30:46.355]   #3  view-proj 2039E080484 (T)  -> 3 on screen, contrast 89.2 (3)
+[00:30:46.355]   #4  view-proj 2039E6FABBC (T)  -> 4 on screen, contrast 66.8 (4)
+[00:30:46.356]   #5  view-proj 20398291D50 (T)  -> 2 on screen, contrast 131.4 (2)
+[00:30:46.356]   #6  view-proj 2039D117ADC (T)  -> 3 on screen, contrast 86.7 (3)
+[00:30:46.356]   #7  view-proj 2039D116ABC (T)  -> 3 on screen, contrast 86.5 (3)
+[00:30:46.356]   #8  view-proj 2039E0838D4 (T)  -> 3 on screen, contrast 82.0 (3)
+[00:30:46.357]   #9  view-proj 203982AF300 (T)  -> 4 on screen, contrast 55.9 (4)
+[00:30:46.357]   #10 view-proj 2039D24185C (T)  -> 4 on screen, contrast 54.7 (4)
+[00:30:46.357]   #11 view-proj 2038001A7B8  -> 4 on screen, contrast 53.6 (4)
+[00:30:46.358]   #12 view-proj 20398288BA4 (T)  -> 4 on screen, contrast 70.2 (3)
+[00:30:46.358]   #13 view-proj 2039D12F668 (T)  -> 4 on screen, contrast 69.4 (3)
+[00:30:46.358]   #14 view-proj 2039DF27104 (T)  -> 3 on screen, contrast 103.4 (2)
+[00:30:46.359]   #15 view-proj nvwgf2umx.dll+515D1C4 (T)  -> 3 on screen, contrast 67.9 (3)
+[00:30:46.359]   #16 view-proj 203DFED2380 (T)  -> 3 on screen, contrast 66.3 (3)
+[00:30:46.359]   #17 view-proj 203DFED18D0 (T)  -> 3 on screen, contrast 66.3 (3)
+[00:30:46.359]   #18 view-proj 2039D234B08 (T)  -> 4 on screen, contrast 49.4 (4)
+[00:30:46.360]   #19 view-proj 203982D25B0 (T)  -> 3 on screen, contrast 64.3 (3)
+[00:30:46.360]   #20 view-proj 2039D23A8C8 (T)  -> 3 on screen, contrast 63.7 (3)
+[00:30:46.360]   #21 view-proj 2039D1F6C48 (T)  -> 3 on screen, contrast 63.4 (3)
+[00:30:46.361]   #22 view-proj 2039D21D94C (T)  -> 3 on screen, contrast 63.0 (3)
+[00:30:46.361]   #23 view-proj 2039D21B24C (T)  -> 3 on screen, contrast 61.9 (3)
+[00:30:46.361]   #24 view-proj 2039831490C  -> 4 on screen, contrast 45.8 (4)
+[00:30:46.361]   #25 view-proj 203982E7824 (T)  -> 4 on screen, contrast 45.8 (4)
+[00:30:46.361]   #26 view-proj 203E0985D58 (T)  -> 4 on screen, contrast 45.3 (4)
+[00:30:46.362]   #27 view-proj 203BD2DA698 (T)  -> 4 on screen, contrast 45.3 (4)
+[00:30:46.362]   #28 view-proj 203BD2DA718 (T)  -> 4 on screen, contrast 45.3 (4)
+[00:30:46.362]   #29 view-proj 20398300D68 (T)  -> 4 on screen, contrast 45.1 (4)
+[00:30:46.362]   #30 view-proj 203983077D0 (T)  -> 1 on screen, contrast 180.4 (1)
+[00:30:46.363]   #31 view-proj 2039D6B905C (T)  -> 4 on screen, contrast 44.5 (4)
+[00:30:46.363]   #32 view-proj 2039829ABA0 (T)  -> 4 on screen, contrast 44.4 (4)
+[00:30:46.363]   #33 view-proj 2039D1BFE08 (T)  -> 4 on screen, contrast 44.0 (4)
+[00:30:46.363]   #34 view-proj 2039D22F874 (T)  -> 4 on screen, contrast 43.6 (4)
+[00:30:46.364]   #35 view-proj 2039D21E30C (T)  -> 4 on screen, contrast 43.4 (4)
+[00:30:46.364]   #36 view-proj 203982A0C60 (T)  -> 2 on screen, contrast 173.6 (1)
+[00:30:46.364]   #37 view-proj 203982FBD40 (T)  -> 2 on screen, contrast 173.6 (1)
+[00:30:46.365]   #38 view-proj 20398307B48 (T)  -> 3 on screen, contrast 57.3 (3)
+[00:30:46.365]   #39 view-proj 2039826B744 (T)  -> 4 on screen, contrast 42.7 (4)
+[00:30:46.403] step 3/6 'check' running
+[00:30:51.050] step 4/6 'capture after' running
+[00:30:51.091] step 5/6 're-check' running
+[00:30:51.092] Re-check: frames before ok / after ok, ball radius 0.2944
+[00:30:51.722] Re-check after the camera moved:
+[00:30:51.722]   #0  proj 203DF084A00 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 50.2 (7), moved
+[00:30:51.722]   #1  proj 203DF084A00 * inverse of 203DCF4ED68  -> 4 on screen, contrast 50.2 (7), moved
+[00:30:51.722]   #2  proj 203DF084A00 * view 203DCF4EDA8  -> 4 on screen, contrast 50.2 (7), moved
+[00:30:51.723]   #3  view-proj 203C5EE9F3C (T)  -> 2 on screen, contrast 47.4 (4), moved
+[00:30:51.723]   #4  view-proj 203EE524D10  -> 4 on screen, contrast 29.0 (4), moved
+[00:30:51.723]   #5  proj 203B3EFDE00 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 16.4 (7), moved
+[00:30:51.723]   #6  proj 203B3EFDE00 * inverse of 203DCF4ED68  -> 4 on screen, contrast 16.4 (7), moved
+[00:30:51.724]   #7  proj 203B3EFDE00 * view 203DCF4EDA8  -> 4 on screen, contrast 16.4 (7), moved
+[00:30:51.724]   #8  proj 2039E06BD88 * inverse of 203DCF4ED68  -> 4 on screen, contrast 16.4 (7), moved
+[00:30:51.724]   #9  proj 2039E06BD88 * view 203DCF4EDA8  -> 4 on screen, contrast 16.4 (7), moved
+[00:30:51.724]   #10 proj 2039E06BD88 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 16.4 (7), moved
+[00:30:51.725]   #11 view-proj 203EE4286D8  -> 3 on screen, contrast 113.2 (1), moved
+[00:30:51.725]   #12 view-proj 203FE286BBC (T)  -> 1 on screen, contrast 35.2 (3), moved
+[00:30:51.725]   #13 view-proj 203C5EE7B2C (T)  -> 3 on screen, contrast 34.1 (3), moved
+[00:30:51.725]   #14 proj 203D8655104 * inverse of 203DCF4ED68  -> 4 on screen, contrast 12.3 (8), moved
+[00:30:51.725]   #15 proj 203D8655104 * view 203DCF4EDA8  -> 4 on screen, contrast 12.3 (8), moved
+[00:30:51.726]   #16 proj 2039E06D3E0 * inverse of 203DCF4ED68  -> 4 on screen, contrast 12.3 (8), moved
+[00:30:51.726]   #17 proj 2039E06D3E0 * view 203DCF4EDA8  -> 4 on screen, contrast 12.3 (8), moved
+[00:30:51.726]   #18 proj 203D8655104 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 12.3 (8), moved
+[00:30:51.726]   #19 proj 2039E06D3E0 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 12.3 (8), moved
+[00:30:51.727]   #20 view-proj 203FE2DEAC4  -> 3 on screen, contrast 31.9 (3), moved
+[00:30:51.727]   #21 view-proj 203EE3F8CD8  -> 2 on screen, contrast 43.1 (2), moved
+[00:30:51.727]   #22 view-proj 203FE2D3BFC (T)  -> 4 on screen, contrast 41.4 (2), moved
+[00:30:51.727]   #23 view-proj 203EE547FF0 (T)  -> 4 on screen, contrast 41.4 (2), moved
+[00:30:51.728]   #24 view-proj 203FE1F0634 (T)  -> 3 on screen, contrast 41.4 (2), moved
+[00:30:51.728]   #25 proj 203D8658A28 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 9.0 (7), moved
+[00:30:51.728]   #26 proj 2039E06B910 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 9.0 (7), moved
+[00:30:51.728]   #27 proj 2039E06B910 * inverse of 203DCF4ED68  -> 4 on screen, contrast 9.0 (7), moved
+[00:30:51.728]   #28 proj 203D8658A28 * inverse of 203DCF4ED68  -> 4 on screen, contrast 9.0 (7), moved
+[00:30:51.729]   #29 proj 2039E06B910 * view 203DCF4EDA8  -> 4 on screen, contrast 9.0 (7), moved
+[00:30:51.729]   #30 proj 203D8658A28 * view 203DCF4EDA8  -> 4 on screen, contrast 9.0 (7), moved
+[00:30:51.729]   #31 view-proj 203B64072AC (T)  -> 2 on screen, contrast 30.6 (2), moved
+[00:30:51.729]   #32 proj 203D8655104 * inverse of 203DCFB2800  -> 4 on screen, contrast 14.7 (4), moved
+[00:30:51.730]   #33 proj 2039E06D3E0 * inverse of 203DCFB2800  -> 4 on screen, contrast 14.7 (4), moved
+[00:30:51.730]   #34 view-proj 203FE364704  -> 3 on screen, contrast 28.0 (2), moved
+[00:30:51.730]   #35 view-proj 203FE24CDC0  -> 4 on screen, contrast 52.9 (1), moved
+[00:30:51.730]   #36 view-proj 203B63D296C (T)  -> 2 on screen, contrast 26.5 (2), moved
+[00:30:51.731]   #37 view-proj 203B63D390C (T)  -> 2 on screen, contrast 26.6 (2), moved
+[00:30:51.731]   #38 view-proj 203FE269E34  -> 4 on screen, contrast 12.7 (4), moved
+[00:30:51.731]   #39 view-proj 203B64042DC (T)  -> 2 on screen, contrast 23.8 (2), moved
+[00:30:51.731] Liveness check on the top 3 tied candidates
+[00:30:53.520] step 6/6 'liveness' running
+[00:30:53.520] Liveness check done:
+[00:30:53.521]   #0  changed 42 frames  proj 203DF084A00 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 50.2 (7), moved
+[00:30:53.521]   #1  changed 42 frames  proj 203DF084A00 * inverse of 203DCF4ED68  -> 4 on screen, contrast 50.2 (7), moved
+[00:30:53.521]   #2  changed 42 frames  proj 203DF084A00 * view 203DCF4EDA8  -> 4 on screen, contrast 50.2 (7), moved
+[00:30:53.521] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[00:30:53.543] === Find camera finished ===
+[00:31:05.178] === Find camera started ===
+[00:31:05.990] Profile: none of 0 equivalent camera copies sits in an object with a type pointer - the camera will need F4 next session
+[00:31:07.232] step 1/6 'capture before' running
+[00:31:07.280] step 2/6 'search' running
+[00:31:07.280] Searching for the camera: screen 1920x1017, 4 balls, radius 0.2944, frame captured
+[00:31:07.280]   ball (1.2565, 8.4460, 6.4217)
+[00:31:07.281]   ball (-0.0000, 8.4460, 5.0000)
+[00:31:07.281]   ball (-0.5306, 8.4460, -1.0440)
+[00:31:07.281]   ball (-4.3442, 8.9166, 10.3200)
+[00:31:32.583] STATUS: Cancelled at step 2/6
+[00:31:34.416] === Find camera started ===
+[00:32:00.816] Memory pass: 10 distinct perspective matrices, 69779 rigid matrices (28240 after merging copies), 35983 combined candidates
+[00:32:01.745] Search done in 54.5s: 30000 candidates (balls used: 4)
+[00:32:01.746]   #0  view-proj 203CA059B60 (T)  -> 3 on screen, contrast 91.2 (3)
+[00:32:01.746]   #1  view-proj 2039E0838D4 (T)  -> 3 on screen, contrast 91.2 (3)
+[00:32:01.747]   #2  view-proj 203CA05A160 (T)  -> 3 on screen, contrast 87.9 (3)
+[00:32:01.747]   #3  view-proj 2039E080484 (T)  -> 3 on screen, contrast 87.9 (3)
+[00:32:01.747]   #4  proj 203B6829BB0 * inverse of 203EE3BA7F4  -> 4 on screen, contrast 65.8 (4)
+[00:32:01.747]   #5  view-proj 2039DF7C5EC  -> 3 on screen, contrast 83.7 (3)
+[00:32:01.748]   #6  view-proj 203CA05AB20  -> 3 on screen, contrast 83.7 (3)
+[00:32:01.748]   #7  proj 203B6829BB0 * view 203EE51BB0C  -> 4 on screen, contrast 61.7 (4)
+[00:32:01.748]   #8  proj 203B6829BB0 * inverse of 203EE51BACC  -> 4 on screen, contrast 61.7 (4)
+[00:32:01.748]   #9  proj 203B6829BB0 * inverse of 203EE51BB4C  -> 4 on screen, contrast 61.7 (4)
+[00:32:01.748]   #10 view-proj 203CA05C860 (T)  -> 3 on screen, contrast 80.8 (3)
+[00:32:01.749]   #11 view-proj 2039F1CFB2C (T)  -> 3 on screen, contrast 80.8 (3)
+[00:32:01.749]   #12 view-proj 2039D2407AC (T)  -> 3 on screen, contrast 77.0 (3)
+[00:32:01.749]   #13 view-proj 203CA07F660 (T)  -> 3 on screen, contrast 77.0 (3)
+[00:32:01.749]   #14 proj 2039E06BD88 * view 203B6829CF0  -> 4 on screen, contrast 55.7 (4)
+[00:32:01.750]   #15 proj 203B3EFDE00 * view 203B6829CF0  -> 4 on screen, contrast 55.7 (4)
+[00:32:01.750]   #16 proj 2039E06BD88 * inverse of 203B6829BF0  -> 4 on screen, contrast 55.7 (4)
+[00:32:01.750]   #17 proj 2039E06BD88 * inverse of 203B6829C70  -> 4 on screen, contrast 55.7 (4)
+[00:32:01.751]   #18 proj 203B3EFDE00 * inverse of 203B6829C70  -> 4 on screen, contrast 55.7 (4)
+[00:32:01.751]   #19 proj 203B3EFDE00 * inverse of 203B6829BF0  -> 4 on screen, contrast 55.7 (4)
+[00:32:01.751]   #20 view-proj 2039DF7C568  -> 3 on screen, contrast 74.2 (3)
+[00:32:01.751]   #21 view-proj 203CA0599E0  -> 3 on screen, contrast 74.2 (3)
+[00:32:01.752]   #22 proj 2039E06B910 * inverse of 203CA590060  -> 4 on screen, contrast 54.9 (4)
+[00:32:01.752]   #23 proj 203CA052360 * inverse of 203CA590060  -> 4 on screen, contrast 54.9 (4)
+[00:32:01.752]   #24 proj 203CA052360 * inverse of 203CA594020  -> 4 on screen, contrast 54.9 (4)
+[00:32:01.753]   #25 proj 2039E06B910 * inverse of 203CA594020  -> 4 on screen, contrast 54.9 (4)
+[00:32:01.753]   #26 view-proj 2039D20FD5C (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.753]   #27 view-proj 2039D23E3AC (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.753]   #28 view-proj 203CA0878E0 (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.754]   #29 view-proj 2039D23FEAC (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.754]   #30 view-proj 203CA087820 (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.754]   #31 view-proj 203CA087760 (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.754]   #32 view-proj 203CA0879A0 (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.754]   #33 view-proj 203CA087A60 (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.755]   #34 view-proj 203CA087B20 (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.755]   #35 view-proj 2039D2320AC (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.755]   #36 view-proj 2039D21DB5C (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.756]   #37 view-proj 2039D21C05C (T)  -> 3 on screen, contrast 73.1 (3)
+[00:32:01.756]   #38 view-proj 203CA062620  -> 3 on screen, contrast 70.5 (3)
+[00:32:01.756]   #39 view-proj 2039E0832F4  -> 3 on screen, contrast 70.5 (3)
+[00:32:03.454] step 1/6 'capture before' running
+[00:32:03.500] step 2/6 'search' running
+[00:32:03.500] Searching for the camera: screen 1920x1017, 4 balls, radius 0.2944, frame captured
+[00:32:03.500]   ball (1.2565, 8.4460, 6.4217)
+[00:32:03.500]   ball (-0.0000, 8.4460, 5.0000)
+[00:32:03.501]   ball (-0.5306, 8.4460, -1.0440)
+[00:32:03.501]   ball (-4.3442, 8.9166, 10.3200)
+[00:32:17.429] STATUS: Cancelled at step 2/6
+[00:32:19.692] === Find camera started ===
+[00:32:57.014] Memory pass: 10 distinct perspective matrices, 65022 rigid matrices (25504 after merging copies), 38176 combined candidates
+[00:32:57.887] Search done in 54.4s: 30000 candidates (balls used: 4)
+[00:32:57.888]   #0  view-proj 203CBBD6F20 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.888]   #1  view-proj 2039F41DF70 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.888]   #2  view-proj 203CBBD6E60 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.889]   #3  view-proj 203CBBD6DA0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.889]   #4  view-proj 2039F37C390 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.889]   #5  view-proj 203CBBD6FE0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.889]   #6  view-proj 203CBBD70A0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.890]   #7  view-proj 203CBBD7160 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.890]   #8  view-proj 2039F2D9400 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.890]   #9  view-proj 203CBBD7220 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.890]   #10 view-proj 203CBBD72E0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.891]   #11 view-proj 2039F1DC670 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.891]   #12 view-proj 203CBBD81E0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.891]   #13 view-proj 2039E90F1F0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.891]   #14 view-proj 203CBBD7CA0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.892]   #15 view-proj 2039EE02180 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.892]   #16 view-proj 203CBBD7D60 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.892]   #17 view-proj 203CBBD78E0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.892]   #18 view-proj 2039EF3A620 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.893]   #19 view-proj 203CBBD7E20 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.893]   #20 view-proj 2039ED33930 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.893]   #21 view-proj 203CBBD79A0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.893]   #22 view-proj 203CBBD7EE0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.894]   #23 view-proj 203CBBD7760 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.894]   #24 view-proj 203CBBD7FA0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.894]   #25 view-proj 203CBBD8060 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.894]   #26 view-proj 203CBBD7820 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.894]   #27 view-proj 203CBBD7A60 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.895]   #28 view-proj 2039F052350 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.895]   #29 view-proj 2039E6FA3A0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.895]   #30 view-proj 203CBBD8120 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.896]   #31 view-proj 203CBBD76A0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.896]   #32 view-proj 203CBBD7B20 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.896]   #33 view-proj 2039F11C750 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.896]   #34 view-proj 2039E8AC150 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.897]   #35 view-proj 2039EE8A610 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.897]   #36 view-proj 203CBBD73A0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.897]   #37 view-proj 2039E9A3890 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.897]   #38 view-proj 203CBBD7BE0 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:32:57.898]   #39 view-proj 203CBBD7460 (T)  -> 4 on screen, contrast 66.2 (4)
+[00:33:10.517] step 1/6 'capture before' running
+[00:33:10.561] step 2/6 'search' running
+[00:33:10.561] Searching for the camera: screen 1920x1017, 4 balls, radius 0.2944, frame captured
+[00:33:10.561]   ball (1.2565, 8.4460, 6.4217)
+[00:33:10.562]   ball (-0.0000, 8.4460, 5.0000)
+[00:33:10.562]   ball (-0.5306, 8.4460, -1.0440)
+[00:33:10.562]   ball (-4.3442, 8.9166, 10.3200)
+[00:34:04.209] Memory pass: 10 distinct perspective matrices, 68523 rigid matrices (26126 after merging copies), 49067 combined candidates
+[00:34:05.113] Search done in 54.5s: 30000 candidates (balls used: 4)
+[00:34:05.114]   #0  proj 203B6829BB0 * inverse of 203CB00C5A0  -> 4 on screen, contrast 79.5 (4)
+[00:34:05.114]   #1  proj 203B6829BB0 * inverse of 203CB00C4E0  -> 4 on screen, contrast 79.5 (4)
+[00:34:05.115]   #2  view-proj 2039E0838D4 (T)  -> 3 on screen, contrast 91.0 (3)
+[00:34:05.115]   #3  view-proj 203CB00C3E0 (T)  -> 3 on screen, contrast 91.0 (3)
+[00:34:05.115]   #4  view-proj 203CB00C260 (T)  -> 3 on screen, contrast 91.0 (3)
+[00:34:05.115]   #5  view-proj 203CB00C320 (T)  -> 3 on screen, contrast 91.0 (3)
+[00:34:05.115]   #6  proj 203B6829BB0 * inverse of 203CB0352E0  -> 4 on screen, contrast 64.5 (4)
+[00:34:05.116]   #7  proj 203B6829BB0 * inverse of 203CB035220  -> 4 on screen, contrast 64.5 (4)
+[00:34:05.116]   #8  proj 203B6829BB0 * view 203CB038820  -> 4 on screen, contrast 64.4 (4)
+[00:34:05.116]   #9  proj 203B6829BB0 * view 203CB0389A0  -> 4 on screen, contrast 64.4 (4)
+[00:34:05.117]   #10 proj 203B6829BB0 * inverse of 203CB0388E0  -> 4 on screen, contrast 64.4 (4)
+[00:34:05.117]   #11 proj 203B6829BB0 * inverse of 203CB038B20  -> 4 on screen, contrast 64.4 (4)
+[00:34:05.117]   #12 view-proj 203CB0394A0  -> 3 on screen, contrast 84.5 (3)
+[00:34:05.118]   #13 view-proj 203CB039560  -> 3 on screen, contrast 84.5 (3)
+[00:34:05.118]   #14 view-proj 203CB0393E0  -> 3 on screen, contrast 84.5 (3)
+[00:34:05.118]   #15 view-proj 2039DF7C5EC  -> 3 on screen, contrast 84.5 (3)
+[00:34:05.118]   #16 view-proj 2039830F5B8 (T)  -> 3 on screen, contrast 83.3 (3)
+[00:34:05.118]   #17 view-proj 203CB26CEA0 (T)  -> 3 on screen, contrast 83.3 (3)
+[00:34:05.119]   #18 view-proj 203CB26CF60 (T)  -> 3 on screen, contrast 83.3 (3)
+[00:34:05.119]   #19 view-proj 203CB26D020 (T)  -> 3 on screen, contrast 83.3 (3)
+[00:34:05.119]   #20 view-proj 20398319DB8 (T)  -> 3 on screen, contrast 78.3 (3)
+[00:34:05.119]   #21 view-proj 203CB30CDA0 (T)  -> 3 on screen, contrast 78.3 (3)
+[00:34:05.119]   #22 view-proj 203CB30CF20 (T)  -> 3 on screen, contrast 78.3 (3)
+[00:34:05.120]   #23 view-proj 203CB30CE60 (T)  -> 3 on screen, contrast 78.3 (3)
+[00:34:05.120]   #24 view-proj 203CB0450E0 (T)  -> 4 on screen, contrast 77.7 (3)
+[00:34:05.120]   #25 view-proj 203CB044F60 (T)  -> 4 on screen, contrast 77.7 (3)
+[00:34:05.121]   #26 view-proj 20398288BA4 (T)  -> 4 on screen, contrast 77.7 (3)
+[00:34:05.121]   #27 view-proj 203CB045020 (T)  -> 4 on screen, contrast 77.7 (3)
+[00:34:05.121]   #28 view-proj 203CB00C0E0 (T)  -> 3 on screen, contrast 76.7 (3)
+[00:34:05.121]   #29 view-proj 203CB00C1A0 (T)  -> 3 on screen, contrast 76.7 (3)
+[00:34:05.121]   #30 view-proj 203CB00C020 (T)  -> 3 on screen, contrast 76.7 (3)
+[00:34:05.122]   #31 view-proj 2039E080484 (T)  -> 3 on screen, contrast 76.7 (3)
+[00:34:05.122]   #32 proj 203B6829BB0 * view 203CB01F560  -> 4 on screen, contrast 56.8 (4)
+[00:34:05.122]   #33 proj 203B6829BB0 * view 203CB01F4A0  -> 4 on screen, contrast 56.8 (4)
+[00:34:05.122]   #34 proj 203B6829BB0 * inverse of 203CB01F7A0  -> 4 on screen, contrast 56.8 (4)
+[00:34:05.123]   #35 proj 203B6829BB0 * inverse of 203CB01F860  -> 4 on screen, contrast 56.8 (4)
+[00:34:05.123]   #36 view-proj 203CB26F360  -> 4 on screen, contrast 56.1 (4)
+[00:34:05.123]   #37 view-proj 203CB26F420  -> 4 on screen, contrast 56.1 (4)
+[00:34:05.124]   #38 view-proj 2039DF9D4C4  -> 4 on screen, contrast 56.1 (4)
+[00:34:05.124]   #39 view-proj 203CB26F2A0  -> 4 on screen, contrast 56.1 (4)
+[00:34:05.155] step 3/6 'check' running
+[00:34:09.807] step 4/6 'capture after' running
+[00:34:09.850] step 5/6 're-check' running
+[00:34:09.850] Re-check: frames before ok / after ok, ball radius 0.2944
+[00:34:10.179] Re-check after the camera moved:
+[00:34:10.179]   #0  proj 203B6829BB0 * view 203DCF4EDA8  -> 4 on screen, contrast 56.4 (7), moved
+[00:34:10.179]   #1  proj 203B6829BB0 * inverse of 203DCF4ED68  -> 4 on screen, contrast 56.4 (7), moved
+[00:34:10.179]   #2  proj 203B6829BB0 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 56.4 (7), moved
+[00:34:10.179]   #3  proj 203B3EFDE00 * inverse of 203DCF4ED68  -> 4 on screen, contrast 43.3 (7), moved
+[00:34:10.180]   #4  proj 203B3EFDE00 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 43.3 (7), moved
+[00:34:10.180]   #5  proj 2039E06BD88 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 43.3 (7), moved
+[00:34:10.180]   #6  proj 2039E06BD88 * inverse of 203DCF4ED68  -> 4 on screen, contrast 43.3 (7), moved
+[00:34:10.180]   #7  proj 2039E06BD88 * view 203DCF4EDA8  -> 4 on screen, contrast 43.2 (7), moved
+[00:34:10.181]   #8  proj 203B3EFDE00 * view 203DCF4EDA8  -> 4 on screen, contrast 43.2 (7), moved
+[00:34:10.181]   #9  view-proj 203C5EE330C (T)  -> 2 on screen, contrast 32.2 (5), moved
+[00:34:10.181]   #10 proj 2039E06D3E0 * inverse of 203DCF4ED68  -> 4 on screen, contrast 17.4 (8), moved
+[00:34:10.181]   #11 proj 2039E06D3E0 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 17.4 (8), moved
+[00:34:10.181]   #12 proj 2039E06D3E0 * view 203DCF4EDA8  -> 4 on screen, contrast 17.4 (8), moved
+[00:34:10.182]   #13 proj 2039E06B910 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 16.1 (8), moved
+[00:34:10.182]   #14 proj 2039E06B910 * inverse of 203DCF4ED68  -> 4 on screen, contrast 16.1 (8), moved
+[00:34:10.182]   #15 proj 2039E06B910 * view 203DCF4EDA8  -> 4 on screen, contrast 16.1 (8), moved
+[00:34:10.182]   #16 view-proj 203DD2E3754 (T)  -> 3 on screen, contrast 15.1 (7), moved
+[00:34:10.183]   #17 view-proj 2039EEC63D8  -> 4 on screen, contrast 7.7 (8), moved
+[00:34:10.183]   #18 view-proj 203EE3FF5E4 (T)  -> 4 on screen, contrast 0.0 (0), moved
+[00:34:10.183]   #19 view-proj 203FE33F6EC (T)  -> 3 on screen, contrast 0.0 (0), moved
+[00:34:10.183]   #20 view-proj 203FE28064C (T)  -> 3 on screen, contrast 0.0 (0), moved
+[00:34:10.184]   #21 view-proj 203EE405F6C (T)  -> 3 on screen, contrast 0.0 (0), moved
+[00:34:10.184]   #22 view-proj 203FE31134C (T)  -> 3 on screen, contrast 0.0 (0), moved
+[00:34:10.184]   #23 view-proj 2039F1DCD10 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.184]   #24 view-proj 2039F41E610 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.185]   #25 view-proj 2039F2D9AA0 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.185]   #26 view-proj 2039F37CA30 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.185]   #27 view-proj 2039ED33FD0 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.185]   #28 view-proj 2039E9A3F30 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.186]   #29 view-proj 2039E90F890 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.186]   #30 view-proj 2039E8AC7F0 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.186]   #31 view-proj 2039E6FAA40 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.186]   #32 view-proj 2039F11CDF0 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.187]   #33 view-proj 2039F0529F0 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.187]   #34 view-proj 2039EF3ACC0 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.187]   #35 view-proj 2039EE8ACB0 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.187]   #36 view-proj 2039EE02820 (T)  -> 4 on screen, contrast 53.8 (8)
+[00:34:10.187]   #37 view-proj 2039F41DDC8 (T)  -> 4 on screen, contrast 52.9 (8)
+[00:34:10.188]   #38 view-proj 2039F37C1E8 (T)  -> 4 on screen, contrast 52.9 (8)
+[00:34:10.188]   #39 view-proj 2039F1DC4C8 (T)  -> 4 on screen, contrast 52.9 (8)
+[00:34:10.188] Liveness check on the top 3 tied candidates
+[00:34:12.021] step 6/6 'liveness' running
+[00:34:12.022] Liveness check done:
+[00:34:12.022]   #0  changed 52 frames  proj 203B6829BB0 * view 203DCF4EDA8  -> 4 on screen, contrast 56.4 (7), moved
+[00:34:12.022]   #1  changed 52 frames  proj 203B6829BB0 * inverse of 203DCF4ED68  -> 4 on screen, contrast 56.4 (7), moved
+[00:34:12.022]   #2  changed 52 frames  proj 203B6829BB0 * inverse of 203DCF4EDE8  -> 4 on screen, contrast 56.4 (7), moved
+[00:34:12.023] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[00:34:12.043] === Find camera finished ===
+[00:34:24.488] Profile: none of 0 equivalent camera copies sits in an object with a type pointer - the camera will need F4 next session
+[00:34:44.400] Using #1
+[00:34:44.864] Using #2
+[00:34:45.280] Using #3
+[00:34:46.832] Profile: none of 0 equivalent camera copies sits in an object with a type pointer - the camera will need F4 next session
+[00:34:46.853] Using #4
+[00:34:48.153] Using #5
+[00:34:49.811] Using #6
+[00:34:50.254] Using #7
+[00:34:50.679] Using #8
+[00:34:53.222] Using #9
+[00:34:54.637] Using #10
+[00:34:55.632] Using #11
+[00:34:56.237] Using #12
+[00:34:56.861] Using #13
+[00:34:57.774] Using #14
+[00:35:34.288] Using #0
+[00:35:35.104] Using #1
+[00:35:35.705] Using #2
+[00:35:36.175] Using #3
+[00:36:21.045] Using #14
+[00:36:34.573] Using #0
+[00:36:35.366] Using #1
+[00:36:36.149] Using #2
+[00:36:37.866] Using #3
+[00:36:39.189] Using #4
+[00:36:40.050] Using #5
+[00:36:40.487] Using #6
+[00:36:41.339] Using #7
+[00:36:42.059] Using #8
+[00:36:42.525] Using #9
+[00:36:43.385] Using #10
+[00:36:44.868] Using #11
+[00:36:45.634] Using #12
+[00:36:46.527] Using #13
+[00:36:47.122] Using #14
+[00:38:01.177] Using #13
+[00:38:02.194] Using #12
+
+===== session 2026-10-21 12:09:17  pid 8104  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[12:09:17.979] === Find camera started ===
+[12:09:21.387] step 1/6 'capture before' running
+[12:09:21.451] step 2/6 'search' running
+[12:09:21.451] Searching for the camera: screen 1920x1017, 10 balls, radius 0.2944, frame captured
+[12:09:21.452]   ball (-2.5372, 8.4460, 7.0332)
+[12:09:21.452]   ball (-0.2600, 8.4460, -5.6998)
+[12:09:21.452]   ball (0.2600, 8.4460, -5.6998)
+[12:09:21.453]   ball (0.0000, 8.4460, -5.2500)
+[12:09:21.453]   ball (-0.5200, 8.4460, -6.1496)
+[12:09:21.453]   ball (0.5200, 8.4460, -6.1496)
+[12:09:21.454]   ball (0.0000, 8.4460, -7.0492)
+[12:09:21.454]   ball (0.2600, 8.4460, -6.5994)
+[12:09:21.454]   ball (-0.2600, 8.4460, -6.5994)
+[12:09:21.454]   ball (0.0000, 8.4460, -6.1496)
+[12:10:14.584] Memory pass: 10 distinct perspective matrices, 22511 rigid matrices (3234 after merging copies), 46535 combined candidates
+[12:10:14.703] Search done in 53.2s: 30000 candidates (balls used: 10)
+[12:10:14.703]   #0  view-proj 163B7343368 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.704]   #1  view-proj 163B72A4DA8 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.704]   #2  view-proj 163B71DF298 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.704]   #3  view-proj 163B74715B8 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.704]   #4  view-proj 163B6CF8E88 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.705]   #5  view-proj 163B6EA0788 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.705]   #6  view-proj 163B6F80B78 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.705]   #7  view-proj 163B6DB5548 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.705]   #8  view-proj 163B6850798 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.706]   #9  view-proj 163B695F0E8 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.706]   #10 view-proj 163B7020DE8 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.706]   #11 view-proj 163B6A2CFE8 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.706]   #12 view-proj 163B70A7B18 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.707]   #13 view-proj 163B67CD098 (T)  -> 10 on screen, contrast 87.9 (10)
+[12:10:14.707]   #14 view-proj 163B73431C0 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.707]   #15 view-proj 163B71DF0F0 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.707]   #16 view-proj 163B72A4C00 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.707]   #17 view-proj 163B7471410 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.708]   #18 view-proj 163B70A7970 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.708]   #19 view-proj 163B6F809D0 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.708]   #20 view-proj 163B6EA05E0 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.709]   #21 view-proj 163B6DB53A0 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.709]   #22 view-proj 163B695EF40 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.709]   #23 view-proj 163B7020C40 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.709]   #24 view-proj 163B6A2CE40 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.710]   #25 view-proj 163B68505F0 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.710]   #26 view-proj 163B6CF8CE0 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.710]   #27 view-proj 163B67CCEF0 (T)  -> 10 on screen, contrast 80.6 (10)
+[12:10:14.710]   #28 view-proj 163B7343018 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.711]   #29 view-proj 163B72A4A58 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.711]   #30 view-proj 163B71DEF48 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.711]   #31 view-proj 163B7471268 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.711]   #32 view-proj 163B6CF8B38 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.712]   #33 view-proj 163B67CCD48 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.712]   #34 view-proj 163B6850448 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.712]   #35 view-proj 163B6F80828 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.712]   #36 view-proj 163B6A2CC98 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.713]   #37 view-proj 163B7020A98 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.713]   #38 view-proj 163B6DB51F8 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.713]   #39 view-proj 163B695ED98 (T)  -> 10 on screen, contrast 78.7 (10)
+[12:10:14.751] step 3/6 'check' running
+[12:10:21.374] step 4/6 'capture after' running
+[12:10:21.430] step 5/6 're-check' running
+[12:10:21.430] Re-check: frames before ok / after ok, ball radius 0.2944
+[12:10:23.254] Re-check after the camera moved:
+[12:10:23.254]   #0  proj 163FA41DED0 * inverse of 163B450CBF0  -> 10 on screen, contrast 53.8 (20), moved
+[12:10:23.255]   #1  proj 16390EF95F8 * inverse of 163B450CBF0  -> 10 on screen, contrast 17.0 (20), moved
+[12:10:23.255]   #2  proj 163B6703538 * inverse of 163B450CBF0  -> 10 on screen, contrast 17.0 (20), moved
+[12:10:23.255]   #3  view-proj 163B6D17D94 (T)  -> 9 on screen, contrast 18.6 (16), moved
+[12:10:23.255]   #4  proj 163B67030C0 * inverse of 163B450CBF0  -> 10 on screen, contrast 12.0 (20), moved
+[12:10:23.256]   #5  proj 16390F0E8F8 * inverse of 163B450CBF0  -> 10 on screen, contrast 12.0 (20), moved
+[12:10:23.257]   #6  proj 163B6704B90 * inverse of 163B450CBF0  -> 10 on screen, contrast 8.5 (20), moved
+[12:10:23.257]   #7  proj 16390F09C5C * inverse of 163B450CBF0  -> 10 on screen, contrast 8.5 (20), moved
+[12:10:23.257]   #8  view-proj 163B6E8CE94 (T)  -> 1 on screen, contrast 52.7 (2), moved
+[12:10:23.257]   #9  view-proj 163B6AA9414 (T)  -> 1 on screen, contrast 52.7 (2), moved
+[12:10:23.258]   #10 view-proj 163B6E8D9B4 (T)  -> 1 on screen, contrast 52.7 (2), moved
+[12:10:23.258]   #11 view-proj 163B6AAC624 (T)  -> 1 on screen, contrast 52.7 (2), moved
+[12:10:23.258]   #12 view-proj 163B6AAAFE4 (T)  -> 1 on screen, contrast 52.7 (2), moved
+[12:10:23.258]   #13 view-proj 163D897598C (T)  -> 1 on screen, contrast 63.4 (1), moved
+[12:10:23.259]   #14 view-proj 163D8977E70  -> 1 on screen, contrast 25.8 (2), moved
+[12:10:23.259]   #15 view-proj 163B684FC8C (T)  -> 10 on screen, contrast 1.3 (20), moved
+[12:10:23.259]   #16 view-proj 163B67CC58C (T)  -> 10 on screen, contrast 1.3 (20), moved
+[12:10:23.259]   #17 view-proj 163B695E5DC (T)  -> 10 on screen, contrast 1.2 (20), moved
+[12:10:23.260]   #18 view-proj 163B6A2C4DC (T)  -> 10 on screen, contrast 1.2 (20), moved
+[12:10:23.260]   #19 view-proj 163D551EA90  -> 10 on screen, contrast 1.9 (10), moved
+[12:10:23.260]   #20 view-proj 163B67CBA84 (T)  -> 7 on screen, contrast 1.4 (14), moved
+[12:10:23.260]   #21 view-proj 163B684F184 (T)  -> 10 on screen, contrast 0.9 (20), moved
+[12:10:23.260]   #22 view-proj 163B6C39C30 (T)  -> 9 on screen, contrast 1.0 (18), moved
+[12:10:23.261]   #23 view-proj 163B695DAD4 (T)  -> 10 on screen, contrast 0.7 (20), moved
+[12:10:23.261]   #24 view-proj 163D56811F0  -> 10 on screen, contrast 3.2 (3), moved
+[12:10:23.261]   #25 view-proj 163FBECE0FC (T)  -> 1 on screen, contrast 3.0 (2), moved
+[12:10:23.262]   #26 view-proj 163FBECBCDC (T)  -> 1 on screen, contrast 3.0 (2), moved
+[12:10:23.262]   #27 view-proj 163FA2FD94C (T)  -> 1 on screen, contrast 3.0 (2), moved
+[12:10:23.262]   #28 view-proj 163FA2F8B2C (T)  -> 1 on screen, contrast 3.0 (2), moved
+[12:10:23.263]   #29 view-proj 163D205AC1C (T)  -> 1 on screen, contrast 3.3 (2), moved
+[12:10:23.263]   #30 view-proj 163B6A2B9D4 (T)  -> 10 on screen, contrast 0.2 (20), moved
+[12:10:23.263]   #31 view-proj 163D2060C9C (T)  -> 1 on screen, contrast 1.4 (2), moved
+[12:10:23.263]   #32 view-proj 163B71CD588  -> 1 on screen, contrast 1.1 (2), moved
+[12:10:23.264]   #33 view-proj 163B452C658  -> 10 on screen, contrast 0.0 (0), moved
+[12:10:23.264]   #34 view-proj 163D568CDDC  -> 10 on screen, contrast 0.0 (0), moved
+[12:10:23.264]   #35 view-proj 163D551EA94  -> 10 on screen, contrast 0.0 (0), moved
+[12:10:23.264]   #36 view-proj 163B7343368 (T)  -> 10 on screen, contrast 84.8 (20)
+[12:10:23.265]   #37 view-proj 163B72A4DA8 (T)  -> 10 on screen, contrast 84.8 (20)
+[12:10:23.265]   #38 view-proj 163B71DF298 (T)  -> 10 on screen, contrast 84.8 (20)
+[12:10:23.265]   #39 view-proj 163B74715B8 (T)  -> 10 on screen, contrast 84.8 (20)
+[12:10:23.265] Liveness check on the top 1 tied candidates
+[12:10:24.789] step 6/6 'liveness' running
+[12:10:24.789] Liveness check done:
+[12:10:24.789]   #0  changed 11 frames  proj 163FA41DED0 * inverse of 163B450CBF0  -> 10 on screen, contrast 53.8 (20), moved
+[12:10:24.790] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[12:10:24.813] === Find camera finished ===
+[12:10:35.441] === Find camera started ===
+[12:10:37.309] Profile: none of 0 equivalent camera copies sits in an object with a type pointer - the camera will need F4 next session
+[12:10:38.650] step 1/6 'capture before' running
+[12:10:38.695] step 2/6 'search' running
+[12:10:38.695] Searching for the camera: screen 1920x1017, 10 balls, radius 0.2944, frame captured
+[12:10:38.696]   ball (-2.5372, 8.4460, 7.0332)
+[12:10:38.696]   ball (-0.2600, 8.4460, -5.6998)
+[12:10:38.696]   ball (0.2600, 8.4460, -5.6998)
+[12:10:38.697]   ball (0.0000, 8.4460, -5.2500)
+[12:10:38.697]   ball (-0.5200, 8.4460, -6.1496)
+[12:10:38.697]   ball (0.5200, 8.4460, -6.1496)
+[12:10:38.698]   ball (0.0000, 8.4460, -7.0492)
+[12:10:38.698]   ball (0.2600, 8.4460, -6.5994)
+[12:10:38.698]   ball (-0.2600, 8.4460, -6.5994)
+[12:10:38.698]   ball (0.0000, 8.4460, -6.1496)
+[12:11:36.165] Memory pass: 10 distinct perspective matrices, 24376 rigid matrices (3482 after merging copies), 50746 combined candidates
+[12:11:36.300] Search done in 57.6s: 30000 candidates (balls used: 10)
+[12:11:36.300]   #0  view-proj 163E234C6C4  -> 10 on screen, contrast 95.5 (10)
+[12:11:36.301]   #1  view-proj 163E22EA144  -> 10 on screen, contrast 95.5 (10)
+[12:11:36.301]   #2  view-proj 163E22AF104  -> 10 on screen, contrast 95.5 (10)
+[12:11:36.301]   #3  view-proj 163E2257A44  -> 10 on screen, contrast 95.5 (10)
+[12:11:36.301]   #4  view-proj 163E2792E84  -> 10 on screen, contrast 95.4 (10)
+[12:11:36.302]   #5  view-proj 163E232BD54 (T)  -> 10 on screen, contrast 78.5 (10)
+[12:11:36.302]   #6  view-proj 163B61A7B98  -> 10 on screen, contrast 78.3 (10)
+[12:11:36.302]   #7  view-proj 163E2254AE0  -> 10 on screen, contrast 78.3 (10)
+[12:11:36.303]   #8  view-proj 163E2330494 (T)  -> 10 on screen, contrast 74.5 (10)
+[12:11:36.303]   #9  view-proj 163E2330554 (T)  -> 10 on screen, contrast 74.5 (10)
+[12:11:36.303]   #10 view-proj 163E23306D4 (T)  -> 10 on screen, contrast 74.5 (10)
+[12:11:36.303]   #11 view-proj 163E2330614 (T)  -> 10 on screen, contrast 74.5 (10)
+[12:11:36.304]   #12 view-proj 163E22766E0  -> 10 on screen, contrast 73.4 (10)
+[12:11:36.304]   #13 view-proj 163B54980E0  -> 10 on screen, contrast 73.4 (10)
+[12:11:36.304]   #14 view-proj 163E2330254 (T)  -> 10 on screen, contrast 73.0 (10)
+[12:11:36.304]   #15 view-proj 163E232E484  -> 10 on screen, contrast 72.0 (10)
+[12:11:36.305]   #16 view-proj 163E2347DD4 (T)  -> 10 on screen, contrast 70.6 (10)
+[12:11:36.305]   #17 view-proj 163E2347E94 (T)  -> 10 on screen, contrast 70.6 (10)
+[12:11:36.305]   #18 view-proj 163E226AE60  -> 10 on screen, contrast 69.0 (10)
+[12:11:36.305]   #19 view-proj 163F1DB2394  -> 10 on screen, contrast 69.0 (10)
+[12:11:36.305]   #20 view-proj 163E224FDA0 (T)  -> 10 on screen, contrast 68.5 (10)
+[12:11:36.306]   #21 view-proj 163B09FED8C (T)  -> 10 on screen, contrast 68.5 (10)
+[12:11:36.306]   #22 view-proj 163B0A2104C (T)  -> 10 on screen, contrast 68.5 (10)
+[12:11:36.306]   #23 view-proj 163E224FE60 (T)  -> 10 on screen, contrast 68.5 (10)
+[12:11:36.306]   #24 view-proj 163B570EFF8  -> 10 on screen, contrast 67.9 (10)
+[12:11:36.307]   #25 view-proj 163E22506A0  -> 10 on screen, contrast 67.9 (10)
+[12:11:36.307]   #26 view-proj 163E226AE7C  -> 10 on screen, contrast 112.2 (6)
+[12:11:36.307]   #27 view-proj 163B09F0F8C (T)  -> 10 on screen, contrast 67.2 (10)
+[12:11:36.307]   #28 view-proj 163E2251360 (T)  -> 10 on screen, contrast 67.2 (10)
+[12:11:36.308]   #29 proj 16390F09C5C * inverse of 16390F827B4  -> 10 on screen, contrast 73.2 (9)
+[12:11:36.308]   #30 proj 16390F09C5C * inverse of 16390F86DA0  -> 10 on screen, contrast 73.2 (9)
+[12:11:36.308]   #31 proj 163B6704B90 * inverse of 16390F86DA0  -> 10 on screen, contrast 73.2 (9)
+[12:11:36.308]   #32 proj 163B6704B90 * inverse of 16390F827B4  -> 10 on screen, contrast 73.2 (9)
+[12:11:36.309]   #33 view-proj nvwgf2umx.dll+519DBDC (T)  -> 10 on screen, contrast 59.8 (10)
+[12:11:36.309]   #34 view-proj 163E2268CA0 (T)  -> 10 on screen, contrast 59.8 (10)
+[12:11:36.309]   #35 view-proj 163E2338954 (T)  -> 10 on screen, contrast 59.3 (10)
+[12:11:36.310]   #36 view-proj 163E2338894 (T)  -> 10 on screen, contrast 59.3 (10)
+[12:11:36.310]   #37 view-proj 163FCAE8770 (T)  -> 10 on screen, contrast 58.7 (10)
+[12:11:36.310]   #38 view-proj 163E22767A0 (T)  -> 10 on screen, contrast 58.7 (10)
+[12:11:36.311]   #39 view-proj 163E2340D54 (T)  -> 10 on screen, contrast 56.7 (10)
+[12:11:36.341] step 3/6 'check' running
+[12:11:51.742] STATUS: Cancelled at step 4/6
+[12:11:53.664] === Find camera started ===
+[12:11:55.695] step 1/6 'capture before' running
+[12:11:55.758] step 2/6 'search' running
+[12:11:55.758] Searching for the camera: screen 1920x1017, 11 balls, radius 0.2944, frame captured
+[12:11:55.759]   ball (5.0768, 8.4460, -7.2914)
+[12:11:55.759]   ball (0.0000, 8.4460, 0.0000)
+[12:11:55.760]   ball (-5.0980, 8.4460, 2.5506)
+[12:11:55.760]   ball (3.1978, 8.4460, -5.5381)
+[12:11:55.760]   ball (2.6662, 8.4460, 0.6332)
+[12:11:55.761]   ball (-0.3274, 8.4460, -9.7042)
+[12:11:55.761]   ball (-4.7779, 8.4460, 1.7557)
+[12:11:55.762]   ball (0.6064, 8.4460, -9.9129)
+[12:11:55.762]   ball (5.1000, 8.4460, 9.5474)
+[12:11:55.762]   ball (-4.8762, 8.4460, -9.7256)
+[12:11:55.762]   ball (0.4085, 8.4460, -5.8418)
+[12:12:52.894] Memory pass: 10 distinct perspective matrices, 31047 rigid matrices (3594 after merging copies), 40910 combined candidates
+[12:12:53.594] Search done in 57.8s: 30000 candidates (balls used: 11)
+[12:12:53.594]   #0  proj 163C7DE8990 * inverse of 163B450E5E4  -> 11 on screen, contrast 97.8 (11)
+[12:12:53.595]   #1  view-proj 163E37317E0  -> 11 on screen, contrast 52.2 (11)
+[12:12:53.595]   #2  view-proj 163B074D74C  -> 11 on screen, contrast 52.2 (11)
+[12:12:53.595]   #3  view-proj 163E37318A0  -> 11 on screen, contrast 52.2 (11)
+[12:12:53.595]   #4  view-proj 163E376228C (T)  -> 10 on screen, contrast 50.3 (10)
+[12:12:53.596]   #5  view-proj 163E35BC820 (T)  -> 10 on screen, contrast 50.3 (10)
+[12:12:53.596]   #6  view-proj 163E375CF4C (T)  -> 10 on screen, contrast 50.3 (10)
+[12:12:53.597]   #7  view-proj 163E35BC760 (T)  -> 10 on screen, contrast 50.3 (10)
+[12:12:53.597]   #8  view-proj 163E35BC8E0 (T)  -> 10 on screen, contrast 50.3 (10)
+[12:12:53.598]   #9  view-proj 163E35BC9A0 (T)  -> 10 on screen, contrast 50.3 (10)
+[12:12:53.598]   #10 view-proj 163E37AAE60  -> 11 on screen, contrast 45.3 (11)
+[12:12:53.598]   #11 view-proj 163E37BCCF8  -> 11 on screen, contrast 45.3 (11)
+[12:12:53.599]   #12 view-proj 163E37BCC38  -> 11 on screen, contrast 45.3 (11)
+[12:12:53.599]   #13 view-proj 163E37BD0B8  -> 11 on screen, contrast 44.9 (11)
+[12:12:53.600]   #14 view-proj 163E37BD178  -> 11 on screen, contrast 44.9 (11)
+[12:12:53.600]   #15 view-proj 163E3743D20  -> 11 on screen, contrast 44.9 (11)
+[12:12:53.600]   #16 view-proj 163E35CA3F8  -> 11 on screen, contrast 43.0 (11)
+[12:12:53.600]   #17 view-proj 163E35CA338  -> 11 on screen, contrast 43.0 (11)
+[12:12:53.600]   #18 view-proj 163E3604534  -> 11 on screen, contrast 43.0 (11)
+[12:12:53.601]   #19 view-proj 163E36085B4  -> 11 on screen, contrast 43.0 (11)
+[12:12:53.601]   #20 view-proj 163E35CA578  -> 11 on screen, contrast 43.0 (11)
+[12:12:53.601]   #21 view-proj 163E36045F4  -> 11 on screen, contrast 43.0 (11)
+[12:12:53.601]   #22 view-proj 163E354EAE0  -> 11 on screen, contrast 43.0 (11)
+[12:12:53.602]   #23 view-proj 163E354EA20  -> 11 on screen, contrast 43.0 (11)
+[12:12:53.602]   #24 view-proj 163E37CEE60  -> 11 on screen, contrast 42.6 (11)
+[12:12:53.602]   #25 view-proj 163E37D2FB8  -> 11 on screen, contrast 42.6 (11)
+[12:12:53.602]   #26 view-proj 163E37D3078  -> 11 on screen, contrast 42.6 (11)
+[12:12:53.603]   #27 view-proj 163E3797BA0  -> 11 on screen, contrast 42.6 (11)
+[12:12:53.603]   #28 view-proj 163E37D20B8  -> 11 on screen, contrast 42.6 (11)
+[12:12:53.603]   #29 view-proj 163E37D1FF8  -> 11 on screen, contrast 42.6 (11)
+[12:12:53.603]   #30 view-proj nvwgf2umx.dll+5193764  -> 11 on screen, contrast 42.4 (11)
+[12:12:53.604]   #31 view-proj 163E37D9A20  -> 11 on screen, contrast 42.4 (11)
+[12:12:53.604]   #32 view-proj 163E37D9960  -> 11 on screen, contrast 42.4 (11)
+[12:12:53.604]   #33 view-proj 163E37D1CF8  -> 11 on screen, contrast 42.0 (11)
+[12:12:53.604]   #34 view-proj 163E37D5478  -> 11 on screen, contrast 42.0 (11)
+[12:12:53.605]   #35 view-proj 163E37D5538  -> 11 on screen, contrast 42.0 (11)
+[12:12:53.605]   #36 view-proj 163E37D7338  -> 11 on screen, contrast 42.0 (11)
+[12:12:53.605]   #37 view-proj 163E37D1C38  -> 11 on screen, contrast 42.0 (11)
+[12:12:53.605]   #38 view-proj 163E37D58E0  -> 11 on screen, contrast 42.0 (11)
+[12:12:53.606]   #39 view-proj 163E37D56A0  -> 11 on screen, contrast 42.0 (11)
+[12:12:53.646] step 3/6 'check' running
+[12:12:58.536] STATUS: Cancelled at step 4/6
+[12:13:00.658] === Find camera started ===
+[12:13:02.489] step 1/6 'capture before' running
+[12:13:02.547] step 2/6 'search' running
+[12:13:02.548] Searching for the camera: screen 1920x1017, 11 balls, radius 0.2944, frame captured
+[12:13:02.549]   ball (5.0768, 8.4460, -7.2914)
+[12:13:02.549]   ball (0.0000, 8.4460, 0.0000)
+[12:13:02.550]   ball (-5.0980, 8.4460, 2.5506)
+[12:13:02.550]   ball (3.1978, 8.4460, -5.5381)
+[12:13:02.551]   ball (2.6662, 8.4460, 0.6332)
+[12:13:02.551]   ball (-0.3274, 8.4460, -9.7042)
+[12:13:02.552]   ball (-4.7779, 8.4460, 1.7557)
+[12:13:02.552]   ball (0.6064, 8.4460, -9.9129)
+[12:13:02.552]   ball (5.1000, 8.4460, 9.5474)
+[12:13:02.553]   ball (-4.8762, 8.4460, -9.7256)
+[12:13:02.553]   ball (0.4085, 8.4460, -5.8418)
+[12:13:57.912] Memory pass: 74 distinct perspective matrices, 58220 rigid matrices (4205 after merging copies), 30863 combined candidates
+[12:13:59.719] Search done in 57.2s: 30000 candidates (balls used: 11)
+[12:13:59.719]   #0  proj 163E49F4B74 (T) * inverse of 163DD4BFD2C  -> 10 on screen, contrast 50.8 (10)
+[12:13:59.720]   #1  proj 163E49F4B74 (T) * inverse of 163DD4C018C  -> 10 on screen, contrast 50.8 (10)
+[12:13:59.720]   #2  view-proj 163E48122E0  -> 11 on screen, contrast 45.4 (11)
+[12:13:59.720]   #3  view-proj 163B074D74C  -> 11 on screen, contrast 45.4 (11)
+[12:13:59.720]   #4  view-proj 163E4812160  -> 11 on screen, contrast 45.4 (11)
+[12:13:59.721]   #5  view-proj 163E4812220  -> 11 on screen, contrast 45.4 (11)
+[12:13:59.721]   #6  view-proj 163E48177A0 (T)  -> 11 on screen, contrast 43.8 (11)
+[12:13:59.721]   #7  view-proj 163E4817860 (T)  -> 11 on screen, contrast 43.8 (11)
+[12:13:59.721]   #8  view-proj 163D6D3FA08 (T)  -> 11 on screen, contrast 43.8 (11)
+[12:13:59.722]   #9  view-proj 163E4817920 (T)  -> 11 on screen, contrast 43.8 (11)
+[12:13:59.722]   #10 view-proj 163E4816960  -> 11 on screen, contrast 43.6 (11)
+[12:13:59.722]   #11 view-proj 163E4816A20  -> 11 on screen, contrast 43.6 (11)
+[12:13:59.723]   #12 view-proj 163E48168A0  -> 11 on screen, contrast 43.6 (11)
+[12:13:59.723]   #13 view-proj 163E48D43F8  -> 11 on screen, contrast 43.1 (11)
+[12:13:59.723]   #14 view-proj 163E48D4578  -> 11 on screen, contrast 43.1 (11)
+[12:13:59.724]   #15 view-proj 163E48D44B8  -> 11 on screen, contrast 43.1 (11)
+[12:13:59.724]   #16 view-proj 163E4812A60  -> 11 on screen, contrast 43.1 (11)
+[12:13:59.724]   #17 view-proj 163E4812B20  -> 11 on screen, contrast 43.1 (11)
+[12:13:59.725]   #18 view-proj 163E4812BE0  -> 11 on screen, contrast 43.1 (11)
+[12:13:59.725]   #19 view-proj 163E4814260  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.725]   #20 view-proj 163E4814320  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.725]   #21 view-proj 163E48143E0  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.725]   #22 view-proj 163E4A1C0B8  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.726]   #23 view-proj 163E4A1C178  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.726]   #24 view-proj 163E4A1C238  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.726]   #25 view-proj 163E48E8DF8  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.726]   #26 view-proj 163E48E8EB8  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.727]   #27 view-proj 163E48E8F78  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.727]   #28 view-proj 163E4813420  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.727]   #29 view-proj 163E4813360  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.728]   #30 view-proj 163E48132A0  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.728]   #31 view-proj 163E49F7AB8  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.728]   #32 view-proj 163E4813AE0  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.728]   #33 view-proj 163E49F55F8  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.729]   #34 view-proj 163E4813A20  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.729]   #35 view-proj 163E4813960  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.730]   #36 view-proj 163E49F5538  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.730]   #37 view-proj 163E48141A0  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.730]   #38 view-proj 163E48140E0  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.730]   #39 view-proj 163E4814020  -> 11 on screen, contrast 42.2 (11)
+[12:13:59.761] step 3/6 'check' running
+[12:14:03.927] step 4/6 'capture after' running
+[12:14:03.976] step 5/6 're-check' running
+[12:14:03.976] Re-check: frames before ok / after ok, ball radius 0.2944
+[12:14:04.704] Re-check after the camera moved:
+[12:14:04.704]   #0  proj 163B6703538 * inverse of 163B450E5E4  -> 10 on screen, contrast 28.0 (10), moved
+[12:14:04.704]   #1  proj 163B67030C0 * inverse of 163B450E5E4  -> 11 on screen, contrast 21.0 (11), moved
+[12:14:04.705]   #2  proj 163B6703538 * view 163B450FEFC  -> 8 on screen, contrast 24.1 (8), moved
+[12:14:04.705]   #3  view-proj 163DCAC8758 (T)  -> 6 on screen, contrast 31.5 (6), moved
+[12:14:04.706]   #4  view-proj 163D561FA64  -> 7 on screen, contrast 26.4 (7), moved
+[12:14:04.706]   #5  view-proj 163B450FA64  -> 7 on screen, contrast 26.4 (7), moved
+[12:14:04.706]   #6  view-proj 163D5520A64  -> 7 on screen, contrast 26.4 (7), moved
+[12:14:04.707]   #7  view-proj 163D561E4E4  -> 6 on screen, contrast 23.8 (6), moved
+[12:14:04.707]   #8  view-proj 163D551F4E4  -> 6 on screen, contrast 23.8 (6), moved
+[12:14:04.707]   #9  proj 163B67030C0 * inverse of 163B450FE64  -> 5 on screen, contrast 8.5 (5), moved
+[12:14:04.708]   #10 view-proj 163B45661C0 (T)  -> 11 on screen, contrast 7.1 (4), moved
+[12:14:04.708]   #11 view-proj 163B457A760 (T)  -> 6 on screen, contrast 0.0 (0), moved
+[12:14:04.708]   #12 view-proj 163B074D74C  -> 11 on screen, contrast 45.7 (22)
+[12:14:04.708]   #13 view-proj 163B09C02C8 (T)  -> 8 on screen, contrast 64.8 (14)
+[12:14:04.709]   #14 view-proj 163B06C2B34  -> 11 on screen, contrast 40.7 (22)
+[12:14:04.709]   #15 view-proj 163D6D3FA08 (T)  -> 11 on screen, contrast 38.4 (22)
+[12:14:04.709]   #16 view-proj 163B06C88F4  -> 11 on screen, contrast 38.4 (22)
+[12:14:04.710]   #17 view-proj 163B0A18660 (T)  -> 8 on screen, contrast 51.6 (16)
+[12:14:04.710]   #18 view-proj 163B679A174 (T)  -> 10 on screen, contrast 40.4 (20)
+[12:14:04.711]   #19 view-proj 163B09C89E0  -> 11 on screen, contrast 36.6 (22)
+[12:14:04.711]   #20 view-proj 163B09C59C4  -> 11 on screen, contrast 35.9 (22)
+[12:14:04.711]   #21 view-proj 163B0AB617C  -> 8 on screen, contrast 49.0 (16)
+[12:14:04.712]   #22 view-proj 163B54980E0  -> 11 on screen, contrast 35.3 (22)
+[12:14:04.712]   #23 view-proj 163B679AAA4 (T)  -> 7 on screen, contrast 54.4 (14)
+[12:14:04.712]   #24 view-proj 163B09EACA0  -> 11 on screen, contrast 34.5 (22)
+[12:14:04.712]   #25 view-proj 163B5456754  -> 5 on screen, contrast 94.9 (8)
+[12:14:04.713]   #26 view-proj 163B5443834  -> 5 on screen, contrast 90.6 (8)
+[12:14:04.713]   #27 view-proj 163B09CAA38  -> 11 on screen, contrast 32.7 (22)
+[12:14:04.713]   #28 view-proj 163B09B0304  -> 11 on screen, contrast 32.5 (22)
+[12:14:04.713]   #29 view-proj 163B5451124  -> 5 on screen, contrast 88.7 (8)
+[12:14:04.714]   #30 view-proj 163B0A036D4  -> 11 on screen, contrast 32.0 (22)
+[12:14:04.714]   #31 proj 163B6704B90 * inverse of 163B443437C  -> 8 on screen, contrast 43.9 (16)
+[12:14:04.714]   #32 proj 163B6704B90 * inverse of 163B44387D8  -> 8 on screen, contrast 43.9 (16)
+[12:14:04.714]   #33 proj 16390F09C5C * inverse of 163B443437C  -> 8 on screen, contrast 43.9 (16)
+[12:14:04.715]   #34 proj 16390F09C5C * inverse of 163B44387D8  -> 8 on screen, contrast 43.9 (16)
+[12:14:04.715]   #35 view-proj 163B0A2920C (T)  -> 10 on screen, contrast 38.6 (18)
+[12:14:04.715]   #36 view-proj 163B072800C  -> 11 on screen, contrast 31.5 (22)
+[12:14:04.715]   #37 view-proj 163B5427794  -> 5 on screen, contrast 86.2 (8)
+[12:14:04.715]   #38 view-proj 163B0743E7C  -> 11 on screen, contrast 31.1 (22)
+[12:14:04.716]   #39 view-proj 163B070AE1C  -> 11 on screen, contrast 30.8 (22)
+[12:14:04.716] Liveness check on the top 1 tied candidates
+[12:14:08.031] step 6/6 'liveness' running
+[12:14:08.032] Liveness check done:
+[12:14:08.032]   #0  changed 19 frames  proj 163B6703538 * inverse of 163B450E5E4  -> 10 on screen, contrast 28.0 (10), moved
+[12:14:08.033] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[12:14:08.055] === Find camera finished ===
+[12:14:21.194] Profile: none of 0 equivalent camera copies sits in an object with a type pointer - the camera will need F4 next session
+
+===== session 2026-10-21 14:55:27  pid 2968  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[14:55:27.982] === Find camera started ===
+[14:55:30.233] step 1/6 'capture before' running
+[14:55:30.289] step 2/6 'search' running
+[14:55:30.290] Searching for the camera: screen 1920x1017, 14 balls, radius 0.2500, frame captured
+[14:55:30.290]   ball (-1.2476, 8.4460, 9.3028)
+[14:55:30.290]   ball (-0.5200, 8.4460, -6.1496)
+[14:55:30.290]   ball (0.5200, 8.4460, -7.0492)
+[14:55:30.290]   ball (-0.2600, 8.4460, -6.5994)
+[14:55:30.291]   ball (-0.5200, 8.4460, -7.0492)
+[14:55:30.291]   ball (-1.0400, 8.4460, -7.0492)
+[14:55:30.291]   ball (0.7800, 8.4460, -6.5994)
+[14:55:30.291]   ball (0.2600, 8.4460, -5.6998)
+[14:55:30.291]   ball (0.0000, 8.4460, -6.1496)
+[14:55:30.292]   ball (0.0000, 8.4460, -5.2500)
+[14:55:30.292]   ball (0.2600, 8.4460, -6.5994)
+[14:55:30.292]   ball (1.0400, 8.4460, -7.0492)
+[14:55:30.292]   ball (-0.2600, 8.4460, -5.6998)
+[14:55:30.293]   ball (0.0000, 8.4460, -7.0492)
+[14:56:27.961] Memory pass: 10 distinct perspective matrices, 4849 rigid matrices (1368 after merging copies), 49947 combined candidates
+[14:56:28.060] Search done in 57.8s: 30000 candidates (balls used: 14)
+[14:56:28.060]   #0  proj 1D39FF2EEC0 * inverse of 1D39B5DC318  -> 14 on screen, contrast 100.2 (14)
+[14:56:28.061]   #1  proj 1D39FF2EEC0 * inverse of 1D39B5DC398  -> 14 on screen, contrast 100.2 (14)
+[14:56:28.061]   #2  view-proj 1D3FDF465D8 (T)  -> 14 on screen, contrast 82.0 (14)
+[14:56:28.061]   #3  view-proj 1D3EDC05670  -> 14 on screen, contrast 80.4 (14)
+[14:56:28.062]   #4  view-proj 1D3EDC05550  -> 14 on screen, contrast 71.9 (14)
+[14:56:28.062]   #5  view-proj 1D3E635C5D8 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.062]   #6  view-proj 1D3E6297338 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.062]   #7  view-proj 1D3E6487EE8 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.063]   #8  view-proj 1D3E6535F88 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.063]   #9  view-proj 1D3E5E45858 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.063]   #10 view-proj 1D3E5A8B8E8 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.063]   #11 view-proj 1D3E579DF58 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.064]   #12 view-proj 1D3E5EB5E28 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.064]   #13 view-proj 1D3E61C7D08 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.064]   #14 view-proj 1D3E5F54D88 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.064]   #15 view-proj 1D3E604F088 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.064]   #16 view-proj 1D3E58F6D78 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.065]   #17 view-proj 1D3E597BED8 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.065]   #18 view-proj 1D3E60F4D68 (T)  -> 14 on screen, contrast 69.5 (14)
+[14:56:28.065]   #19 view-proj 1D3E6486E58 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.066]   #20 view-proj 1D3E62962A8 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.066]   #21 view-proj 1D3E6534EF8 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.067]   #22 view-proj 1D3E635B548 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.067]   #23 view-proj 1D3E597AE48 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.067]   #24 view-proj 1D3E604DFF8 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.067]   #25 view-proj 1D3E60F3CD8 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.068]   #26 view-proj 1D3E579CEC8 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.068]   #27 view-proj 1D3E61C6C78 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.068]   #28 view-proj 1D3E5EB4D98 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.069]   #29 view-proj 1D3E5F53CF8 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.069]   #30 view-proj 1D3E5E447C8 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.069]   #31 view-proj 1D3E5A8A858 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.069]   #32 view-proj 1D3E58F5CE8 (T)  -> 14 on screen, contrast 67.2 (14)
+[14:56:28.070]   #33 view-proj 1D3D8F42928 (T)  -> 14 on screen, contrast 66.5 (13)
+[14:56:28.070]   #34 view-proj 1D3D8FFE63C  -> 14 on screen, contrast 60.7 (14)
+[14:56:28.070]   #35 view-proj 1D3E6488588 (T)  -> 14 on screen, contrast 59.9 (14)
+[14:56:28.071]   #36 view-proj 1D3E6536628 (T)  -> 14 on screen, contrast 59.9 (14)
+[14:56:28.071]   #37 view-proj 1D3E635CC78 (T)  -> 14 on screen, contrast 59.9 (14)
+[14:56:28.071]   #38 view-proj 1D3E62979D8 (T)  -> 14 on screen, contrast 59.9 (14)
+[14:56:28.071]   #39 view-proj 1D3E58F7418 (T)  -> 14 on screen, contrast 59.9 (14)
+[14:56:28.090] step 3/6 'check' running
+[14:56:31.594] step 4/6 'capture after' running
+[14:56:31.644] step 5/6 're-check' running
+[14:56:31.645] Re-check: frames before ok / after ok, ball radius 0.2500
+[14:56:33.112] Re-check after the camera moved:
+[14:56:33.112]   #0  proj 1D39FF2EEC0 * inverse of 1D39B5DC318  -> 16 on screen, contrast 92.6 (32), moved
+[14:56:33.113]   #1  proj 1D39FF2EEC0 * inverse of 1D39B5DC398  -> 16 on screen, contrast 92.6 (32), moved
+[14:56:33.113]   #2  proj 1D39FF2EEC0 * view 1D39B5DC358  -> 16 on screen, contrast 92.6 (32), moved
+[14:56:33.113]   #3  proj 1D3DC1FD8C0 * inverse of 1D39BCE7150  -> 16 on screen, contrast 12.3 (32), moved
+[14:56:33.113]   #4  proj 1D39951E14C * inverse of 1D39BCE7150  -> 16 on screen, contrast 12.3 (32), moved
+[14:56:33.114]   #5  proj 1D3DC1FDD38 * inverse of 1D39B5DC398  -> 16 on screen, contrast 11.5 (32), moved
+[14:56:33.114]   #6  proj 1D3F30CB800 * view 1D39B5DC358  -> 16 on screen, contrast 11.5 (32), moved
+[14:56:33.115]   #7  proj 1D3DC1FDD38 * inverse of 1D39B5DC318  -> 16 on screen, contrast 11.5 (32), moved
+[14:56:33.115]   #8  proj 1D3F30CB800 * inverse of 1D39B5DC318  -> 16 on screen, contrast 11.5 (32), moved
+[14:56:33.115]   #9  proj 1D3DC1FDD38 * view 1D39B5DC358  -> 16 on screen, contrast 11.5 (32), moved
+[14:56:33.116]   #10 proj 1D3F30CB800 * inverse of 1D39B5DC398  -> 16 on screen, contrast 11.5 (32), moved
+[14:56:33.116]   #11 proj 1D39951E14C * inverse of 1D39B5DC318  -> 16 on screen, contrast 10.5 (32), moved
+[14:56:33.116]   #12 proj 1D3DC1FD8C0 * inverse of 1D39B5DC318  -> 16 on screen, contrast 10.5 (32), moved
+[14:56:33.116]   #13 proj 1D3DC1FD8C0 * inverse of 1D39B5DC398  -> 16 on screen, contrast 10.5 (32), moved
+[14:56:33.117]   #14 proj 1D3DC1FD8C0 * view 1D39B5DC358  -> 16 on screen, contrast 10.5 (32), moved
+[14:56:33.117]   #15 proj 1D39951E14C * inverse of 1D39B5DC398  -> 16 on screen, contrast 10.5 (32), moved
+[14:56:33.117]   #16 proj 1D39951E14C * view 1D39B5DC358  -> 16 on screen, contrast 10.5 (32), moved
+[14:56:33.117]   #17 view-proj 1D3A4906518  -> 16 on screen, contrast 22.2 (15), moved
+[14:56:33.118]   #18 proj 1D39951A428 * inverse of 1D39B5DC318  -> 16 on screen, contrast 8.2 (32), moved
+[14:56:33.118]   #19 proj 1D39951A428 * inverse of 1D39B5DC398  -> 16 on screen, contrast 8.2 (32), moved
+[14:56:33.118]   #20 proj 1D39951A428 * view 1D39B5DC358  -> 16 on screen, contrast 8.2 (32), moved
+[14:56:33.118]   #21 proj 1D3DC1FF390 * inverse of 1D39B5DC318  -> 16 on screen, contrast 8.2 (32), moved
+[14:56:33.118]   #22 proj 1D3DC1FF390 * inverse of 1D39B5DC398  -> 16 on screen, contrast 8.2 (32), moved
+[14:56:33.119]   #23 proj 1D3DC1FF390 * view 1D39B5DC358  -> 16 on screen, contrast 8.2 (32), moved
+[14:56:33.119]   #24 view-proj 1D3FEF867FC (T)  -> 1 on screen, contrast 96.2 (2), moved
+[14:56:33.119]   #25 view-proj 1D3FEF7B3AC (T)  -> 1 on screen, contrast 79.6 (2), moved
+[14:56:33.119]   #26 view-proj 1D3E5F72DC4 (T)  -> 1 on screen, contrast 58.9 (2), moved
+[14:56:33.120]   #27 view-proj 1D3E5E35234 (T)  -> 1 on screen, contrast 58.9 (2), moved
+[14:56:33.120]   #28 view-proj 1D39B5DC308 (T)  -> 1 on screen, contrast 27.7 (2), moved
+[14:56:33.120]   #29 view-proj 1D3E5F796B4 (T)  -> 1 on screen, contrast 36.5 (1), moved
+[14:56:33.120]   #30 view-proj 1D3E60D8324 (T)  -> 1 on screen, contrast 17.3 (2), moved
+[14:56:33.121]   #31 view-proj 1D3A0195218 (T)  -> 1 on screen, contrast 15.3 (2), moved
+[14:56:33.121]   #32 view-proj 1D3E579C3BC (T)  -> 16 on screen, contrast 0.9 (32), moved
+[14:56:33.121]   #33 view-proj 1D3E5A89D4C (T)  -> 16 on screen, contrast 0.8 (32), moved
+[14:56:33.121]   #34 view-proj 1D3E58F51DC (T)  -> 16 on screen, contrast 0.8 (32), moved
+[14:56:33.122]   #35 view-proj 1D3A0194008 (T)  -> 1 on screen, contrast 12.3 (2), moved
+[14:56:33.122]   #36 view-proj 1D3FECAFBD8 (T)  -> 1 on screen, contrast 12.4 (2), moved
+[14:56:33.122]   #37 view-proj 1D3E597A33C (T)  -> 16 on screen, contrast 0.7 (32), moved
+[14:56:33.122]   #38 view-proj 1D3A0192DF8 (T)  -> 1 on screen, contrast 17.5 (1), moved
+[14:56:33.123]   #39 view-proj 1D3FECB03A8 (T)  -> 1 on screen, contrast 17.4 (1), moved
+[14:56:33.123] Liveness check on the top 3 tied candidates
+[14:56:35.544] step 6/6 'liveness' running
+[14:56:35.544] Liveness check done:
+[14:56:35.545]   #0  changed 69 frames  proj 1D39FF2EEC0 * inverse of 1D39B5DC318  -> 16 on screen, contrast 92.6 (32), moved
+[14:56:35.545]   #1  changed 69 frames  proj 1D39FF2EEC0 * inverse of 1D39B5DC398  -> 16 on screen, contrast 92.6 (32), moved
+[14:56:35.545]   #2  changed 69 frames  proj 1D39FF2EEC0 * view 1D39B5DC358  -> 16 on screen, contrast 92.6 (32), moved
+[14:56:35.545] STATUS: Camera found (30000 candidates). Rings should sit on the balls - if not, try another candidate.
+[14:56:35.567] === Find camera finished ===
+[14:56:49.530] Profile: none of 0 equivalent camera copies sits in an object with a type pointer - the camera will need F4 next session

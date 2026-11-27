@@ -1,0 +1,2 @@
+shot,time,cue_start_x,cue_start_z,cue_end_x,cue_end_z,angle_deg,peak_speed,cue_travel,first_hit,pocketed,scratch,seconds,elevation_deg,game_speed,jumped,air_dist,max_height
+1,05:02:06,0.459,-0.576,-4.368,-8.573,70.23,26.190,23.920,1,1,0,8.45,42.84,49.778,0,0.000,0.000

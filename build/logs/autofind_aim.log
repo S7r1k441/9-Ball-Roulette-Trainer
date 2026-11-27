@@ -1,0 +1,1433 @@
+
+===== session 2026-10-20 20:16:20  pid 19592  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[20:16:20.346] === Find aim started ===
+[20:16:24.968] step 1/12 'snapshot' running
+[20:16:37.867] step 1/12 'snapshot' -> 446878720 candidates
+[20:16:41.426] step 2/12 'aim rotated' running
+[20:16:55.925] step 2/12 'aim rotated' -> 1309650 candidates
+[20:16:56.244] step 3/12 'aim held' running
+[20:16:56.393] step 3/12 'aim held' -> 150740 candidates
+[20:16:56.718] step 4/12 'aim held' running
+[20:16:56.759] step 4/12 'aim held' -> 90655 candidates
+[20:16:59.007] step 5/12 'aim rotated' running
+[20:16:59.024] step 5/12 'aim rotated' -> 24949 candidates
+[20:16:59.338] step 6/12 'aim held' running
+[20:16:59.354] step 6/12 'aim held' -> 12326 candidates
+[20:16:59.654] step 7/12 'aim held' running
+[20:16:59.671] step 7/12 'aim held' -> 8317 candidates
+[20:17:01.854] step 8/12 'start tracking' running
+[20:17:01.855] Tracking 8317 candidates every frame
+[20:17:10.221] step 9/12 'stop tracking' running
+[20:17:10.221] Tracking stopped: 5136 of 8317 candidates changed 5+ times
+[20:17:10.254] step 10/12 'aim rotated' running
+[20:17:10.270] step 10/12 'aim rotated' -> 7113 candidates
+[20:17:10.586] step 11/12 'aim held' running
+[20:17:10.603] step 11/12 'aim held' -> 5656 candidates
+[20:17:10.620] step 12/12 'analyze' running
+[20:17:10.625] Analysis: 5656 changed floats -> 1542 candidates
+[20:17:10.626]   #0  score  17  260E8DAD3A8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.626]   #1  score  17  260E8DAD8F8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.626]   #2  score  17  260E8DB3348                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.627]   #3  score  17  260E8DB3DE8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.627]   #4  score  17  260E972AB78                   vec x/z  values (-0.99002, -0.14087)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.627]   #5  score  17  260E972C248                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.627]   #6  score  17  260E972C260                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.628]   #7  score  17  260E972C278                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.628]   #8  score  17  260E972C290                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.628]   #9  score  17  260E9735D68                   vec x/z  values (-0.12555, -0.99208)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.628]   #10 score  17  260E9738B08                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.629]   #11 score  17  260E9738B20                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.629]   #12 score  17  260E9738B38                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.629]   #13 score  17  260E9738B50                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.629]   #14 score  17  260E973B8A8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.630]   #15 score  17  260E973BE38                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.630]   #16 score  17  260E97400F8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.630]   #17 score  17  260E97411A8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.630]   #18 score  17  260E9875D58                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.630]   #19 score  17  260E9876458                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.631]   #20 score  17  260E98767D8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.631]   #21 score  17  260E9876B58                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.631]   #22 score  17  260E9877258                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.631]   #23 score  17  260E98798D8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.632]   #24 score  17  260E99ACEB8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.632]   #25 score  17  260E99ACED0                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.632]   #26 score  17  260E99ACEE8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.632]   #27 score  17  260E99ACF00                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.632]   #28 score  17  260E99AD7D8                   vec x/z  values (-0.99002, -0.14087)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.633]   #29 score  17  260E99B4E78                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.633]   #30 score  17  260E99B4E90                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.633]   #31 score  17  260E99B4EA8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.633]   #32 score  17  260E99B4EC0                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.633]   #33 score  17  260E99B5798                   vec x/z  values (-0.99801, 0.063011)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.634]   #34 score  17  260E9B113F8                   vec x/z  values (-0.98662, -0.163)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.634]   #35 score  17  260E9B12F58                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.634]   #36 score  17  260E9B12F70                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.635]   #37 score  17  260E9B12F88                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.635]   #38 score  17  260E9B12FA0                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.635]   #39 score  17  260E9B153D8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.635]   #40 score  17  260E9B153F0                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.636]   #41 score  17  260E9B15408                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.636]   #42 score  17  260E9B15420                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.636]   #43 score  17  260E9B1AF18                   vec x/z  values (-0.99113, -0.1329)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.636]   #44 score  17  260E9B44CD8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.637]   #45 score  17  260E9B457F8                   vec x/z  values (0.81296, 0.58231)  unit vector in x/z, moved smoothly while tracked (15 updates), 
+[20:17:10.637]   #46 score  16  260E8DAD3C8                   vec2     values (0.81296, 0.58106)  unit 2D vector, moved smoothly while tracked (15 updates), 
+[20:17:10.637]   #47 score  16  260E973C998                   vec2     values (0.72863, 0.68491)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.637]   #48 score  16  260E973C9A4                   vec2     values (-0.68491, 0.72863)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.638]   #49 score  16  260E973D4B8                   vec2     values (0.93527, 0.35394)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.638]   #50 score  16  260E973D4C4                   vec2     values (-0.35394, 0.93527)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.638]   #51 score  16  260E9740C58                   vec2     values (0.93527, 0.35394)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.638]   #52 score  16  260E9740C64                   vec2     values (-0.35394, 0.93527)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.638]   #53 score  16  260E9B3FF38                   vec2     values (0.99952, -0.030919)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.639]   #54 score  16  260E9B3FF44                   vec2     values (0.030919, 0.99952)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.639]   #55 score  16  260E9B44788                   vec2     values (0.99952, -0.030919)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.639]   #56 score  16  260E9B44794                   vec2     values (0.030919, 0.99952)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.639]   #57 score  16  260E9B45DC8                   vec2     values (0.99952, -0.030919)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.640]   #58 score  16  260E9B45DD4                   vec2     values (0.030919, 0.99952)  unit 2D vector, moved smoothly while tracked (10 updates), 
+[20:17:10.640]   #59 score  14  260E8DAD3C0                   vec x/z  values (-0.58231, 0.81296)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (15 updates), 
+[20:17:10.640]   memory around 260E8DAD3A8 (260E8DAD3A8):
+[20:17:10.640]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[20:17:10.640]    -0050  00 00 00 00 00 00 00 00 30 D0 DA E8 60 02 00 00 |            0            0  -8.2665e+24   8.5199e-43
+[20:17:10.641]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[20:17:10.641]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.641]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.642]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.642]    +0000  56 1E 50 3F 00 00 00 00 40 12 15 3F 00 00 00 00 |      0.81296            0      0.58231            0
+[20:17:10.642]    +0010  00 00 80 3F 00 00 00 00 40 12 15 BF 00 00 00 00 |            1            0     -0.58231            0
+[20:17:10.642]    +0020  56 1E 50 3F A3 C0 14 3F F2 D2 57 41 29 6A 6D 41 |      0.81296      0.58106       13.489       14.838
+[20:17:10.642]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.643]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.643]    +0050  00 00 80 3F 35 7B 86 C0 42 60 A1 40 3F 1D DF 40 |            1      -4.2025        5.043       6.9723
+[20:17:10.643]   memory around 260E8DAD8F8 (260E8DAD8F8):
+[20:17:10.643]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[20:17:10.644]    -0050  00 00 00 00 00 00 00 00 80 D5 DA E8 60 02 00 00 |            0            0  -8.2673e+24   8.5199e-43
+[20:17:10.644]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[20:17:10.644]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.644]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.645]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.645]    +0000  56 1E 50 3F 00 00 00 00 40 12 15 3F 00 00 00 00 |      0.81296            0      0.58231            0
+[20:17:10.645]    +0010  00 00 80 3F 00 00 00 00 40 12 15 BF 00 00 00 00 |            1            0     -0.58231            0
+[20:17:10.645]    +0020  56 1E 50 3F 62 3E F1 3F 4C D4 57 41 20 E5 20 41 |      0.81296       1.8847       13.489       10.056
+[20:17:10.646]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.646]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.646]    +0050  00 00 80 3F BE 32 B7 BE F6 62 A1 40 16 FB 75 40 |            1     -0.35781       5.0433       3.8435
+[20:17:10.647]   memory around 260E8DB3348 (260E8DB3348):
+[20:17:10.647]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[20:17:10.647]    -0050  00 00 00 00 00 00 00 00 D0 2F DB E8 60 02 00 00 |            0            0  -8.2806e+24   8.5199e-43
+[20:17:10.648]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[20:17:10.648]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.648]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.649]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.649]    +0000  56 1E 50 3F 00 00 00 00 40 12 15 3F 00 00 00 00 |      0.81296            0      0.58231            0
+[20:17:10.649]    +0010  00 00 80 3F 00 00 00 00 40 12 15 BF 00 00 00 00 |            1            0     -0.58231            0
+[20:17:10.649]    +0020  56 1E 50 3F B1 A1 97 40 4C D4 57 41 C4 51 68 41 |      0.81296       4.7385       13.489        14.52
+[20:17:10.650]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.650]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:17:10.650]    +0050  00 00 80 3F 7D 22 23 BF F6 62 A1 40 4C 26 12 41 |            1     -0.63724       5.0433       9.1343
+[20:17:10.650] Using aim 260E8DAD3A8 (vec x/z)
+[20:17:10.651] STATUS: Aim: picked 260E8DAD3A8 (vec x/z) out of 1542 candidates. Rotate the aim and check it follows.
+[20:17:10.670] === Find aim finished ===
+
+===== session 2026-10-20 20:49:01  pid 15200  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[20:49:01.450] === Find aim started ===
+[20:49:05.796] step 1/12 'snapshot' running
+[20:49:18.496] step 1/12 'snapshot' -> 438585344 candidates
+[20:49:22.049] step 2/12 'aim rotated' running
+[20:49:36.350] step 2/12 'aim rotated' -> 1394391 candidates
+[20:49:36.654] step 3/12 'aim held' running
+[20:49:36.805] step 3/12 'aim held' -> 197594 candidates
+[20:49:37.109] step 4/12 'aim held' running
+[20:49:37.144] step 4/12 'aim held' -> 144247 candidates
+[20:49:39.092] step 5/12 'aim rotated' running
+[20:49:39.126] step 5/12 'aim rotated' -> 90743 candidates
+[20:49:39.442] step 6/12 'aim held' running
+[20:49:39.460] step 6/12 'aim held' -> 24807 candidates
+[20:49:39.775] step 7/12 'aim held' running
+[20:49:39.792] step 7/12 'aim held' -> 16538 candidates
+[20:49:41.492] step 8/12 'start tracking' running
+[20:49:41.494] Tracking 16538 candidates every frame
+[20:49:43.693] step 9/12 'stop tracking' running
+[20:49:43.693] Tracking stopped: 4179 of 16538 candidates changed 5+ times
+[20:49:43.729] step 10/12 'aim rotated' running
+[20:49:43.745] step 10/12 'aim rotated' -> 7436 candidates
+[20:49:44.050] step 11/12 'aim held' running
+[20:49:44.067] step 11/12 'aim held' -> 6569 candidates
+[20:49:44.083] step 12/12 'analyze' running
+[20:49:44.088] Analysis: 6569 changed floats -> 886 candidates
+[20:49:44.089]   #0  score  17  29E8AFDE188                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.089]   #1  score  17  29E8AFDE1A0                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.089]   #2  score  17  29E8AFDE1B8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.089]   #3  score  17  29E8AFDE1D0                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.090]   #4  score  17  29E8AFDE618                   vec x/z  values (-0.83248, -0.55404)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.090]   #5  score  17  29E8B0D93D8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.090]   #6  score  17  29E8B0D93F0                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.090]   #7  score  17  29E8B0D9408                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.091]   #8  score  17  29E8B0D9420                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.091]   #9  score  17  29E8B0DAAA8                   vec x/z  values (-0.83248, -0.55404)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.091]   #10 score  17  29E8B0E3818                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.091]   #11 score  17  29E8B0E3830                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.091]   #12 score  17  29E8B0E3848                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.092]   #13 score  17  29E8B0E3860                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.092]   #14 score  17  29E8B0E3CA8                   vec x/z  values (0.31455, -0.94924)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.092]   #15 score  17  29E8B12F0A8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.092]   #16 score  17  29E8B130928                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.093]   #17 score  17  29E8B130CA8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.093]   #18 score  17  29E8B1313A8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.093]   #19 score  17  29E8B131AA8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.093]   #20 score  17  29E8B1328A8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.094]   #21 score  17  29E8B1D5588                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.094]   #22 score  17  29E8B1D5B18                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.094]   #23 score  17  29E8B1D6BC8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.094]   #24 score  17  29E8B1D7158                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.094]   #25 score  17  29E8B1DA368                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.095]   #26 score  17  29E8B34A508                   vec x/z  values (-0.92761, -0.37354)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.095]   #27 score  17  29E8B34F298                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.095]   #28 score  17  29E8B34F2B0                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.096]   #29 score  17  29E8B34F2C8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.096]   #30 score  17  29E8B34F2E0                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.096]   #31 score  17  29E8B3524C8                   vec x/z  values (-0.81987, -0.57254)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.096]   #32 score  17  29E8B356DC8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.096]   #33 score  17  29E8B356DE0                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.097]   #34 score  17  29E8B356DF8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.097]   #35 score  17  29E8B356E10                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.097]   #36 score  17  29E8B5417E8                   vec x/z  values (-0.83692, -0.54733)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.097]   #37 score  17  29E8B549318                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.097]   #38 score  17  29E8B549330                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.098]   #39 score  17  29E8B549348                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.098]   #40 score  17  29E8B549360                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.098]   #41 score  17  29E8B5568B8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.098]   #42 score  17  29E8B64A3C8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.099]   #43 score  17  29E8B64BE58                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.099]   #44 score  17  29EFF61F7A8                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.099]   #45 score  17  29EFF620798                   vec x/z  values (0.48237, 0.87597)  unit vector in x/z, moved smoothly while tracked (20 updates), 
+[20:49:44.099]   #46 score  16  29E8B1D3468                   vec2     values (0.65797, 0.75305)  unit 2D vector, moved smoothly while tracked (12 updates), 
+[20:49:44.099]   #47 score  16  29E8B1D3474                   vec2     values (-0.75305, 0.65797)  unit 2D vector, moved smoothly while tracked (12 updates), 
+[20:49:44.100]   #48 score  16  29E8B1D4AA8                   vec2     values (0.89606, 0.44393)  unit 2D vector, moved smoothly while tracked (12 updates), 
+[20:49:44.100]   #49 score  16  29E8B1D4AB4                   vec2     values (-0.44393, 0.89606)  unit 2D vector, moved smoothly while tracked (12 updates), 
+[20:49:44.100]   #50 score  16  29E8B1D92F8                   vec2     values (0.89606, 0.44393)  unit 2D vector, moved smoothly while tracked (12 updates), 
+[20:49:44.100]   #51 score  16  29E8B1D9304                   vec2     values (-0.44393, 0.89606)  unit 2D vector, moved smoothly while tracked (12 updates), 
+[20:49:44.100]   #52 score  14  29E8AFDE630                   vec x/z  values (0.55404, -0.83248)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (20 updates), 
+[20:49:44.101]   #53 score  14  29E8B0DAAC0                   vec x/z  values (0.55404, -0.83248)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (20 updates), 
+[20:49:44.101]   #54 score  14  29E8B0E3CC0                   vec x/z  values (0.94924, 0.31455)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (20 updates), 
+[20:49:44.101]   #55 score  14  29E8B12F0C0                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (20 updates), 
+[20:49:44.101]   #56 score  14  29E8B12F0D8                   vec x/z  values (0.48237, -0.87597)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (20 updates), 
+[20:49:44.102]   #57 score  14  29E8B12F0F0                   vec x/z  values (0.87597, 0.48237)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (20 updates), 
+[20:49:44.102]   #58 score  14  29E8B130940                   vec x/z  values (-0.87597, 0.48237)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (20 updates), 
+[20:49:44.102]   #59 score  14  29E8B130958                   vec x/z  values (0.48237, -0.87597)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (20 updates), 
+[20:49:44.102]   memory around 29E8AFDE188 (29E8AFDE188):
+[20:49:44.103]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[20:49:44.103]    -0050  00 00 00 00 00 00 00 00 10 DE FD 8A 9E 02 00 00 |            0            0  -2.4447e-32   9.3887e-43
+[20:49:44.103]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[20:49:44.103]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.103]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.104]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.104]    +0000  9F F8 F6 3E 00 00 00 00 4E 3F 60 3F 00 00 00 00 |      0.48237            0      0.87597            0
+[20:49:44.104]    +0010  00 00 80 3F 00 00 00 00 4E 3F 60 BF 00 00 00 00 |            1            0     -0.87597            0
+[20:49:44.104]    +0020  9F F8 F6 3E 02 94 BC BE D1 22 07 41 B8 0E B3 40 |      0.48237     -0.36832        8.446       5.5955
+[20:49:44.104]    +0030  9F F8 F6 3E 00 00 00 00 4E 3F 60 3F 00 00 00 00 |      0.48237            0      0.87597            0
+[20:49:44.105]    +0040  00 00 80 3F 00 00 00 00 4E 3F 60 BF 00 00 00 00 |            1            0     -0.87597            0
+[20:49:44.105]    +0050  9F F8 F6 3E 02 94 BC BE D1 22 07 41 B8 0E B3 40 |      0.48237     -0.36832        8.446       5.5955
+[20:49:44.105]   memory around 29E8AFDE1A0 (29E8AFDE1A0):
+[20:49:44.105]    -0060  10 DE FD 8A 9E 02 00 00 00 00 00 00 00 00 00 00 |  -2.4447e-32   9.3887e-43            0            0
+[20:49:44.106]    -0050  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[20:49:44.106]    -0040  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[20:49:44.106]    -0030  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[20:49:44.106]    -0020  00 00 00 00 00 00 00 00 9F F8 F6 3E 00 00 00 00 |            0            0      0.48237            0
+[20:49:44.106]    -0010  4E 3F 60 3F 00 00 00 00 00 00 80 3F 00 00 00 00 |      0.87597            0            1            0
+[20:49:44.107]    +0000  4E 3F 60 BF 00 00 00 00 9F F8 F6 3E 02 94 BC BE |     -0.87597            0      0.48237     -0.36832
+[20:49:44.107]    +0010  D1 22 07 41 B8 0E B3 40 9F F8 F6 3E 00 00 00 00 |        8.446       5.5955      0.48237            0
+[20:49:44.107]    +0020  4E 3F 60 3F 00 00 00 00 00 00 80 3F 00 00 00 00 |      0.87597            0            1            0
+[20:49:44.107]    +0030  4E 3F 60 BF 00 00 00 00 9F F8 F6 3E 02 94 BC BE |     -0.87597            0      0.48237     -0.36832
+[20:49:44.108]    +0040  D1 22 07 41 B8 0E B3 40 00 00 80 3F 00 00 00 00 |        8.446       5.5955            1            0
+[20:49:44.108]    +0050  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[20:49:44.108]   memory around 29E8AFDE1B8 (29E8AFDE1B8):
+[20:49:44.108]    -0060  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.108]    -0050  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.109]    -0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.109]    -0030  9F F8 F6 3E 00 00 00 00 4E 3F 60 3F 00 00 00 00 |      0.48237            0      0.87597            0
+[20:49:44.109]    -0020  00 00 80 3F 00 00 00 00 4E 3F 60 BF 00 00 00 00 |            1            0     -0.87597            0
+[20:49:44.109]    -0010  9F F8 F6 3E 02 94 BC BE D1 22 07 41 B8 0E B3 40 |      0.48237     -0.36832        8.446       5.5955
+[20:49:44.109]    +0000  9F F8 F6 3E 00 00 00 00 4E 3F 60 3F 00 00 00 00 |      0.48237            0      0.87597            0
+[20:49:44.110]    +0010  00 00 80 3F 00 00 00 00 4E 3F 60 BF 00 00 00 00 |            1            0     -0.87597            0
+[20:49:44.110]    +0020  9F F8 F6 3E 02 94 BC BE D1 22 07 41 B8 0E B3 40 |      0.48237     -0.36832        8.446       5.5955
+[20:49:44.110]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.110]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.111]    +0050  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[20:49:44.111] Using aim 29E8AFDE188 (vec x/z)
+[20:49:44.111] STATUS: Aim: picked 29E8AFDE188 (vec x/z) out of 886 candidates. Rotate the aim and check it follows.
+[20:49:44.128] === Find aim finished ===
+
+===== session 2026-10-20 21:51:49  pid 12736  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[21:51:49.370] === Find aim started ===
+[21:51:54.158] step 1/12 'snapshot' running
+[21:52:06.877] step 1/12 'snapshot' -> 437696512 candidates
+[21:52:08.859] step 2/12 'aim rotated' running
+[21:52:23.146] step 2/12 'aim rotated' -> 2806140 candidates
+[21:52:23.467] step 3/12 'aim held' running
+[21:52:23.836] step 3/12 'aim held' -> 220546 candidates
+[21:52:24.151] step 4/12 'aim held' running
+[21:52:24.184] step 4/12 'aim held' -> 155824 candidates
+[21:52:26.478] step 5/12 'aim rotated' running
+[21:52:26.511] step 5/12 'aim rotated' -> 80186 candidates
+[21:52:26.830] step 6/12 'aim held' running
+[21:52:26.848] step 6/12 'aim held' -> 56661 candidates
+[21:52:27.161] step 7/12 'aim held' running
+[21:52:27.178] step 7/12 'aim held' -> 48989 candidates
+[21:52:29.595] step 8/12 'start tracking' running
+[21:52:29.600] Tracking 48989 candidates every frame
+[21:52:35.426] STATUS: Cancelled at step 9/12
+[21:52:38.983] === Find aim started ===
+[21:52:42.812] step 1/12 'snapshot' running
+[21:52:55.467] step 1/12 'snapshot' -> 437693440 candidates
+[21:52:57.682] step 2/12 'aim rotated' running
+[21:53:11.931] step 2/12 'aim rotated' -> 2679155 candidates
+[21:53:12.240] step 3/12 'aim held' running
+[21:53:12.570] step 3/12 'aim held' -> 283243 candidates
+[21:53:12.885] step 4/12 'aim held' running
+[21:53:12.935] step 4/12 'aim held' -> 171358 candidates
+[21:53:15.319] step 5/12 'aim rotated' running
+[21:53:15.352] step 5/12 'aim rotated' -> 48070 candidates
+[21:53:15.668] step 6/12 'aim held' running
+[21:53:15.685] step 6/12 'aim held' -> 30507 candidates
+[21:53:16.001] step 7/12 'aim held' running
+[21:53:16.018] step 7/12 'aim held' -> 29274 candidates
+[21:53:19.401] step 8/12 'start tracking' running
+[21:53:19.404] Tracking 29274 candidates every frame
+[21:53:25.101] step 9/12 'stop tracking' running
+[21:53:25.101] Tracking stopped: 11799 of 29274 candidates changed 5+ times
+[21:53:25.131] step 10/12 'aim rotated' running
+[21:53:25.147] step 10/12 'aim rotated' -> 24756 candidates
+[21:53:25.450] step 11/12 'aim held' running
+[21:53:25.466] step 11/12 'aim held' -> 18339 candidates
+[21:53:25.482] step 12/12 'analyze' running
+[21:53:25.489] Analysis: 18339 changed floats -> 655 candidates
+[21:53:25.489]   #0  score  16  22A3718ACC8                   vec2     values (0.96765, 0.25229)  unit 2D vector, moved smoothly while tracked (192 updates), 
+[21:53:25.489]   #1  score  16  22A37190718                   vec2     values (0.96765, 0.25229)  unit 2D vector, moved smoothly while tracked (192 updates), 
+[21:53:25.490]   #2  score  16  22A37C09088                   vec2     values (0.96765, 0.25229)  unit 2D vector, moved smoothly while tracked (192 updates), 
+[21:53:25.490]   #3  score  16  22A37C090B8                   vec2     values (0.96765, 0.25229)  unit 2D vector, moved smoothly while tracked (191 updates), 
+[21:53:25.490]   #4  score  16  22A37E43460                   vec2     values (0.96765, 0.25229)  unit 2D vector, moved smoothly while tracked (192 updates), 
+[21:53:25.491]   #5  score  16  22A37E43AF0                   vec2     values (0.96576, 0.25943)  unit 2D vector, moved smoothly while tracked (76 updates), 
+[21:53:25.491]   #6  score  16  22A37E43BE0                   vec2     values (0.9647, 0.26335)  unit 2D vector, moved smoothly while tracked (84 updates), 
+[21:53:25.491]   #7  score  16  22A41786B08                   vec2     values (0.25198, -0.96773)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.491]   #8  score  16  22A41809228                   vec2     values (0.60311, -0.79764)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.492]   #9  score  16  22A41813AB8                   vec2     values (0.60311, -0.79764)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.492]   #10 score  16  22A4193A278                   vec2     values (0.86244, -0.50611)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.492]   #11 score  16  22A4197C498                   vec2     values (0.79297, 0.60926)  unit 2D vector, moved smoothly while tracked (82 updates), 
+[21:53:25.492]   #12 score  16  22A4197C4C8                   vec2     values (0.86247, 0.50611)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.493]   #13 score  16  22A4197C4D4                   vec2     values (-0.50611, 0.86247)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.493]   #14 score  16  22A41AACF98                   vec2     values (0.86245, -0.50611)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.493]   #15 score  16  22A41ABF808                   vec2     values (0.86244, -0.50611)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.493]   #16 score  16  22A41DC7680                   vec2     values (0.25198, -0.96773)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.493]   #17 score  16  22A41DC8780                   vec2     values (0.60311, -0.79764)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.494]   #18 score  16  22A41DC9180                   vec2     values (0.86244, -0.50611)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.494]   #19 score  16  22A41DC9780                   vec2     values (0.60311, -0.79764)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.494]   #20 score  16  22A41DCA080                   vec2     values (0.86245, -0.50611)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.494]   #21 score  16  22A4D084130                   vec2     values (0.86244, -0.50611)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.495]   #22 score  16  22A79E5EEA0                   vec2     values (0.96765, 0.25229)  unit 2D vector, moved smoothly while tracked (192 updates), 
+[21:53:25.495]   #23 score  16  22A7B1733F8                   vec2     values (0.79297, 0.60926)  unit 2D vector, moved smoothly while tracked (82 updates), 
+[21:53:25.495]   #24 score  16  22A7B173428                   vec2     values (0.86247, 0.50611)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.495]   #25 score  16  22A7B173434                   vec2     values (-0.50611, 0.86247)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.496]   #26 score  16  22A7B176638                   vec2     values (0.60314, 0.79764)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.496]   #27 score  16  22A7B176644                   vec2     values (-0.79764, 0.60314)  unit 2D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.496]   #28 score  13  22A41786B04                   vec3     values (-0.0022373, -0.96773)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.496]   #29 score  13  22A41786B44                   vec2     values (-0.96769, -0.25198)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.497]   #30 score  13  22A41809224                   vec3     values (-0.0053551, -0.79764)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.497]   #31 score  13  22A41809264                   vec2     values (-0.79761, -0.60314)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.497]   #32 score  13  22A41813AB4                   vec3     values (-0.0053551, -0.79764)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.497]   #33 score  13  22A41813AF4                   vec2     values (-0.79761, -0.60314)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.498]   #34 score  13  22A4193A274                   vec3     values (-0.0076576, -0.50611)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.498]   #35 score  13  22A4193A2B4                   vec2     values (-0.50609, -0.86247)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.498]   #36 score  13  22A41977C78                   vec2     values (0.9905, 0.13753)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.499]   #37 score  13  22A41977C84                   vec2     values (-0.13753, 0.9905)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.499]   #38 score  13  22A41979DD8                   vec2     values (0.9905, 0.13753)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.499]   #39 score  13  22A41979DE4                   vec2     values (-0.13753, 0.9905)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.499]   #40 score  13  22A4197AE88                   vec2     values (0.9905, 0.13753)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.500]   #41 score  13  22A4197AE94                   vec2     values (-0.13753, 0.9905)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.500]   #42 score  13  22A419D0ED8                   vec3     values (0.45151, -0.11076)  unit 3D vector, moved smoothly while tracked (30 updates), 
+[21:53:25.500]   #43 score  13  22A41AACF94                   vec3     values (-0.0051051, -0.50611)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.500]   #44 score  13  22A41AACFD4                   vec2     values (-0.5061, -0.86247)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.500]   #45 score  13  22A41ABF804                   vec3     values (-0.0076576, -0.50611)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.501]   #46 score  13  22A41ABF844                   vec2     values (-0.50609, -0.86247)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (72 updates), 
+[21:53:25.501]   #47 score  13  22A41DC767C                   vec3     values (-0.0022373, -0.96773)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.501]   #48 score  13  22A41DC877C                   vec3     values (-0.0053551, -0.79764)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.501]   #49 score  13  22A41DC917C                   vec3     values (-0.0076576, -0.50611)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.502]   #50 score  13  22A41DC977C                   vec3     values (-0.0053551, -0.79764)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.502]   #51 score  13  22A41DCA07C                   vec3     values (-0.0051051, -0.50611)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.502]   #52 score  13  22A4D08412C                   vec3     values (-0.0076576, -0.50611)  unit 3D vector, moved smoothly while tracked (72 updates), 
+[21:53:25.502]   #53 score  11  22A10556814                   radians  values (0)  lone float in radian range, moved smoothly while tracked (24 updates), 
+[21:53:25.503]   #54 score  11  22A10558E78                   radians  values (0)  lone float in radian range, moved smoothly while tracked (15 updates), 
+[21:53:25.503]   #55 score  11  22A10558EA8                   radians  values (0)  lone float in radian range, moved smoothly while tracked (15 updates), 
+[21:53:25.503]   #56 score  11  22A118AF750                   radians  values (0)  lone float in radian range, moved smoothly while tracked (8 updates), 
+[21:53:25.503]   #57 score  11  22A118B8AFC                   radians  values (0)  lone float in radian range, moved smoothly while tracked (12 updates), 
+[21:53:25.504]   #58 score  11  22A24AFADF8                   radians  values (1.4854)  lone float in radian range, moved smoothly while tracked (30 updates), 
+[21:53:25.504]   #59 score  11  22A24AFAE50                   radians  values (6.7696)  lone float in radian range, moved smoothly while tracked (30 updates), 
+[21:53:25.504]   memory around 22A3718ACC8 (22A3718ACC8):
+[21:53:25.504]    -0060  00 00 00 00 00 00 00 00 40 A9 18 37 2A 02 00 00 |            0            0   9.0993e-06   7.7632e-43
+[21:53:25.505]    -0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[21:53:25.505]    -0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.505]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.505]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.506]    -0010  8E 0C 2C 3E DC AB 7E BE 87 32 74 3F 00 00 00 00 |      0.16802      -0.2487       0.9539            0
+[21:53:25.506]    +0000  0A B8 77 3F 05 2C 81 3E 5A 5C 7C BF D2 9F 2D BD |      0.96765      0.25229     -0.98578    -0.042389
+[21:53:25.506]    +0010  CD 7B 26 3E BB 2F B5 40 16 EE 2C 41 32 41 0C 41 |      0.16258       5.6621       10.808       8.7659
+[21:53:25.506]    +0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.507]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.507]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.507]    +0050  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.508]   memory around 22A37190718 (22A37190718):
+[21:53:25.508]    -0060  00 00 00 00 00 00 00 00 90 03 19 37 2A 02 00 00 |            0            0   9.1203e-06   7.7632e-43
+[21:53:25.508]    -0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[21:53:25.508]    -0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.509]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.509]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.509]    -0010  8E 0C 2C 3E DC AB 7E BE 87 32 74 3F 00 00 00 00 |      0.16802      -0.2487       0.9539            0
+[21:53:25.509]    +0000  0A B8 77 3F 05 2C 81 3E 5A 5C 7C BF D2 9F 2D BD |      0.96765      0.25229     -0.98578    -0.042389
+[21:53:25.510]    +0010  CD 7B 26 3E BB 2F B5 40 16 EE 2C 41 32 41 0C 41 |      0.16258       5.6621       10.808       8.7659
+[21:53:25.510]    +0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.510]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.510]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.511]    +0050  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.511]   memory around 22A37C09088 (22A37C09088):
+[21:53:25.511]    -0060  00 00 00 00 00 00 00 00 00 8D C0 37 2A 02 00 00 |            0            0   2.2954e-05   7.7632e-43
+[21:53:25.511]    -0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[21:53:25.512]    -0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.512]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.512]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.513]    -0010  EC 0C 2C 3E D8 AB 7E BE 83 32 74 3F 00 00 00 00 |      0.16802      -0.2487       0.9539            0
+[21:53:25.513]    +0000  0A B8 77 3F 05 2C 81 3E 56 5C 7C BF 31 A0 2D BD |      0.96765      0.25229     -0.98578    -0.042389
+[21:53:25.513]    +0010  28 7C 26 3E B7 2F B5 40 16 EE 2C 41 3D 41 0C 41 |      0.16258       5.6621       10.808       8.7659
+[21:53:25.513]    +0020  EC 0C 2C 3E D8 AB 7E BE 83 32 74 3F 00 00 00 00 |      0.16802      -0.2487       0.9539            0
+[21:53:25.513]    +0030  0A B8 77 3F 05 2C 81 3E 56 5C 7C BF 31 A0 2D BD |      0.96765      0.25229     -0.98578    -0.042389
+[21:53:25.514]    +0040  28 7C 26 3E B7 2F B5 40 16 EE 2C 41 3D 41 0C 41 |      0.16258       5.6621       10.808       8.7659
+[21:53:25.514]    +0050  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[21:53:25.514] Using aim 22A3718ACC8 (vec2)
+[21:53:25.514] STATUS: Aim: picked 22A3718ACC8 (vec2) out of 655 candidates. Rotate the aim and check it follows.
+[21:53:25.533] === Find aim finished ===
+
+===== session 2026-10-20 22:10:00  pid 12724  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[22:10:00.774] === Find aim started ===
+[22:10:04.925] step 1/12 'snapshot' running
+[22:10:17.625] step 1/12 'snapshot' -> 444862464 candidates
+[22:10:19.241] step 2/12 'aim rotated' running
+[22:10:33.679] step 2/12 'aim rotated' -> 2689844 candidates
+[22:10:33.985] step 3/12 'aim held' running
+[22:10:34.290] step 3/12 'aim held' -> 191463 candidates
+[22:10:34.596] step 4/12 'aim held' running
+[22:10:34.640] step 4/12 'aim held' -> 139876 candidates
+[22:10:36.097] step 5/12 'aim rotated' running
+[22:10:36.118] step 5/12 'aim rotated' -> 71528 candidates
+[22:10:36.423] step 6/12 'aim held' running
+[22:10:36.440] step 6/12 'aim held' -> 59640 candidates
+[22:10:36.749] step 7/12 'aim held' running
+[22:10:36.767] step 7/12 'aim held' -> 55585 candidates
+[22:10:40.152] step 8/12 'start tracking' running
+[22:10:40.158] Tracking 55585 candidates every frame
+[22:10:43.572] step 9/12 'stop tracking' running
+[22:10:43.572] Tracking stopped: 6138 of 55585 candidates changed 5+ times
+[22:10:43.605] step 10/12 'aim rotated' running
+[22:10:43.620] step 10/12 'aim rotated' -> 52689 candidates
+[22:10:43.921] step 11/12 'aim held' running
+[22:10:43.939] step 11/12 'aim held' -> 36527 candidates
+[22:10:43.956] step 12/12 'analyze' running
+[22:10:43.986] Analysis: 36527 changed floats -> 2694 candidates
+[22:10:43.987]   #0  score  17  1A6DF8E19A8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.987]   #1  score  17  1A6DF8E2448                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.987]   #2  score  17  1A6DFC83698                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.987]   #3  score  17  1A6DFC857F8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.988]   #4  score  17  1A6DFD9E9C8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.988]   #5  score  17  1A6DFD9E9E0                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.988]   #6  score  17  1A6DFD9E9F8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.988]   #7  score  17  1A6DFD9EA10                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.989]   #8  score  17  1A6DFDA0528                   vec x/z  values (-0.83723, -0.54685)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.989]   #9  score  17  1A6DFDA52B8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.989]   #10 score  17  1A6DFDA52D0                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.989]   #11 score  17  1A6DFDA52E8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.990]   #12 score  17  1A6DFDA5300                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.990]   #13 score  17  1A6DFDA5BD8                   vec x/z  values (0.30636, -0.95191)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.990]   #14 score  17  1A6DFE31428                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.990]   #15 score  17  1A6DFE31EA8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.991]   #16 score  17  1A6DFE333A8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.991]   #17 score  17  1A6DFE33728                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.991]   #18 score  17  1A6DFE348A8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.991]   #19 score  17  1A6DFE34C28                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.991]   #20 score  17  1A6DFFD1A28                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.992]   #21 score  17  1A6DFFD3B88                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.992]   #22 score  17  1A6DFFD5758                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.992]   #23 score  17  1A6DFFD6278                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.992]   #24 score  17  1A6DFFD83F8                   vec x/z  values (-0.83723, -0.54685)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.993]   #25 score  17  1A6DFFD91A8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.993]   #26 score  17  1A6DFFD91C0                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.993]   #27 score  17  1A6DFFD91D8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.993]   #28 score  17  1A6DFFD91F0                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.994]   #29 score  17  1A6DFFE1F18                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.994]   #30 score  17  1A6DFFE1F30                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.994]   #31 score  17  1A6DFFE1F48                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.994]   #32 score  17  1A6DFFE1F60                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.995]   #33 score  17  1A6DFFE23A8                   vec x/z  values (-0.9308, -0.36553)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.995]   #34 score  17  1A6E017A778                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.995]   #35 score  17  1A6E017A790                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.995]   #36 score  17  1A6E017A7A8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.995]   #37 score  17  1A6E017A7C0                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.996]   #38 score  17  1A6E017E2C8                   vec x/z  values (-0.82477, -0.56546)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.996]   #39 score  17  1A6E01834E8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.996]   #40 score  17  1A6E0183500                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.996]   #41 score  17  1A6E0183518                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.997]   #42 score  17  1A6E0183530                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.997]   #43 score  17  1A6E0186718                   vec x/z  values (-0.8416, -0.5401)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.997]   #44 score  17  1A6E01C5068                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.997]   #45 score  17  1A6E01C6AF8                   vec x/z  values (0.48989, 0.87178)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[22:10:43.997]   #46 score  16  1A6DFC82628                   vec2     values (0.66383, 0.74788)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[22:10:43.998]   #47 score  16  1A6DFC82634                   vec2     values (-0.74788, 0.66383)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[22:10:43.998]   #48 score  16  1A6DFFD1FF8                   vec2     values (0.8995, 0.43692)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[22:10:43.998]   #49 score  16  1A6DFFD2004                   vec2     values (-0.43692, 0.8995)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[22:10:43.998]   #50 score  16  1A6DFFD2B18                   vec2     values (0.8995, 0.43692)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[22:10:43.999]   #51 score  16  1A6DFFD2B24                   vec2     values (-0.43692, 0.8995)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[22:10:43.999]   #52 score  14  1A6DF8E19C0                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[22:10:43.999]   #53 score  14  1A6DF8E2460                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[22:10:43.999]   #54 score  14  1A6DFC836B0                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[22:10:43.999]   #55 score  14  1A6DFC85810                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[22:10:44.000]   #56 score  14  1A6DFDA0540                   vec x/z  values (0.54685, -0.83723)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[22:10:44.000]   #57 score  14  1A6DFDA5BF0                   vec x/z  values (0.95191, 0.30636)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[22:10:44.000]   #58 score  14  1A6DFE31440                   vec x/z  values (-0.87178, 0.48989)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[22:10:44.000]   #59 score  14  1A6DFE31458                   vec x/z  values (0.4899, -0.87178)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[22:10:44.001]   memory around 1A6DF8E19A8 (1A6DF8E19A8):
+[22:10:44.001]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[22:10:44.001]    -0050  00 00 00 00 00 00 00 00 30 16 8E DF A6 01 00 00 |            0            0  -2.0477e+19   5.9135e-43
+[22:10:44.001]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[22:10:44.002]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.002]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.002]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.002]    +0000  52 D3 FA 3E 00 00 00 00 E7 2C 5F 3F 00 00 00 00 |      0.48989            0      0.87178            0
+[22:10:44.003]    +0010  00 00 80 3F 00 00 00 00 E7 2C 5F BF 00 00 00 00 |            1            0     -0.87178            0
+[22:10:44.003]    +0020  52 D3 FA 3E E4 75 80 40 F2 D2 57 41 5C C1 5D 41 |      0.48989       4.0144       13.489        13.86
+[22:10:44.003]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.003]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.004]    +0050  00 00 80 3F 35 7B 86 C0 42 60 A1 40 3F 1D DF 40 |            1      -4.2025        5.043       6.9723
+[22:10:44.004]   memory around 1A6DF8E2448 (1A6DF8E2448):
+[22:10:44.004]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[22:10:44.004]    -0050  00 00 00 00 00 00 00 00 D0 20 8E DF A6 01 00 00 |            0            0  -2.0483e+19   5.9135e-43
+[22:10:44.005]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[22:10:44.005]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.005]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.005]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.006]    +0000  52 D3 FA 3E 00 00 00 00 E7 2C 5F 3F 00 00 00 00 |      0.48989            0      0.87178            0
+[22:10:44.006]    +0010  00 00 80 3F 00 00 00 00 E7 2C 5F BF 00 00 00 00 |            1            0     -0.87178            0
+[22:10:44.006]    +0020  52 D3 FA 3E D1 E4 8A 40 F2 D2 57 41 8E 8E 13 41 |      0.48989       4.3404       13.489       9.2223
+[22:10:44.007]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.007]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.007]    +0050  00 00 80 3F 00 00 00 00 42 60 A1 40 BF 82 9F 40 |            1            0        5.043       4.9847
+[22:10:44.007]   memory around 1A6DFC83698 (1A6DFC83698):
+[22:10:44.007]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[22:10:44.008]    -0050  00 00 00 00 00 00 00 00 20 33 C8 DF A6 01 00 00 |            0            0  -2.8852e+19   5.9135e-43
+[22:10:44.008]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[22:10:44.008]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.009]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.009]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.009]    +0000  52 D3 FA 3E 00 00 00 00 E7 2C 5F 3F 00 00 00 00 |      0.48989            0      0.87178            0
+[22:10:44.009]    +0010  00 00 80 3F 00 00 00 00 E7 2C 5F BF 00 00 00 00 |            1            0     -0.87178            0
+[22:10:44.010]    +0020  52 D3 FA 3E E9 94 04 41 B4 C8 69 42 07 09 37 41 |      0.48989       8.2864       58.446        11.44
+[22:10:44.010]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.010]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[22:10:44.010]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[22:10:44.011] Using aim 1A6DF8E19A8 (vec x/z)
+[22:10:44.011] STATUS: Aim: picked 1A6DF8E19A8 (vec x/z) out of 2694 candidates. Rotate the aim and check it follows.
+[22:10:44.036] === Find aim finished ===
+
+===== session 2026-10-20 22:59:15  pid 23656  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[22:59:15.917] === Find aim started ===
+[22:59:19.656] step 1/12 'snapshot' running
+[22:59:32.417] step 1/12 'snapshot' -> 448316416 candidates
+[22:59:46.326] step 2/12 'aim rotated' running
+[23:00:00.903] step 2/12 'aim rotated' -> 2593473 candidates
+[23:00:01.216] step 3/12 'aim held' running
+[23:00:01.525] step 3/12 'aim held' -> 348937 candidates
+[23:00:01.832] step 4/12 'aim held' running
+[23:00:01.894] step 4/12 'aim held' -> 311856 candidates
+[23:00:04.311] step 5/12 'aim rotated' running
+[23:00:04.360] step 5/12 'aim rotated' -> 201233 candidates
+[23:00:04.678] step 6/12 'aim held' running
+[23:00:04.711] step 6/12 'aim held' -> 62359 candidates
+[23:00:05.028] step 7/12 'aim held' running
+[23:00:05.045] step 7/12 'aim held' -> 52105 candidates
+[23:00:17.038] step 8/12 'start tracking' running
+[23:00:17.045] Tracking 52105 candidates (52105 per frame)
+[23:00:20.799] step 9/12 'stop tracking' running
+[23:00:20.799] Tracking stopped: 11793 of 52105 candidates changed 5+ times
+[23:00:20.842] step 10/12 'aim rotated' running
+[23:00:20.858] step 10/12 'aim rotated' -> 25260 candidates
+[23:00:21.174] step 11/12 'aim held' running
+[23:00:21.189] step 11/12 'aim held' -> 20717 candidates
+[23:00:21.207] step 12/12 'analyze' running
+[23:00:21.222] Analysis: 20717 changed floats -> 2209 candidates
+[23:00:21.222]   #0  score  17  2138D9ECD48                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[23:00:21.222]   #1  score  17  2138D9EE7D8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[23:00:21.223]   #2  score  17  21398A046A8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.223]   #3  score  17  21398A046C0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.223]   #4  score  17  21398A046D8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.223]   #5  score  17  21398A046F0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.224]   #6  score  17  21398B17E08                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.224]   #7  score  17  21398B1A4F8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.224]   #8  score  17  21398B1BB38                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.224]   #9  score  17  21398B1C0C8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.225]   #10 score  17  21398C34508                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.225]   #11 score  17  21398C35308                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.225]   #12 score  17  21398C35D88                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.225]   #13 score  17  21398C36108                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.225]   #14 score  17  21398C37288                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.226]   #15 score  17  21398C37988                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.226]   #16 score  17  21398C3D278                   vec x/z  values (-0.1311, -0.99137)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.226]   #17 score  17  21398C404A8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.227]   #18 score  17  21398C404C0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.227]   #19 score  17  21398C404D8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.227]   #20 score  17  21398C404F0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.227]   #21 score  17  21398C416E8                   vec x/z  values (0.92156, -0.38822)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.227]   #22 score  17  21398C48D88                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.228]   #23 score  17  21398C48DA0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.228]   #24 score  17  21398C48DB8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.228]   #25 score  17  21398C48DD0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.228]   #26 score  17  21398C496A8                   vec x/z  values (-0.1311, -0.99137)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.229]   #27 score  17  21398DE28A8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.229]   #28 score  17  21398DE28C0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.229]   #29 score  17  21398DE28D8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.229]   #30 score  17  21398DE28F0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.229]   #31 score  17  21398DE63F8                   vec x/z  values (-0.32959, -0.94412)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.230]   #32 score  17  21398DE7AC8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.230]   #33 score  17  21398DE7AE0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.230]   #34 score  17  21398DE7AF8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.230]   #35 score  17  21398DE7B10                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.230]   #36 score  17  21398DEBAA8                   vec x/z  values (-0.10887, -0.99405)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.231]   #37 score  17  21398ECCE58                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.231]   #38 score  17  21398ECDF08                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.231]   #39 score  17  21398F85728                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.231]   #40 score  17  21398F85740                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.232]   #41 score  17  21398F85758                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.232]   #42 score  17  21398F85770                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.232]   #43 score  17  21398F86048                   vec x/z  values (-0.13907, -0.99028)  unit vector in x/z, moved smoothly while tracked (111 updates), 
+[23:00:21.232]   #44 score  17  21399074BE8                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[23:00:21.232]   #45 score  17  21399076678                   vec x/z  values (-0.34172, 0.9398)  unit vector in x/z, moved smoothly while tracked (112 updates), 
+[23:00:21.233]   #46 score  16  21398B178B8                   vec2     values (0.86674, 0.49876)  unit 2D vector, moved smoothly while tracked (75 updates), 
+[23:00:21.233]   #47 score  16  21398B178C4                   vec2     values (-0.49876, 0.86674)  unit 2D vector, moved smoothly while tracked (75 updates), 
+[23:00:21.233]   #48 score  16  21398B19A18                   vec2     values (0.60989, 0.79248)  unit 2D vector, moved smoothly while tracked (75 updates), 
+[23:00:21.233]   #49 score  16  21398B19A24                   vec2     values (-0.79248, 0.60989)  unit 2D vector, moved smoothly while tracked (75 updates), 
+[23:00:21.234]   #50 score  16  21398B1AAC8                   vec2     values (0.86674, 0.49876)  unit 2D vector, moved smoothly while tracked (75 updates), 
+[23:00:21.234]   #51 score  16  21398B1AAD4                   vec2     values (-0.49876, 0.86674)  unit 2D vector, moved smoothly while tracked (75 updates), 
+[23:00:21.234]   #52 score  14  2138D9ECD60                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[23:00:21.234]   #53 score  14  2138D9EE7F0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (112 updates), 
+[23:00:21.235]   #54 score  14  21398B17E20                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (111 updates), 
+[23:00:21.235]   #55 score  14  21398B1A510                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (111 updates), 
+[23:00:21.235]   #56 score  14  21398B1BB50                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (111 updates), 
+[23:00:21.235]   #57 score  14  21398B1C0E0                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (111 updates), 
+[23:00:21.235]   #58 score  14  21398C34520                   vec x/z  values (-0.9398, -0.34172)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (111 updates), 
+[23:00:21.236]   #59 score  14  21398C34538                   vec x/z  values (-0.34173, -0.9398)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (111 updates), 
+[23:00:21.236]   memory around 2138D9ECD48 (2138D9ECD48):
+[23:00:21.236]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:00:21.236]    -0050  00 00 00 00 00 00 00 00 D0 C9 9E 8D 13 02 00 00 |            0            0  -9.7861e-31   7.4409e-43
+[23:00:21.236]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:00:21.237]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.237]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.237]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.237]    +0000  57 F6 AE BE 00 00 00 00 83 96 70 3F 00 00 00 00 |     -0.34172            0       0.9398            0
+[23:00:21.238]    +0010  00 00 80 3F 00 00 00 00 83 96 70 BF 00 00 00 00 |            1            0      -0.9398            0
+[23:00:21.238]    +0020  57 F6 AE BE 3B 2C C1 40 F2 D2 57 41 7C 6A D8 40 |     -0.34172       6.0366       13.489        6.763
+[23:00:21.238]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.238]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.238]    +0050  00 00 80 3F 00 00 00 00 42 60 A1 40 BF 82 9F 40 |            1            0        5.043       4.9847
+[23:00:21.239]   memory around 2138D9EE7D8 (2138D9EE7D8):
+[23:00:21.239]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:00:21.239]    -0050  00 00 00 00 00 00 00 00 60 E4 9E 8D 13 02 00 00 |            0            0  -9.7925e-31   7.4409e-43
+[23:00:21.239]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:00:21.239]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.240]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.240]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.240]    +0000  57 F6 AE BE 00 00 00 00 83 96 70 3F 00 00 00 00 |     -0.34172            0       0.9398            0
+[23:00:21.240]    +0010  00 00 80 3F 00 00 00 00 83 96 70 BF 00 00 00 00 |            1            0      -0.9398            0
+[23:00:21.240]    +0020  57 F6 AE BE 85 73 15 41 F2 D2 57 41 7A 88 20 41 |     -0.34172       9.3407       13.489       10.033
+[23:00:21.241]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.241]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.241]    +0050  00 00 80 3F 35 7B 86 C0 42 60 A1 40 3F 1D DF 40 |            1      -4.2025        5.043       6.9723
+[23:00:21.242]   memory around 21398A046A8 (21398A046A8):
+[23:00:21.242]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:00:21.242]    -0050  00 00 00 00 00 00 00 00 30 43 A0 98 13 02 00 00 |            0            0  -4.1427e-24   7.4409e-43
+[23:00:21.242]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:00:21.242]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.243]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.243]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:00:21.243]    +0000  57 F6 AE BE 00 00 00 00 83 96 70 3F 00 00 00 00 |     -0.34172            0       0.9398            0
+[23:00:21.243]    +0010  00 00 80 3F 00 00 00 00 83 96 70 BF 00 00 00 00 |            1            0      -0.9398            0
+[23:00:21.243]    +0020  57 F6 AE BE 7F 0F AD 3F D1 22 07 41 55 76 07 41 |     -0.34172        1.352        8.446       8.4664
+[23:00:21.244]    +0030  57 F6 AE BE 00 00 00 00 83 96 70 3F 00 00 00 00 |     -0.34172            0       0.9398            0
+[23:00:21.244]    +0040  00 00 80 3F 00 00 00 00 83 96 70 BF 00 00 00 00 |            1            0      -0.9398            0
+[23:00:21.244]    +0050  57 F6 AE BE 7F 0F AD 3F D1 22 07 41 55 76 07 41 |     -0.34172        1.352        8.446       8.4664
+[23:00:21.244] Using aim 2138D9ECD48 (vec x/z)
+[23:00:21.245] STATUS: Aim: picked 2138D9ECD48 (vec x/z) out of 2209 candidates. Rotate the aim and check it follows.
+[23:00:21.266] === Find aim finished ===
+[23:03:45.722] === Find aim started ===
+[23:03:48.607] step 1/12 'snapshot' running
+[23:04:01.510] step 1/12 'snapshot' -> 457916416 candidates
+[23:04:04.189] step 2/12 'aim rotated' running
+[23:04:18.729] step 2/12 'aim rotated' -> 1251971 candidates
+[23:04:19.038] step 3/12 'aim held' running
+[23:04:19.181] step 3/12 'aim held' -> 183164 candidates
+[23:04:19.496] step 4/12 'aim held' running
+[23:04:19.530] step 4/12 'aim held' -> 145969 candidates
+[23:04:24.282] step 5/12 'aim rotated' running
+[23:04:24.298] step 5/12 'aim rotated' -> 54467 candidates
+[23:04:24.614] step 6/12 'aim held' running
+[23:04:24.631] step 6/12 'aim held' -> 25213 candidates
+[23:04:24.948] step 7/12 'aim held' running
+[23:04:24.964] step 7/12 'aim held' -> 23908 candidates
+[23:04:26.633] step 8/12 'start tracking' running
+[23:04:26.636] Tracking 23906 candidates (23906 per frame)
+[23:04:30.156] step 9/12 'stop tracking' running
+[23:04:30.157] Tracking stopped: 7128 of 23906 candidates changed 5+ times
+[23:04:30.196] step 10/12 'aim rotated' running
+[23:04:30.215] step 10/12 'aim rotated' -> 19378 candidates
+[23:04:30.538] step 11/12 'aim held' running
+[23:04:30.554] step 11/12 'aim held' -> 9787 candidates
+[23:04:30.569] step 12/12 'analyze' running
+[23:04:30.576] Analysis: 9787 changed floats -> 1601 candidates
+[23:04:30.576]   #0  score  13  213CF9311A0                   vec3     values (0.83391, 0.4539)  unit 3D vector, moved smoothly while tracked (35 updates), 
+[23:04:30.577]   #1  score  11  2138D9C9900                   radians  values (12.203)  lone float in radian range, moved smoothly while tracked (25 updates), 
+[23:04:30.577]   #2  score  11  2138D9C9930                   radians  values (12.203)  lone float in radian range, moved smoothly while tracked (25 updates), 
+[23:04:30.577]   #3  score  11  2138D9EF2A0                   radians  values (12.203)  lone float in radian range, moved smoothly while tracked (26 updates), 
+[23:04:30.577]   #4  score  11  2138D9F2D10                   radians  values (12.203)  lone float in radian range, moved smoothly while tracked (26 updates), 
+[23:04:30.578]   #5  score  11  2138E241F48                   radians  values (12.203)  lone float in radian range, moved smoothly while tracked (25 updates), 
+[23:04:30.578]   #6  score  11  213B1FAB934                   radians  values (0)  lone float in radian range, moved smoothly while tracked (15 updates), 
+[23:04:30.578]   #7  score  11  213B1FAB950                   radians  values (0)  lone float in radian range, moved smoothly while tracked (6 updates), 
+[23:04:30.578]   #8  score  11  213CF931184                   radians  values (0.99865)  lone float in radian range, moved smoothly while tracked (14 updates), 
+[23:04:30.579]   #9  score  11  213CFA6364C                   radians  values (12.203)  lone float in radian range, moved smoothly while tracked (25 updates), 
+[23:04:30.579]   #10 score  11  213CFA72F84                   radians  values (-0.89185)  lone float in radian range, moved smoothly while tracked (26 updates), 
+[23:04:30.579]   #11 score  11  213CFA72FD4                   radians  values (-0.89185)  lone float in radian range, moved smoothly while tracked (26 updates), 
+[23:04:30.579]   #12 score  11  213CFA73024                   radians  values (-0.60022)  lone float in radian range, moved smoothly while tracked (33 updates), 
+[23:04:30.579]   #13 score  11  213D1AE0FC8                   radians  values (12.203)  lone float in radian range, moved smoothly while tracked (25 updates), 
+[23:04:30.580]   #14 score   9  2138EBC2258                   degrees  values (21.24)  lone float in degree range, moved smoothly while tracked (34 updates), 
+[23:04:30.580]   #15 score   9  2138EBC4EE0                   degrees  values (17.121)  lone float in degree range, moved smoothly while tracked (28 updates), 
+[23:04:30.580]   #16 score   9  2138EBC50A8                   degrees  values (18.589)  lone float in degree range, moved smoothly while tracked (26 updates), 
+[23:04:30.580]   #17 score   9  2138EBEE1F0                   degrees  values (73.476)  lone float in degree range, moved smoothly while tracked (17 updates), 
+[23:04:30.581]   #18 score   9  2138EBEE3B8                   degrees  values (66.691)  lone float in degree range, moved smoothly while tracked (19 updates), 
+[23:04:30.581]   #19 score   9  2138EBF0AE8                   degrees  values (65.194)  lone float in degree range, moved smoothly while tracked (22 updates), 
+[23:04:30.581]   #20 score   9  2138EBF1760                   degrees  values (57.487)  lone float in degree range, moved smoothly while tracked (27 updates), 
+[23:04:30.581]   #21 score   9  2138EBF1928                   degrees  values (59.418)  lone float in degree range, moved smoothly while tracked (26 updates), 
+[23:04:30.581]   #22 score   9  2138EBF1AF0                   degrees  values (63.454)  lone float in degree range, moved smoothly while tracked (28 updates), 
+[23:04:30.582]   #23 score   9  2138EBF1CB8                   degrees  values (69.008)  lone float in degree range, moved smoothly while tracked (18 updates), 
+[23:04:30.582]   #24 score   9  2138EBF1E80                   degrees  values (75.82)  lone float in degree range, moved smoothly while tracked (10 updates), 
+[23:04:30.582]   #25 score   9  2138EBF2048                   degrees  values (83.514)  lone float in degree range, moved smoothly while tracked (19 updates), 
+[23:04:30.582]   #26 score   9  2138EBF2768                   degrees  values (57.062)  lone float in degree range, moved smoothly while tracked (28 updates), 
+[23:04:30.582]   #27 score   9  2138EBF2930                   degrees  values (57.215)  lone float in degree range, moved smoothly while tracked (29 updates), 
+[23:04:30.583]   #28 score   9  2138EBF2AF8                   degrees  values (58.822)  lone float in degree range, moved smoothly while tracked (29 updates), 
+[23:04:30.583]   #29 score   9  213C9EB74C0                   degrees  values (61.57)  lone float in degree range, moved smoothly while tracked (28 updates), 
+[23:04:30.583]   #30 score   9  213CF93113C                   degrees  values (17.703)  lone float in degree range, moved smoothly while tracked (28 updates), 
+[23:04:30.583]   #31 score   8  2138D9ECD48                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.584]   #32 score   8  2138D9EE7D8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.584]   #33 score   8  21398A046A8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.584]   #34 score   8  21398A046C0                   vec x/z  values (-0.72054, 0.69341)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.584]   #35 score   8  21398A046D8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.585]   #36 score   8  21398A046F0                   vec x/z  values (-0.72054, 0.69341)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.585]   #37 score   8  21398B17E08                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.585]   #38 score   8  21398B1A4F8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.585]   #39 score   8  21398B1BB38                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.585]   #40 score   8  21398B1C0C8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.586]   #41 score   8  21398C34508                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.586]   #42 score   8  21398C35308                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.586]   #43 score   8  21398C35D88                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.587]   #44 score   8  21398C36108                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.587]   #45 score   8  21398C37288                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.587]   #46 score   8  21398C37988                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.588]   #47 score   8  21398C3D278                   vec x/z  values (-0.94785, -0.31869)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.588]   #48 score   8  21398C404A8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.588]   #49 score   8  21398C404C0                   vec x/z  values (-0.72054, 0.69341)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.588]   #50 score   8  21398C404D8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.589]   #51 score   8  21398C404F0                   vec x/z  values (-0.72054, 0.69341)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.589]   #52 score   8  21398C416E8                   vec x/z  values (0.057093, -0.99837)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.589]   #53 score   8  21398C48D88                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.589]   #54 score   8  21398C48DA0                   vec x/z  values (-0.72054, 0.69341)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.589]   #55 score   8  21398C48DB8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.590]   #56 score   8  21398C48DD0                   vec x/z  values (-0.72054, 0.69341)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.590]   #57 score   8  21398C496A8                   vec x/z  values (-0.94785, -0.31869)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.590]   #58 score   8  21398DE28A8                   vec x/z  values (0.69341, 0.72054)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.590]   #59 score   8  21398DE28C0                   vec x/z  values (-0.72054, 0.69341)  unit vector in x/z, barely changed while tracked (0), 
+[23:04:30.591]   memory around 213CF9311A0 (213CF9311A0):
+[23:04:30.591]    -0060  3C 82 24 BF 1E 98 E7 BE DC 50 1E BF F2 8D 78 45 |     -0.64261     -0.45233     -0.61842       3976.9
+[23:04:30.591]    -0050  00 8C 9B 3B 86 A7 AA 3E B5 5B 71 3F F6 93 84 41 |    0.0047469      0.33331      0.94281       16.572
+[23:04:30.591]    -0040  29 83 1A 3F A3 D3 0B BF 1F B2 14 3F 96 64 9A 40 |      0.60356      -0.5462      0.58084       4.8248
+[23:04:30.592]    -0030  44 09 14 3D FE 67 78 3F 05 C7 74 3E 44 B6 73 41 |     0.036142      0.97034      0.23904       15.232
+[23:04:30.592]    -0020  1F 10 19 3D CE A7 7F 3F 0B 4D 13 3D DE 51 BD 41 |     0.037369      0.99865     0.035962       23.665
+[23:04:30.592]    -0010  9D 57 71 3F 49 B2 A9 3E 75 61 18 BD 28 1D 36 42 |      0.94274      0.33144    -0.037202       45.528
+[23:04:30.592]    +0000  57 7B 55 3F 60 BE A0 BE 34 65 E8 3E 00 D2 ED 40 |      0.83391     -0.31395       0.4539       7.4319
+[23:04:30.593]    +0010  06 75 4E 3F 3B 97 B3 3E EF B4 F3 BE 00 9A B9 40 |      0.80647      0.35076     -0.47599          5.8
+[23:04:30.593]    +0020  24 81 4E 3F F7 78 B3 3E 2A A2 F3 BE 00 A4 B9 40 |      0.80666      0.35053     -0.47585       5.8013
+[23:04:30.593]    +0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:04:30.593]    +0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:04:30.593]    +0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:04:30.594]   memory around 2138D9C9900 (2138D9C9900):
+[23:04:30.594]    -0060  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[23:04:30.594]    -0050  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[23:04:30.594]    -0040  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[23:04:30.595]    -0030  00 00 00 00 00 00 00 00 9D 83 31 3F 66 DF A6 BE |            0            0      0.69341     -0.32592
+[23:04:30.595]    -0020  3C 82 24 3F 00 00 00 00 3E 50 64 3F 1F 98 E7 3E |      0.64261            0      0.89185      0.45233
+[23:04:30.595]    -0010  3D 75 38 BF 3E 97 A0 BE DC 50 1E 3F C9 B7 C9 40 |     -0.72054     -0.31365      0.61842       6.3037
+[23:04:30.595]    +0000  93 40 43 41 C8 B4 53 41 9D 83 31 3F 66 DF A6 BE |       12.203       13.232      0.69341     -0.32592
+[23:04:30.596]    +0010  3C 82 24 3F 00 00 00 00 3E 50 64 3F 1F 98 E7 3E |      0.64261            0      0.89185      0.45233
+[23:04:30.596]    +0020  3D 75 38 BF 3E 97 A0 BE DC 50 1E 3F C9 B7 C9 40 |     -0.72054     -0.31365      0.61842       6.3037
+[23:04:30.596]    +0030  93 40 43 41 C8 B4 53 41 00 00 80 3F 00 00 00 00 |       12.203       13.232            1            0
+[23:04:30.596]    +0040  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[23:04:30.597]    +0050  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[23:04:30.597]   memory around 2138D9C9930 (2138D9C9930):
+[23:04:30.597]    -0060  00 00 00 00 00 00 00 00 9D 83 31 3F 66 DF A6 BE |            0            0      0.69341     -0.32592
+[23:04:30.597]    -0050  3C 82 24 3F 00 00 00 00 3E 50 64 3F 1F 98 E7 3E |      0.64261            0      0.89185      0.45233
+[23:04:30.597]    -0040  3D 75 38 BF 3E 97 A0 BE DC 50 1E 3F C9 B7 C9 40 |     -0.72054     -0.31365      0.61842       6.3037
+[23:04:30.598]    -0030  93 40 43 41 C8 B4 53 41 9D 83 31 3F 66 DF A6 BE |       12.203       13.232      0.69341     -0.32592
+[23:04:30.598]    -0020  3C 82 24 3F 00 00 00 00 3E 50 64 3F 1F 98 E7 3E |      0.64261            0      0.89185      0.45233
+[23:04:30.598]    -0010  3D 75 38 BF 3E 97 A0 BE DC 50 1E 3F C9 B7 C9 40 |     -0.72054     -0.31365      0.61842       6.3037
+[23:04:30.598]    +0000  93 40 43 41 C8 B4 53 41 00 00 80 3F 00 00 00 00 |       12.203       13.232            1            0
+[23:04:30.599]    +0010  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[23:04:30.599]    +0020  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00 |            0            0            1            0
+[23:04:30.599]    +0030  00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 |            0            0   2.8026e-45            0
+[23:04:30.599]    +0040  00 00 00 00 00 00 00 00 00 00 80 3F 00 00 80 3F |            0            0            1            1
+[23:04:30.599]    +0050  00 00 80 3F 00 00 00 00 09 00 00 00 FF FF FF FF |            1            0   1.2612e-44         -nan
+[23:04:30.600] Using aim 213CF9311A0 (vec3)
+[23:04:30.600] STATUS: Aim: picked 213CF9311A0 (vec3) out of 1601 candidates. Rotate the aim and check it follows.
+[23:04:30.619] === Find aim finished ===
+
+===== session 2026-10-20 23:22:35  pid 17544  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[23:22:35.274] === Find aim started ===
+[23:22:40.038] step 1/12 'snapshot' running
+[23:22:52.722] step 1/12 'snapshot' -> 441025536 candidates
+[23:23:08.225] step 2/12 'aim rotated' running
+[23:23:22.602] step 2/12 'aim rotated' -> 2129620 candidates
+[23:23:22.912] step 3/12 'aim held' running
+[23:23:23.181] step 3/12 'aim held' -> 235862 candidates
+[23:23:23.494] step 4/12 'aim held' running
+[23:23:23.527] step 4/12 'aim held' -> 172071 candidates
+[23:23:24.933] step 5/12 'aim rotated' running
+[23:23:24.966] step 5/12 'aim rotated' -> 92645 candidates
+[23:23:25.293] step 6/12 'aim held' running
+[23:23:25.310] step 6/12 'aim held' -> 69380 candidates
+[23:23:25.633] step 7/12 'aim held' running
+[23:23:25.651] step 7/12 'aim held' -> 57270 candidates
+[23:23:28.079] step 8/12 'start tracking' running
+[23:23:28.087] Tracking 57270 candidates (57270 per frame)
+[23:23:29.791] step 9/12 'stop tracking' running
+[23:23:29.792] Tracking stopped: 2420 of 57270 candidates changed 5+ times
+[23:23:29.824] step 10/12 'aim rotated' running
+[23:23:29.839] step 10/12 'aim rotated' -> 53657 candidates
+[23:23:30.158] step 11/12 'aim held' running
+[23:23:30.175] step 11/12 'aim held' -> 40116 candidates
+[23:23:30.191] step 12/12 'analyze' running
+[23:23:30.223] Analysis: 40116 changed floats -> 1613 candidates
+[23:23:30.224]   #0  score  16  22B891A3FA8                   vec2     values (0.56956, 0.82195)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.224]   #1  score  16  22B891A3FB4                   vec2     values (-0.82195, 0.56956)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.224]   #2  score  16  22B891A5B78                   vec2     values (0.84075, 0.54142)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.224]   #3  score  16  22B891A5B84                   vec2     values (-0.54142, 0.84075)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.225]   #4  score  16  22B891A71B8                   vec2     values (0.84075, 0.54142)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.225]   #5  score  16  22B891A71C4                   vec2     values (-0.54142, 0.84075)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.225]   #6  score  16  22B8931F258                   vec2     values (0.21165, -0.97734)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.225]   #7  score  16  22B8939B978                   vec2     values (0.56954, -0.82195)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.226]   #8  score  16  22B893B3918                   vec2     values (0.56954, -0.82195)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.226]   #9  score  16  22B894F3E88                   vec2     values (0.84072, -0.54142)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.226]   #10 score  16  22B895B4C98                   vec2     values (0.95636, 0.29218)  unit 2D vector, moved smoothly while tracked (38 updates), 
+[23:23:30.226]   #11 score  16  22B89606CB8                   vec2     values (0.84074, -0.54142)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.226]   #12 score  16  22B8961F228                   vec2     values (0.84072, -0.54142)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.227]   #13 score  16  22B935E1E40                   vec2     values (0.84072, -0.54142)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.227]   #14 score  16  22B935E2140                   vec2     values (0.21165, -0.97734)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.227]   #15 score  16  22B935E2440                   vec2     values (0.84074, -0.54142)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.227]   #16 score  16  22B935E3D40                   vec2     values (0.84072, -0.54142)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.228]   #17 score  16  22B935E4040                   vec2     values (0.56954, -0.82195)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.228]   #18 score  16  22B935E4840                   vec2     values (0.56954, -0.82195)  unit 2D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.228]   #19 score  16  22BFF8028D0                   vec2     values (0.76704, 0.6416)  unit 2D vector, moved smoothly while tracked (38 updates), 
+[23:23:30.228]   #20 score  16  22BFF8029C0                   vec2     values (0.76704, 0.6416)  unit 2D vector, moved smoothly while tracked (38 updates), 
+[23:23:30.229]   #21 score  16  22BFF802BA0                   vec2     values (0.95296, 0.30311)  unit 2D vector, moved smoothly while tracked (39 updates), 
+[23:23:30.229]   #22 score  16  22BFF802C90                   vec2     values (0.95636, 0.29218)  unit 2D vector, moved smoothly while tracked (39 updates), 
+[23:23:30.229]   #23 score  13  22B8931F254                   vec3     values (-0.0018793, -0.97734)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.229]   #24 score  13  22B8931F294                   vec2     values (-0.97731, -0.21166)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.230]   #25 score  13  22B8939B974                   vec3     values (-0.0050569, -0.82195)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.230]   #26 score  13  22B8939B9B4                   vec2     values (-0.82192, -0.56956)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.230]   #27 score  13  22B893B3914                   vec3     values (-0.0050569, -0.82195)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.230]   #28 score  13  22B893B3954                   vec2     values (-0.82192, -0.56956)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.230]   #29 score  13  22B894F3E84                   vec3     values (-0.0074648, -0.54142)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.231]   #30 score  13  22B894F3EC4                   vec2     values (-0.5414, -0.84075)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.231]   #31 score  13  22B895B2B68                   vec2     values (0.98395, 0.17847)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.231]   #32 score  13  22B895B2B74                   vec2     values (-0.17847, 0.98395)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.231]   #33 score  13  22B895B4CC8                   vec2     values (0.98395, 0.17847)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.232]   #34 score  13  22B895B4CD4                   vec2     values (-0.17847, 0.98395)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.232]   #35 score  13  22B895B6308                   vec2     values (0.98395, 0.17847)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.232]   #36 score  13  22B895B6314                   vec2     values (-0.17847, 0.98395)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.232]   #37 score  13  22B89606CB4                   vec3     values (-0.0049765, -0.54142)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.232]   #38 score  13  22B89606CF4                   vec2     values (-0.54141, -0.84075)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.233]   #39 score  13  22B8961F224                   vec3     values (-0.0074648, -0.54142)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.233]   #40 score  13  22B8961F264                   vec2     values (-0.5414, -0.84075)  unit 2D vector, inside a block of changing floats (camera matrix?), moved smoothly while tracked (36 updates), 
+[23:23:30.233]   #41 score  13  22B935E1E3C                   vec3     values (-0.0074648, -0.54142)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.233]   #42 score  13  22B935E213C                   vec3     values (-0.0018793, -0.97734)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.234]   #43 score  13  22B935E243C                   vec3     values (-0.0049765, -0.54142)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.234]   #44 score  13  22B935E3D3C                   vec3     values (-0.0074648, -0.54142)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.234]   #45 score  13  22B935E403C                   vec3     values (-0.0050569, -0.82195)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.234]   #46 score  13  22B935E483C                   vec3     values (-0.0050569, -0.82195)  unit 3D vector, moved smoothly while tracked (36 updates), 
+[23:23:30.235]   #47 score  11  22B822F33A4                   radians  values (0.067854)  lone float in radian range, moved smoothly while tracked (36 updates), 
+[23:23:30.235]   #48 score  11  22B822F4904                   radians  values (2.0922)  lone float in radian range, moved smoothly while tracked (63 updates), 
+[23:23:30.235]   #49 score  11  22B891A3F78                   radians  values (-0.16519)  lone float in radian range, moved smoothly while tracked (41 updates), 
+[23:23:30.235]   #50 score  11  22B891A3FFC                   radians  values (-0.96482)  lone float in radian range, moved smoothly while tracked (36 updates), 
+[23:23:30.236]   #51 score  11  22B891A5B48                   radians  values (0.76704)  lone float in radian range, moved smoothly while tracked (38 updates), 
+[23:23:30.236]   #52 score  11  22B891A5BCC                   radians  values (-0.57213)  lone float in radian range, moved smoothly while tracked (36 updates), 
+[23:23:30.236]   #53 score  11  22B891A7188                   radians  values (0.76704)  lone float in radian range, moved smoothly while tracked (38 updates), 
+[23:23:30.236]   #54 score  11  22B891A720C                   radians  values (-0.57213)  lone float in radian range, moved smoothly while tracked (36 updates), 
+[23:23:30.236]   #55 score  11  22B8931F2DC                   radians  values (1.3575)  lone float in radian range, moved smoothly while tracked (36 updates), 
+[23:23:30.237]   #56 score  11  22B8939B9FC                   radians  values (0.96482)  lone float in radian range, moved smoothly while tracked (36 updates), 
+[23:23:30.237]   #57 score  11  22B893B399C                   radians  values (0.96482)  lone float in radian range, moved smoothly while tracked (36 updates), 
+[23:23:30.237]   #58 score  11  22B8942DFA8                   radians  values (2.0922)  lone float in radian range, moved smoothly while tracked (63 updates), 
+[23:23:30.237]   #59 score  11  22B8942DFC0                   radians  values (2.0922)  lone float in radian range, moved smoothly while tracked (63 updates), 
+[23:23:30.238]   memory around 22B891A3FA8 (22B891A3FA8):
+[23:23:30.238]    -0060  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.238]    -0050  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.238]    -0040  7B F1 1F 3F 9F 23 45 BF 40 14 04 BE 00 00 00 00 |      0.62478     -0.77007     -0.12898            0
+[23:23:30.238]    -0030  82 28 29 BE 9D 7B 7C 3F A5 E2 47 BF F1 BE 1D BF |     -0.16519      0.98626      -0.7808     -0.61619
+[23:23:30.239]    -0020  72 5F D3 BD C8 37 64 C0 21 B1 6E 41 F4 39 06 41 |     -0.10321      -3.5659       14.918       8.3891
+[23:23:30.239]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.239]    +0000  BF CE 11 3F 42 6B 52 3F 00 00 00 00 42 6B 52 BF |      0.56956      0.82195            0     -0.82195
+[23:23:30.239]    +0010  BF CE 11 3F 00 00 00 00 92 E8 DD 40 AC 1C 8C C0 |      0.56956            0       6.9346      -4.3785
+[23:23:30.239]    +0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.240]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.240]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.240]    +0050  02 00 00 00 C1 FE 76 BF 00 00 00 00 00 00 00 00 |   2.8026e-45     -0.96482            0            0
+[23:23:30.240]   memory around 22B891A3FB4 (22B891A3FB4):
+[23:23:30.240]    -0060  00 00 00 00 00 00 80 3F 00 00 00 00 00 00 00 00 |            0            1            0            0
+[23:23:30.241]    -0050  00 00 00 00 7B F1 1F 3F 9F 23 45 BF 40 14 04 BE |            0      0.62478     -0.77007     -0.12898
+[23:23:30.241]    -0040  00 00 00 00 82 28 29 BE 9D 7B 7C 3F A5 E2 47 BF |            0     -0.16519      0.98626      -0.7808
+[23:23:30.241]    -0030  F1 BE 1D BF 72 5F D3 BD C8 37 64 C0 21 B1 6E 41 |     -0.61619     -0.10321      -3.5659       14.918
+[23:23:30.241]    -0020  F4 39 06 41 00 00 80 3F 00 00 00 00 00 00 00 00 |       8.3891            1            0            0
+[23:23:30.241]    -0010  00 00 00 00 BF CE 11 3F 42 6B 52 3F 00 00 00 00 |            0      0.56956      0.82195            0
+[23:23:30.242]    +0000  42 6B 52 BF BF CE 11 3F 00 00 00 00 92 E8 DD 40 |     -0.82195      0.56956            0       6.9346
+[23:23:30.242]    +0010  AC 1C 8C C0 00 00 80 3F 00 00 00 00 00 00 00 00 |      -4.3785            1            0            0
+[23:23:30.242]    +0020  00 00 00 00 00 00 80 3F 00 00 00 00 00 00 00 00 |            0            1            0            0
+[23:23:30.242]    +0030  00 00 00 00 00 00 80 3F 00 00 00 00 00 00 00 00 |            0            1            0            0
+[23:23:30.242]    +0040  00 00 00 00 02 00 00 00 C1 FE 76 BF 00 00 00 00 |            0   2.8026e-45     -0.96482            0
+[23:23:30.243]    +0050  00 00 00 00 00 00 80 3F 00 00 80 3F 00 00 80 3F |            0            1            1            1
+[23:23:30.243]   memory around 22B891A5B78 (22B891A5B78):
+[23:23:30.243]    -0060  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.243]    -0050  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.244]    -0040  7B F1 1F 3F 25 3F 00 BF DA 51 19 3F 00 00 00 00 |      0.62478     -0.50096      0.59891            0
+[23:23:30.244]    -0030  A1 5C 44 3F FA 3F 24 3F A5 E2 47 BF 56 3D CD BE |      0.76704       0.6416      -0.7808     -0.40086
+[23:23:30.244]    -0020  84 5D F5 3E 00 1D 2A 3F A8 95 5B 41 32 63 3C 41 |      0.47923      0.66451       13.724       11.774
+[23:23:30.244]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.245]    +0000  86 3B 57 3F 87 9A 0A 3F 00 00 00 00 87 9A 0A BF |      0.84075      0.54142            0     -0.54142
+[23:23:30.245]    +0010  86 3B 57 3F 00 00 00 00 16 DE C8 40 B2 D7 49 C0 |      0.84075            0       6.2771      -3.1538
+[23:23:30.245]    +0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.245]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.245]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:23:30.246]    +0050  02 00 00 00 D3 76 12 BF 00 00 00 00 00 00 00 00 |   2.8026e-45     -0.57213            0            0
+[23:23:30.246] Using aim 22B891A3FA8 (vec2)
+[23:23:30.246] STATUS: Aim: picked 22B891A3FA8 (vec2) out of 1613 candidates. Rotate the aim and check it follows.
+[23:23:30.271] === Find aim finished ===
+
+===== session 2026-10-20 23:53:54  pid 760  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[23:53:54.126] === Find aim started ===
+[23:53:56.739] step 1/12 'snapshot' running
+[23:54:09.895] step 1/12 'snapshot' -> 435555328 candidates
+[23:54:15.403] step 2/12 'aim rotated' running
+[23:54:29.558] step 2/12 'aim rotated' -> 2787085 candidates
+[23:54:29.863] step 3/12 'aim held' running
+[23:54:30.173] step 3/12 'aim held' -> 285632 candidates
+[23:54:30.494] step 4/12 'aim held' running
+[23:54:30.545] step 4/12 'aim held' -> 239683 candidates
+[23:54:33.444] step 5/12 'aim rotated' running
+[23:54:33.478] step 5/12 'aim rotated' -> 53547 candidates
+[23:54:33.778] step 6/12 'aim held' running
+[23:54:33.795] step 6/12 'aim held' -> 47038 candidates
+[23:54:34.112] step 7/12 'aim held' running
+[23:54:34.128] step 7/12 'aim held' -> 45025 candidates
+[23:54:36.077] step 8/12 'start tracking' running
+[23:54:36.082] Tracking 45025 candidates (45025 per frame)
+[23:54:38.005] step 9/12 'stop tracking' running
+[23:54:38.006] Tracking stopped: 2726 of 45025 candidates changed 5+ times
+[23:54:38.036] step 10/12 'aim rotated' running
+[23:54:38.051] step 10/12 'aim rotated' -> 41887 candidates
+[23:54:38.371] step 11/12 'aim held' running
+[23:54:38.388] step 11/12 'aim held' -> 30860 candidates
+[23:54:38.404] step 12/12 'analyze' running
+[23:54:38.433] Analysis: 30860 changed floats -> 2807 candidates
+[23:54:38.433]   #0  score  17  25FD03F9F78                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.434]   #1  score  17  25FD03FCBF8                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.434]   #2  score  17  25FD0401448                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.434]   #3  score  17  25FD04162D8                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.434]   #4  score  17  25FD04162F0                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.435]   #5  score  17  25FD0416308                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.435]   #6  score  17  25FD0416320                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.435]   #7  score  17  25FD0419E28                   vec x/z  values (0.89311, -0.44983)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.435]   #8  score  17  25FD041EBB8                   vec x/z  values (-0.19803, -0.9802)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.436]   #9  score  17  25FD0421958                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.436]   #10 score  17  25FD0421970                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.436]   #11 score  17  25FD0421988                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.436]   #12 score  17  25FD04219A0                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.436]   #13 score  17  25FD0517108                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.437]   #14 score  17  25FD0517808                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.437]   #15 score  17  25FD0517B88                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.437]   #16 score  17  25FD0518988                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.437]   #17 score  17  25FD0519E88                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.437]   #18 score  17  25FD051AC88                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.438]   #19 score  17  25FD059DB88                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (78 updates), 
+[23:54:38.438]   #20 score  17  25FD05A5068                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (78 updates), 
+[23:54:38.438]   #21 score  17  25FD062F1A8                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.438]   #22 score  17  25FD062F1C0                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.439]   #23 score  17  25FD062F1D8                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.439]   #24 score  17  25FD062F1F0                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.439]   #25 score  17  25FD0633AA8                   vec x/z  values (-0.19803, -0.9802)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.439]   #26 score  17  25FD0637F18                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.439]   #27 score  17  25FD0637F30                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.440]   #28 score  17  25FD0637F48                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.440]   #29 score  17  25FD0637F60                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.440]   #30 score  17  25FD063D138                   vec x/z  values (-0.39286, -0.9196)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.441]   #31 score  17  25FD0740828                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.441]   #32 score  17  25FD0743A38                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.441]   #33 score  17  25FD0743FC8                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.441]   #34 score  17  25FD07AD868                   vec x/z  values (-0.17603, -0.98438)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.441]   #35 score  17  25FD07B0A98                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.442]   #36 score  17  25FD07B0AB0                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.442]   #37 score  17  25FD07B0AC8                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.442]   #38 score  17  25FD07B0AE0                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.442]   #39 score  17  25FD07B65D8                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.442]   #40 score  17  25FD07B65F0                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.443]   #41 score  17  25FD07B6608                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.443]   #42 score  17  25FD07B6620                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.443]   #43 score  17  25FD07B7CA8                   vec x/z  values (-0.20591, -0.97857)  unit vector in x/z, moved smoothly while tracked (77 updates), 
+[23:54:38.443]   #44 score  17  25FD08AF698                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (78 updates), 
+[23:54:38.444]   #45 score  17  25FD08B0BD8                   vec x/z  values (-0.2772, 0.96081)  unit vector in x/z, moved smoothly while tracked (78 updates), 
+[23:54:38.444]   #46 score  16  25FD03FF328                   vec2     values (0.36396, 0.93142)  unit 2D vector, moved smoothly while tracked (77 updates), 
+[23:54:38.444]   #47 score  16  25FD03FF334                   vec2     values (-0.93142, 0.36396)  unit 2D vector, moved smoothly while tracked (77 updates), 
+[23:54:38.444]   #48 score  16  25FD03FFE48                   vec2     values (0.69269, 0.72124)  unit 2D vector, moved smoothly while tracked (77 updates), 
+[23:54:38.444]   #49 score  16  25FD03FFE54                   vec2     values (-0.72124, 0.69269)  unit 2D vector, moved smoothly while tracked (77 updates), 
+[23:54:38.444]   #50 score  16  25FD0744598                   vec2     values (0.69269, 0.72124)  unit 2D vector, moved smoothly while tracked (77 updates), 
+[23:54:38.445]   #51 score  16  25FD07445A4                   vec2     values (-0.72124, 0.69269)  unit 2D vector, moved smoothly while tracked (77 updates), 
+[23:54:38.445]   #52 score  14  25FD03F9F90                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (77 updates), 
+[23:54:38.445]   #53 score  14  25FD03FCC10                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (77 updates), 
+[23:54:38.445]   #54 score  14  25FD0401460                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (77 updates), 
+[23:54:38.446]   #55 score  14  25FD0419E40                   vec x/z  values (0.44983, 0.89311)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (77 updates), 
+[23:54:38.446]   #56 score  14  25FD041EBD0                   vec x/z  values (0.9802, -0.19803)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (77 updates), 
+[23:54:38.446]   #57 score  14  25FD0517120                   vec x/z  values (-0.96081, -0.2772)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (77 updates), 
+[23:54:38.447]   #58 score  14  25FD0517138                   vec x/z  values (-0.2772, -0.96081)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (77 updates), 
+[23:54:38.447]   #59 score  14  25FD0517150                   vec x/z  values (0.96081, -0.2772)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (77 updates), 
+[23:54:38.447]   memory around 25FD03F9F78 (25FD03F9F78):
+[23:54:38.447]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:54:38.447]    -0050  00 00 00 00 00 00 00 00 00 9C 3F D0 5F 02 00 00 |            0            0  -1.2859e+10   8.5059e-43
+[23:54:38.448]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:54:38.448]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.448]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.448]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.449]    +0000  56 ED 8D BE 00 00 00 00 B7 F7 75 3F 00 00 00 00 |      -0.2772            0      0.96081            0
+[23:54:38.449]    +0010  00 00 80 3F 00 00 00 00 B7 F7 75 BF 00 00 00 00 |            1            0     -0.96081            0
+[23:54:38.449]    +0020  56 ED 8D BE D5 50 E8 40 B4 C8 69 42 BC 4C 82 40 |      -0.2772       7.2599       58.446       4.0719
+[23:54:38.449]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.450]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.450]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[23:54:38.450]   memory around 25FD03FCBF8 (25FD03FCBF8):
+[23:54:38.451]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:54:38.451]    -0050  00 00 00 00 00 00 00 00 80 C8 3F D0 5F 02 00 00 |            0            0   -1.287e+10   8.5059e-43
+[23:54:38.451]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:54:38.451]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.452]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.452]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.452]    +0000  56 ED 8D BE 00 00 00 00 B7 F7 75 3F 00 00 00 00 |      -0.2772            0      0.96081            0
+[23:54:38.452]    +0010  00 00 80 3F 00 00 00 00 B7 F7 75 BF 00 00 00 00 |            1            0     -0.96081            0
+[23:54:38.453]    +0020  56 ED 8D BE D5 50 E8 40 B4 C8 69 42 BC 4C 82 40 |      -0.2772       7.2599       58.446       4.0719
+[23:54:38.453]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.453]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.453]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[23:54:38.454]   memory around 25FD0401448 (25FD0401448):
+[23:54:38.454]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:54:38.454]    -0050  00 00 00 00 00 00 00 00 D0 10 40 D0 5F 02 00 00 |            0            0  -1.2889e+10   8.5059e-43
+[23:54:38.454]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[23:54:38.455]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.455]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.455]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.455]    +0000  56 ED 8D BE 00 00 00 00 B7 F7 75 3F 00 00 00 00 |      -0.2772            0      0.96081            0
+[23:54:38.456]    +0010  00 00 80 3F 00 00 00 00 B7 F7 75 BF 00 00 00 00 |            1            0     -0.96081            0
+[23:54:38.456]    +0020  56 ED 8D BE D5 50 E8 40 B4 C8 69 42 BC 4C 82 40 |      -0.2772       7.2599       58.446       4.0719
+[23:54:38.456]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.456]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[23:54:38.457]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[23:54:38.457] Using aim 25FD03F9F78 (vec x/z)
+[23:54:38.457] STATUS: Aim: picked 25FD03F9F78 (vec x/z) out of 2807 candidates. Rotate the aim and check it follows.
+[23:54:38.480] === Find aim finished ===
+[00:00:56.224] === Find aim started ===
+[00:01:00.775] step 1/12 'snapshot' running
+[00:01:13.627] step 1/12 'snapshot' -> 450824192 candidates
+[00:01:16.741] step 2/12 'aim rotated' running
+[00:01:31.279] step 2/12 'aim rotated' -> 2932678 candidates
+[00:01:31.598] step 3/12 'aim held' running
+[00:01:31.931] step 3/12 'aim held' -> 287420 candidates
+[00:01:32.236] step 4/12 'aim held' running
+[00:01:32.288] step 4/12 'aim held' -> 230619 candidates
+[00:01:34.439] step 5/12 'aim rotated' running
+[00:01:34.473] step 5/12 'aim rotated' -> 37694 candidates
+[00:01:34.792] step 6/12 'aim held' running
+[00:01:34.810] step 6/12 'aim held' -> 15808 candidates
+[00:01:35.127] step 7/12 'aim held' running
+[00:01:35.144] step 7/12 'aim held' -> 11801 candidates
+[00:01:36.541] step 8/12 'start tracking' running
+[00:01:36.542] Tracking 11801 candidates (11801 per frame)
+[00:01:38.629] step 9/12 'stop tracking' running
+[00:01:38.629] Tracking stopped: 3863 of 11801 candidates changed 5+ times
+[00:01:38.661] step 10/12 'aim rotated' running
+[00:01:38.678] step 10/12 'aim rotated' -> 6962 candidates
+[00:01:38.997] step 11/12 'aim held' running
+[00:01:39.013] step 11/12 'aim held' -> 6830 candidates
+[00:01:39.029] step 12/12 'analyze' running
+[00:01:39.036] Analysis: 6830 changed floats -> 1217 candidates
+[00:01:39.036]   #0  score  17  25FD03F9F78                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.037]   #1  score  17  25FD03FCBF8                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.037]   #2  score  17  25FD0401448                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.037]   #3  score  17  25FD04162D8                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.037]   #4  score  17  25FD04162F0                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.038]   #5  score  17  25FD0416308                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.038]   #6  score  17  25FD0416320                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.041]   #7  score  17  25FD0419E28                   vec x/z  values (0.66281, -0.74878)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.041]   #8  score  17  25FD041EBB8                   vec x/z  values (-0.54718, -0.83701)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.041]   #9  score  17  25FD0421958                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.042]   #10 score  17  25FD0421970                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.042]   #11 score  17  25FD0421988                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.042]   #12 score  17  25FD04219A0                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.043]   #13 score  17  25FD0517108                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.043]   #14 score  17  25FD0517808                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.043]   #15 score  17  25FD0517B88                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.044]   #16 score  17  25FD0518988                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.044]   #17 score  17  25FD0519E88                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.044]   #18 score  17  25FD051AC88                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.045]   #19 score  17  25FD059DB88                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (96 updates), 
+[00:01:39.045]   #20 score  17  25FD05A5068                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (96 updates), 
+[00:01:39.045]   #21 score  17  25FD062F1A8                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.046]   #22 score  17  25FD062F1C0                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.046]   #23 score  17  25FD062F1D8                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.046]   #24 score  17  25FD062F1F0                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.046]   #25 score  17  25FD0633AA8                   vec x/z  values (-0.54718, -0.83701)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.047]   #26 score  17  25FD0637F18                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.047]   #27 score  17  25FD0637F30                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.047]   #28 score  17  25FD0637F48                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.048]   #29 score  17  25FD0637F60                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.048]   #30 score  17  25FD063D138                   vec x/z  values (-0.70568, -0.70852)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.051]   #31 score  17  25FD0740828                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.051]   #32 score  17  25FD0743A38                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.051]   #33 score  17  25FD0743FC8                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.052]   #34 score  17  25FD07AD868                   vec x/z  values (-0.5283, -0.84905)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.052]   #35 score  17  25FD07B0A98                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.052]   #36 score  17  25FD07B0AB0                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.052]   #37 score  17  25FD07B0AC8                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.053]   #38 score  17  25FD07B0AE0                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.053]   #39 score  17  25FD07B65D8                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.053]   #40 score  17  25FD07B65F0                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.054]   #41 score  17  25FD07B6608                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.054]   #42 score  17  25FD07B6620                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.054]   #43 score  17  25FD07B7CA8                   vec x/z  values (-0.5539, -0.83258)  unit vector in x/z, moved smoothly while tracked (95 updates), 
+[00:01:39.054]   #44 score  17  25FD08AF698                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (96 updates), 
+[00:01:39.055]   #45 score  17  25FD08B0BD8                   vec x/z  values (0.098606, 0.99512)  unit vector in x/z, moved smoothly while tracked (96 updates), 
+[00:01:39.055]   #46 score  16  25FD03FF328                   vec2     values (0.42391, 0.9057)  unit 2D vector, moved smoothly while tracked (86 updates), 
+[00:01:39.055]   #47 score  16  25FD03FF334                   vec2     values (-0.9057, 0.42391)  unit 2D vector, moved smoothly while tracked (86 updates), 
+[00:01:39.055]   #48 score  16  25FD03FFE48                   vec2     values (0.73824, 0.67454)  unit 2D vector, moved smoothly while tracked (86 updates), 
+[00:01:39.056]   #49 score  16  25FD03FFE54                   vec2     values (-0.67454, 0.73824)  unit 2D vector, moved smoothly while tracked (86 updates), 
+[00:01:39.056]   #50 score  16  25FD0744598                   vec2     values (0.73824, 0.67454)  unit 2D vector, moved smoothly while tracked (86 updates), 
+[00:01:39.056]   #51 score  16  25FD07445A4                   vec2     values (-0.67454, 0.73824)  unit 2D vector, moved smoothly while tracked (86 updates), 
+[00:01:39.057]   #52 score  14  25FD03F9F90                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (95 updates), 
+[00:01:39.057]   #53 score  14  25FD03FCC10                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (95 updates), 
+[00:01:39.057]   #54 score  14  25FD0401460                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (95 updates), 
+[00:01:39.057]   #55 score  14  25FD0419E40                   vec x/z  values (0.74878, 0.66281)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (95 updates), 
+[00:01:39.058]   #56 score  14  25FD041EBD0                   vec x/z  values (0.83701, -0.54718)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (95 updates), 
+[00:01:39.058]   #57 score  14  25FD0517120                   vec x/z  values (-0.99512, 0.098606)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (95 updates), 
+[00:01:39.061]   #58 score  14  25FD0517138                   vec x/z  values (0.098607, -0.99513)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (95 updates), 
+[00:01:39.061]   #59 score  14  25FD0517150                   vec x/z  values (0.99513, 0.098607)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (95 updates), 
+[00:01:39.061]   memory around 25FD03F9F78 (25FD03F9F78):
+[00:01:39.062]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:01:39.062]    -0050  00 00 00 00 00 00 00 00 00 9C 3F D0 5F 02 00 00 |            0            0  -1.2859e+10   8.5059e-43
+[00:01:39.062]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:01:39.062]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.063]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.063]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.063]    +0000  29 F2 C9 3D 00 00 00 00 46 C0 7E 3F 00 00 00 00 |     0.098606            0      0.99512            0
+[00:01:39.063]    +0010  00 00 80 3F 00 00 00 00 46 C0 7E BF 00 00 00 00 |            1            0     -0.99512            0
+[00:01:39.064]    +0020  29 F2 C9 3D 5F 15 04 41 B4 C8 69 42 04 83 1C 41 |     0.098606       8.2552       58.446        9.782
+[00:01:39.064]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.064]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.064]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[00:01:39.065]   memory around 25FD03FCBF8 (25FD03FCBF8):
+[00:01:39.065]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:01:39.065]    -0050  00 00 00 00 00 00 00 00 80 C8 3F D0 5F 02 00 00 |            0            0   -1.287e+10   8.5059e-43
+[00:01:39.066]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:01:39.066]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.066]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.067]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.067]    +0000  29 F2 C9 3D 00 00 00 00 46 C0 7E 3F 00 00 00 00 |     0.098606            0      0.99512            0
+[00:01:39.067]    +0010  00 00 80 3F 00 00 00 00 46 C0 7E BF 00 00 00 00 |            1            0     -0.99512            0
+[00:01:39.067]    +0020  29 F2 C9 3D 5F 15 04 41 B4 C8 69 42 04 83 1C 41 |     0.098606       8.2552       58.446        9.782
+[00:01:39.068]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.068]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.068]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[00:01:39.071]   memory around 25FD0401448 (25FD0401448):
+[00:01:39.071]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:01:39.072]    -0050  00 00 00 00 00 00 00 00 D0 10 40 D0 5F 02 00 00 |            0            0  -1.2889e+10   8.5059e-43
+[00:01:39.072]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:01:39.072]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.073]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.073]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.073]    +0000  29 F2 C9 3D 00 00 00 00 46 C0 7E 3F 00 00 00 00 |     0.098606            0      0.99512            0
+[00:01:39.073]    +0010  00 00 80 3F 00 00 00 00 46 C0 7E BF 00 00 00 00 |            1            0     -0.99512            0
+[00:01:39.074]    +0020  29 F2 C9 3D 5F 15 04 41 B4 C8 69 42 04 83 1C 41 |     0.098606       8.2552       58.446        9.782
+[00:01:39.074]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.074]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:01:39.075]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[00:01:39.075] Using aim 25FD03F9F78 (vec x/z)
+[00:01:39.075] STATUS: Aim: picked 25FD03F9F78 (vec x/z) out of 1217 candidates. Rotate the aim and check it follows.
+[00:01:39.116] === Find aim finished ===
+
+===== session 2026-10-21 00:28:41  pid 22340  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[00:28:41.074] === Find aim started ===
+[00:28:43.992] step 1/12 'snapshot' running
+[00:28:56.803] step 1/12 'snapshot' -> 449657856 candidates
+[00:28:59.750] step 2/12 'aim rotated' running
+[00:29:14.119] step 2/12 'aim rotated' -> 1229779 candidates
+[00:29:14.419] step 3/12 'aim held' running
+[00:29:14.553] step 3/12 'aim held' -> 137470 candidates
+[00:29:14.858] step 4/12 'aim held' running
+[00:29:14.880] step 4/12 'aim held' -> 74522 candidates
+[00:29:16.910] step 5/12 'aim rotated' running
+[00:29:16.928] step 5/12 'aim rotated' -> 31100 candidates
+[00:29:17.242] step 6/12 'aim held' running
+[00:29:17.259] step 6/12 'aim held' -> 16842 candidates
+[00:29:17.575] step 7/12 'aim held' running
+[00:29:17.592] step 7/12 'aim held' -> 15952 candidates
+[00:29:19.211] step 8/12 'start tracking' running
+[00:29:19.213] Tracking 15948 candidates (15948 per frame)
+[00:29:22.795] step 9/12 'stop tracking' running
+[00:29:22.795] Tracking stopped: 4597 of 15948 candidates changed 5+ times
+[00:29:22.827] step 10/12 'aim rotated' running
+[00:29:22.844] step 10/12 'aim rotated' -> 11523 candidates
+[00:29:23.160] step 11/12 'aim held' running
+[00:29:23.177] step 11/12 'aim held' -> 10279 candidates
+[00:29:23.194] step 12/12 'analyze' running
+[00:29:23.202] Analysis: 10279 changed floats -> 1336 candidates
+[00:29:23.202]   #0  score  17  2039E0BA298                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (129 updates), 
+[00:29:23.203]   #1  score  17  2039E0BCD18                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (129 updates), 
+[00:29:23.203]   #2  score  17  2039E0BECF8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (129 updates), 
+[00:29:23.203]   #3  score  17  2039E0C0CD8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (129 updates), 
+[00:29:23.203]   #4  score  17  2039EA15388                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.204]   #5  score  17  2039EA15918                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.204]   #6  score  17  2039EB4EBB8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.204]   #7  score  17  2039EB4EBD0                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.204]   #8  score  17  2039EB4EBE8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.205]   #9  score  17  2039EB4EC00                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.205]   #10 score  17  2039EB4FDF8                   vec x/z  values (-0.26212, -0.96503)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.205]   #11 score  17  2039EBD6D38                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.205]   #12 score  17  2039EBD70B8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.205]   #13 score  17  2039EBD7438                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.206]   #14 score  17  2039EBD7B38                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.206]   #15 score  17  2039EBD8238                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.206]   #16 score  17  2039EBD8938                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.206]   #17 score  17  2039ED73C28                   vec x/z  values (0.86157, -0.50764)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.206]   #18 score  17  2039ED78E48                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.207]   #19 score  17  2039ED78E60                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.207]   #20 score  17  2039ED78E78                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.207]   #21 score  17  2039ED78E90                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.207]   #22 score  17  2039ED792D8                   vec x/z  values (-0.26212, -0.96503)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.207]   #23 score  17  2039ED7AE38                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.208]   #24 score  17  2039ED7AE50                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.208]   #25 score  17  2039ED7AE68                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.208]   #26 score  17  2039ED7AE80                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.208]   #27 score  17  2039EE578D8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.208]   #28 score  17  2039EE57E68                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.209]   #29 score  17  2039EE5C128                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.209]   #30 score  17  2039EE5C6B8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.209]   #31 score  17  2039EEB76A8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.209]   #32 score  17  2039EEB76C0                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.210]   #33 score  17  2039EEB76D8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.210]   #34 score  17  2039EEB76F0                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.210]   #35 score  17  2039EEB8D78                   vec x/z  values (-0.45254, -0.89174)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.210]   #36 score  17  2039EEBC8C8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.211]   #37 score  17  2039EEBC8E0                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.211]   #38 score  17  2039EEBC8F8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.211]   #39 score  17  2039EEBC910                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.211]   #40 score  17  2039EEC0418                   vec x/z  values (-0.24045, -0.97066)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.212]   #41 score  17  2039F0D63B8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.212]   #42 score  17  2039F0D63D0                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.212]   #43 score  17  2039F0D63E8                   vec x/z  values (-0.21336, 0.97697)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.212]   #44 score  17  2039F0D6400                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.213]   #45 score  17  2039F0D6CD8                   vec x/z  values (-0.26988, -0.96289)  unit vector in x/z, moved smoothly while tracked (128 updates), 
+[00:29:23.213]   #46 score  16  2039EA13268                   vec2     values (0.59961, 0.80029)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[00:29:23.213]   #47 score  16  2039EA13274                   vec2     values (-0.80029, 0.59961)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[00:29:23.213]   #48 score  16  2039EE5A008                   vec2     values (0.86023, 0.50991)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[00:29:23.214]   #49 score  16  2039EE5A014                   vec2     values (-0.50991, 0.86023)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[00:29:23.214]   #50 score  16  2039EE5BBD8                   vec2     values (0.86023, 0.50991)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[00:29:23.214]   #51 score  16  2039EE5BBE4                   vec2     values (-0.50991, 0.86023)  unit 2D vector, moved smoothly while tracked (106 updates), 
+[00:29:23.214]   #52 score  14  2039E0BA2B0                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (129 updates), 
+[00:29:23.215]   #53 score  14  2039E0BCD30                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (129 updates), 
+[00:29:23.215]   #54 score  14  2039E0BED10                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (129 updates), 
+[00:29:23.215]   #55 score  14  2039E0C0CF0                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (129 updates), 
+[00:29:23.215]   #56 score  14  2039EA153A0                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (128 updates), 
+[00:29:23.215]   #57 score  14  2039EA15930                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (128 updates), 
+[00:29:23.216]   #58 score  14  2039EB4FE10                   vec x/z  values (0.96503, -0.26212)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (128 updates), 
+[00:29:23.216]   #59 score  14  2039EBD6D50                   vec x/z  values (-0.97697, -0.21336)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (128 updates), 
+[00:29:23.216]   memory around 2039E0BA298 (2039E0BA298):
+[00:29:23.216]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:29:23.216]    -0050  00 00 00 00 00 00 00 00 20 9F 0B 9E 03 02 00 00 |            0            0  -7.3915e-21   7.2167e-43
+[00:29:23.217]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:29:23.217]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.217]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.217]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.218]    +0000  D5 79 5A BE 00 00 00 00 ED 1A 7A 3F 00 00 00 00 |     -0.21336            0      0.97697            0
+[00:29:23.218]    +0010  00 00 80 3F 00 00 00 00 ED 1A 7A BF 00 00 00 00 |            1            0     -0.97697            0
+[00:29:23.218]    +0020  D5 79 5A BE 16 70 0F 41 F2 D2 57 41 50 A3 10 41 |     -0.21336       8.9649       13.489       9.0399
+[00:29:23.218]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.218]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.219]    +0050  00 00 80 3F 35 7B 86 C0 42 60 A1 40 3F 1D DF 40 |            1      -4.2025        5.043       6.9723
+[00:29:23.219]   memory around 2039E0BCD18 (2039E0BCD18):
+[00:29:23.219]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:29:23.219]    -0050  00 00 00 00 00 00 00 00 A0 C9 0B 9E 03 02 00 00 |            0            0  -7.4003e-21   7.2167e-43
+[00:29:23.219]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:29:23.219]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.219]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.219]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.220]    +0000  D5 79 5A BE 00 00 00 00 ED 1A 7A 3F 00 00 00 00 |     -0.21336            0      0.97697            0
+[00:29:23.220]    +0010  00 00 80 3F 00 00 00 00 ED 1A 7A BF 00 00 00 00 |            1            0     -0.97697            0
+[00:29:23.220]    +0020  D5 79 5A BE D5 CE A2 40 4C D4 57 41 80 70 BE 40 |     -0.21336       5.0877       13.489       5.9512
+[00:29:23.220]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.220]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.221]    +0050  00 00 80 3F BE 32 B7 BE F6 62 A1 40 16 FB 75 40 |            1     -0.35781       5.0433       3.8435
+[00:29:23.221]   memory around 2039E0BECF8 (2039E0BECF8):
+[00:29:23.221]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:29:23.221]    -0050  00 00 00 00 00 00 00 00 80 E9 0B 9E 03 02 00 00 |            0            0  -7.4069e-21   7.2167e-43
+[00:29:23.222]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[00:29:23.222]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.222]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.222]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.223]    +0000  D5 79 5A BE 00 00 00 00 ED 1A 7A 3F 00 00 00 00 |     -0.21336            0      0.97697            0
+[00:29:23.223]    +0010  00 00 80 3F 00 00 00 00 ED 1A 7A BF 00 00 00 00 |            1            0     -0.97697            0
+[00:29:23.223]    +0020  D5 79 5A BE 1E 10 25 41 4C D4 57 41 74 0D A3 40 |     -0.21336       10.316       13.489       5.0954
+[00:29:23.223]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.223]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[00:29:23.224]    +0050  00 00 80 3F 7D 22 23 BF F6 62 A1 40 4C 26 12 41 |            1     -0.63724       5.0433       9.1343
+[00:29:23.224] Using aim 2039E0BA298 (vec x/z)
+[00:29:23.224] STATUS: Aim: picked 2039E0BA298 (vec x/z) out of 1336 candidates. Rotate the aim and check it follows.
+[00:29:23.241] === Find aim finished ===
+
+===== session 2026-10-21 12:07:05  pid 8104  D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe =====
+[12:07:05.133] === Find aim started ===
+[12:07:07.975] step 1/12 'snapshot' running
+[12:07:21.283] step 1/12 'snapshot' -> 442728448 candidates
+[12:07:27.300] step 2/12 'aim rotated' running
+[12:07:42.007] step 2/12 'aim rotated' -> 2704784 candidates
+[12:07:42.320] step 3/12 'aim held' running
+[12:07:42.686] step 3/12 'aim held' -> 1084560 candidates
+[12:07:43.012] step 4/12 'aim held' running
+[12:07:43.159] step 4/12 'aim held' -> 644720 candidates
+[12:07:44.993] step 5/12 'aim rotated' running
+[12:07:45.094] step 5/12 'aim rotated' -> 566889 candidates
+[12:07:45.420] step 6/12 'aim held' running
+[12:07:45.504] step 6/12 'aim held' -> 436567 candidates
+[12:07:45.828] step 7/12 'aim held' running
+[12:07:45.897] step 7/12 'aim held' -> 94405 candidates
+[12:07:47.655] step 8/12 'start tracking' running
+[12:07:47.671] Tracking 94405 candidates (94405 per frame)
+[12:07:49.983] step 9/12 'stop tracking' running
+[12:07:49.983] Tracking stopped: 4554 of 94405 candidates changed 5+ times
+[12:07:50.017] step 10/12 'aim rotated' running
+[12:07:50.032] step 10/12 'aim rotated' -> 87328 candidates
+[12:07:50.351] step 11/12 'aim held' running
+[12:07:50.367] step 11/12 'aim held' -> 81993 candidates
+[12:07:50.382] step 12/12 'analyze' running
+[12:07:50.448] Analysis: 81993 changed floats -> 2760 candidates
+[12:07:50.449]   #0  score  17  163B5679D38                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (69 updates), 
+[12:07:50.450]   #1  score  17  163B6AA93F8                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.450]   #2  score  17  163B6AAAFC8                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.450]   #3  score  17  163B6AAC608                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.450]   #4  score  17  163B6BAD198                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.451]   #5  score  17  163B6BAD1B0                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.451]   #6  score  17  163B6BAD1C8                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.451]   #7  score  17  163B6BAD1E0                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.451]   #8  score  17  163B6BB5158                   vec x/z  values (-0.88004, -0.4749)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.451]   #9  score  17  163B6BB75D8                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.452]   #10 score  17  163B6BB75F0                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.452]   #11 score  17  163B6BB7608                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.452]   #12 score  17  163B6BB7620                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.452]   #13 score  17  163B6BB95C8                   vec x/z  values (0.22566, -0.97421)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.453]   #14 score  17  163B6C392C8                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.453]   #15 score  17  163B6C39648                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.453]   #16 score  17  163B6C39D48                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.453]   #17 score  17  163B6C3AB48                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.454]   #18 score  17  163B6C3AEC8                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.454]   #19 score  17  163B6C3B248                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.454]   #20 score  17  163B6DA2918                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.455]   #21 score  17  163B6DA2930                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.455]   #22 score  17  163B6DA2948                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.455]   #23 score  17  163B6DA2960                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.456]   #24 score  17  163B6DA56B8                   vec x/z  values (-0.88004, -0.4749)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.456]   #25 score  17  163B6DEE138                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (69 updates), 
+[12:07:50.456]   #26 score  17  163B6DF2B98                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (69 updates), 
+[12:07:50.456]   #27 score  17  163B6DF3B88                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (69 updates), 
+[12:07:50.457]   #28 score  17  163B6E8CE78                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.457]   #29 score  17  163B6E8D998                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.457]   #30 score  17  163B6E8EA48                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.458]   #31 score  17  163B6EDFCD8                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.458]   #32 score  17  163B6EDFCF0                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.458]   #33 score  17  163B6EDFD08                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.458]   #34 score  17  163B6EDFD20                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.458]   #35 score  17  163B6EE0168                   vec x/z  values (-0.95811, -0.28638)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.459]   #36 score  17  163B6EE6138                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.459]   #37 score  17  163B6EE6150                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.459]   #38 score  17  163B6EE6168                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.460]   #39 score  17  163B6EE6180                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.460]   #40 score  17  163B6EE6A58                   vec x/z  values (-0.86919, -0.49448)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.460]   #41 score  17  163B70298E8                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.460]   #42 score  17  163B7029900                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.461]   #43 score  17  163B7029918                   vec x/z  values (0.56111, 0.82774)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.461]   #44 score  17  163B7029930                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.461]   #45 score  17  163B702D438                   vec x/z  values (-0.88383, -0.4678)  unit vector in x/z, moved smoothly while tracked (68 updates), 
+[12:07:50.461]   #46 score  16  163B6AA8EA8                   vec2     values (0.56536, 0.82484)  unit 2D vector, moved smoothly while tracked (52 updates), 
+[12:07:50.462]   #47 score  16  163B6AA8EB4                   vec2     values (-0.82484, 0.56536)  unit 2D vector, moved smoothly while tracked (52 updates), 
+[12:07:50.462]   #48 score  16  163B6AAC0B8                   vec2     values (0.83798, 0.5457)  unit 2D vector, moved smoothly while tracked (52 updates), 
+[12:07:50.462]   #49 score  16  163B6AAC0C4                   vec2     values (-0.5457, 0.83798)  unit 2D vector, moved smoothly while tracked (52 updates), 
+[12:07:50.462]   #50 score  16  163B6E8B878                   vec2     values (0.83798, 0.5457)  unit 2D vector, moved smoothly while tracked (52 updates), 
+[12:07:50.463]   #51 score  16  163B6E8B884                   vec2     values (-0.5457, 0.83798)  unit 2D vector, moved smoothly while tracked (52 updates), 
+[12:07:50.463]   #52 score  14  163B5679D50                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (69 updates), 
+[12:07:50.463]   #53 score  14  163B6AA9410                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (68 updates), 
+[12:07:50.464]   #54 score  14  163B6AAAFE0                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (68 updates), 
+[12:07:50.464]   #55 score  14  163B6AAC620                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (68 updates), 
+[12:07:50.464]   #56 score  14  163B6BB5170                   vec x/z  values (0.4749, -0.88004)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (68 updates), 
+[12:07:50.464]   #57 score  14  163B6BB95E0                   vec x/z  values (0.97421, 0.22566)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (68 updates), 
+[12:07:50.465]   #58 score  14  163B6C392E0                   vec x/z  values (-0.82774, 0.56111)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (68 updates), 
+[12:07:50.465]   #59 score  14  163B6C392F8                   vec x/z  values (0.56111, -0.82774)  unit vector in x/z, inside a block of changing floats (camera matrix?), moved smoothly while tracked (68 updates), 
+[12:07:50.465]   memory around 163B5679D38 (163B5679D38):
+[12:07:50.466]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[12:07:50.466]    -0050  00 00 00 00 00 00 00 00 C0 99 67 B5 63 01 00 00 |            0            0  -8.6278e-07   4.9746e-43
+[12:07:50.466]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[12:07:50.466]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.467]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.467]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.467]    +0000  A4 A4 0F 3F 00 00 00 00 E9 E6 53 3F 00 00 00 00 |      0.56111            0      0.82774            0
+[12:07:50.467]    +0010  00 00 80 3F 00 00 00 00 E9 E6 53 BF 00 00 00 00 |            1            0     -0.82774            0
+[12:07:50.468]    +0020  A4 A4 0F 3F A2 60 CB 3F F2 D2 57 41 3B 48 1D 41 |      0.56111       1.5889       13.489       9.8301
+[12:07:50.468]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.468]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.468]    +0050  00 00 80 3F 00 00 00 00 42 60 A1 40 BF 82 9F 40 |            1            0        5.043       4.9847
+[12:07:50.469]   memory around 163B6AA93F8 (163B6AA93F8):
+[12:07:50.469]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[12:07:50.469]    -0050  00 00 00 00 00 00 00 00 80 90 AA B6 63 01 00 00 |            0            0  -5.0832e-06   4.9746e-43
+[12:07:50.469]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[12:07:50.470]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.470]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.470]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.470]    +0000  A4 A4 0F 3F 00 00 00 00 E9 E6 53 3F 00 00 00 00 |      0.56111            0      0.82774            0
+[12:07:50.471]    +0010  00 00 80 3F 00 00 00 00 E9 E6 53 BF 00 00 00 00 |            1            0     -0.82774            0
+[12:07:50.471]    +0020  A4 A4 0F 3F 50 BC AA 40 B4 C8 69 42 F5 EA 45 41 |      0.56111       5.3355       58.446        12.37
+[12:07:50.471]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.471]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.472]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[12:07:50.472]   memory around 163B6AAAFC8 (163B6AAAFC8):
+[12:07:50.472]    -0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[12:07:50.472]    -0050  00 00 00 00 00 00 00 00 50 AC AA B6 63 01 00 00 |            0            0  -5.0865e-06   4.9746e-43
+[12:07:50.473]    -0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |            0            0            0            0
+[12:07:50.473]    -0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.473]    -0020  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.474]    -0010  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.474]    +0000  A4 A4 0F 3F 00 00 00 00 E9 E6 53 3F 00 00 00 00 |      0.56111            0      0.82774            0
+[12:07:50.474]    +0010  00 00 80 3F 00 00 00 00 E9 E6 53 BF 00 00 00 00 |            1            0     -0.82774            0
+[12:07:50.474]    +0020  A4 A4 0F 3F 50 BC AA 40 B4 C8 69 42 F5 EA 45 41 |      0.56111       5.3355       58.446        12.37
+[12:07:50.475]    +0030  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.475]    +0040  00 00 80 3F 00 00 00 00 00 00 00 00 00 00 00 00 |            1            0            0            0
+[12:07:50.475]    +0050  00 00 80 3F 00 00 00 00 00 00 48 42 0E 2D 18 41 |            1            0           50        9.511
+[12:07:50.475] Using aim 163B5679D38 (vec x/z)
+[12:07:50.476] STATUS: Aim: picked 163B5679D38 (vec x/z) out of 2760 candidates. Rotate the aim and check it follows.
+[12:07:50.504] === Find aim finished ===

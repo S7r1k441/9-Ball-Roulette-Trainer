@@ -1,0 +1,59 @@
+Pool Trainer - found values  2026-10-21 14:57:52
+Game: D:\Steam\steamapps\common\Nine-Ball Roulette\Nine_Ball_Roulette.exe (base 00007FF7D1C10000)
+
+Cue ball   1D3E57704DC (1D3E57704DC)  2nd coord at +8  now (3.7602, 5.0843)
+Ball radius 0.25 (from the bounding box)
+Aim        1D3DB6A4018 (1D3DB6A4018)  vec x/z  now (0.5561, 0.7479)  53.4 deg
+Balls      ball 0 at 0 (0), stride 0x0, 38 balls, cue is #4
+  ball  0: 34.567, -28
+  ball  1: 25.935, -19.368
+  ball  2: 0, 0
+  ball  3: 25.935, -36.632
+  ball  4: 3.7602, 5.0843
+  ball  5: 16.82, -28
+  ball  6: 0.2934, -7.4548
+  ball  7: -2, -50
+  ball  8: -2.4096, -6.2011
+  ball  9: 3.4776, 3.8556
+  ball 10: -2.4217, -4.2665
+  ball 11: 0.2934, -7.4548
+  ball 12: -3.0287, -8.2072
+  ball 13: 4.1048, -8.2821
+  ball 14: 3.4776, 3.8556
+  ball 15: 2.4516, -9.3389
+  ball 16: -1.1864, 6.5704
+  ball 17: 4.1048, -8.2821
+  ball 18: -2, -50
+  ball 19: -2.4217, -4.2665
+  ball 20: 2.4516, -9.3389
+  ball 21: -2.4096, -6.2011
+  ball 22: -1.1864, 6.5704
+  ball 23: -0.31713, 2.3201
+  ball 24: -12, -50
+  ball 25: 4.435, -3.8713
+  ball 26: 4.435, -3.8713
+  ball 27: -11, -50
+  ball 28: -0.69362, -8.9672
+  ball 29: -5.1254, -3.4612
+  ball 30: -12, -50
+  ball 31: -5.1254, -3.4612
+  ball 32: -0.31713, 2.3201
+  ball 33: -0.69362, -8.9672
+  ball 34: -11, -50
+  ball 35: -3.0287, -8.2072
+  ball 36: 0, 0
+  ball 37: 0, 0
+
+Top cue ball candidates:
+  #0 score 27  1D3A250FAEC  (3.7602, 5.0843)  3D y-up (height 8.446), isolated pair, moved smoothly while tracked (244 updates), 23 copies in memory, has a bounding box (r 0.25), 
+  #1 score 27  1D3E57704DC  (3.7602, 5.0843)  3D y-up (height 8.446), isolated pair, moved smoothly while tracked (244 updates), 23 copies in memory, has a bounding box (r 0.25), same values as #0, 
+  #2 score 27  1D3E584FDAC  (3.7602, 5.0843)  3D y-up (height 8.446), isolated pair, moved smoothly while tracked (244 updates), 23 copies in memory, has a bounding box (r 0.25), same values as #0, 
+  #3 score 27  1D3E5C9985C  (3.7602, 5.0843)  3D y-up (height 8.446), isolated pair, moved smoothly while tracked (244 updates), 23 copies in memory, has a bounding box (r 0.25), same values as #0, 
+  #4 score 27  1D3E5C995DC  (3.7602, 5.0843)  3D y-up (height 8.446), isolated pair, moved smoothly while tracked (243 updates), 23 copies in memory, has a bounding box (r 0.25), same values as #0, 
+  #5 score 27  1D3E5B5EBA8  (0.99999, 0.99999)  3D y-up (height 1), isolated pair, moved smoothly while tracked (35 updates), 5 copies in memory, has a bounding box (r 1), 
+  #6 score 27  1D3E5E30E48  (0.99999, 0.99999)  3D y-up (height 1), isolated pair, moved smoothly while tracked (35 updates), 5 copies in memory, has a bounding box (r 1), same values as #5, 
+  #7 score 27  1D3E5E35BD8  (0.99999, 0.99999)  3D y-up (height 1), isolated pair, moved smoothly while tracked (35 updates), 5 copies in memory, has a bounding box (r 1), same values as #5, 
+  #8 score 27  1D3E5F6E548  (0.99999, 0.99999)  3D y-up (height 1), isolated pair, moved smoothly while tracked (35 updates), 5 copies in memory, has a bounding box (r 1), same values as #5, 
+  #9 score 27  1D3E5F79BC8  (0.99999, 0.99999)  3D y-up (height 1), isolated pair, moved smoothly while tracked (35 updates), 5 copies in memory, has a bounding box (r 1), same values as #5, 
+
+Top aim candidates:

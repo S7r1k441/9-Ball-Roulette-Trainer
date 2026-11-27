@@ -1,0 +1,5 @@
+Install: Present 00007FF9A07A18C0  ResizeBuffers 00007FF9A07C2810  Present1 00007FF9A080AA90  ExecuteCommandLists 00007FF9143658F0
+First Present call (swap chain 000001DDF3C6CB50)
+Install: hooks enabled
+Init: queue 000001DDE7FE96D0 (from ExecuteCommandLists)
+Init: overlay ready (3 buffers, format 28, hwnd 00000000004A00AC)

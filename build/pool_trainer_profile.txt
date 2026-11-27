@@ -1,0 +1,22 @@
+# Pool Trainer profile - type pointers are exe-relative, so these survive restarts.
+exe_size=0
+exe_time=0
+aim_from_camera=0
+aim_map=7
+auto_aim_map=1
+reverse_aim=0
+cushion0=-5.24352169
+cushion1=5.23865128
+cushion2=-10.2695189
+cushion3=10.2254171
+restitution=1.00667083
+spin_fit=291,1.78653848,-6.50818491,177,-16.9364796,18.0613308,-1.30172014,1.62772095
+pocket0=5.63067055,-10.6400003
+pocket1=6.06037998,2.64907698e-07
+pocket2=5.63099957,10.6400003
+pocket3=-5.63099957,-10.6400003
+pocket4=-6.05999994,-2.64891071e-07
+pocket5=-5.63100052,10.6400003
+swap_axes=0
+flip_h=0
+flip_v=0
